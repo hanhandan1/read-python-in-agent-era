@@ -1,6 +1,15 @@
-![Python，像看书一样在agent开发中读懂代码](assets/cover.svg)
+**简体中文**　·　[English](README.en.md)
 
-# Python，像看书一样在agent开发中读懂代码
+# Python，像看书一样在 Agent 开发中读懂代码
+
+> [!TIP]
+> **建议使用在线阅读网站 → [打开中文阅读器](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN)**
+>
+> 无需安装 Python。点击「下一步」观察变量与输出，或切换到「改动版」比较两次运行。右上角可以切换中英文界面和深浅色主题。
+>
+> [第 19 章 · 试读字典取值](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#19)　·　[图解实验 · 变量与内存](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#lab1)　·　[下载离线版](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/heads/main.zip)
+
+[![Python，像看书一样在 Agent 开发中读懂代码](assets/cover.svg)](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN)
 
 **[从第 1 章开始](book/001%20源码、解释器与%20print%20输出.md)　 ·　 [完整目录](SUMMARY.md)　 ·　 [五条学习路线](ROADMAP.md)　 ·　 [离线阅读器与图解](visualizations/README.md)**
 
@@ -15,6 +24,12 @@ Agent 告诉你“查询已完成”，终端里也恰好有这五个字。你�
 3. 读第二段无注释代码。先讲出它和原例哪里不同，再展开答案。能说出为什么，才算读完。
 
 刚接触编程，可以先看[第一次打开 .py 文件](appendix/start.md)。已经跟着旧课程读到类与对象，可以从[第 43 章](book/043%20类与实例.md)接上。每篇 7 章，篇末有一道复盘题。
+
+## 阅读器预览
+
+| [逐行回放 · 第 19 章](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#19) | [深色模式 · 变量与内存](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#lab1) |
+|:---:|:---:|
+| [![代码运行到 print 之前，score 的值是 None](assets/trace-zh.png)](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#19) | [![通过 b 追加元素后，a 也能看到变化](assets/lab-zh.png)](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#lab1) |
 
 ## 选择一篇
 
@@ -41,7 +56,7 @@ Agent 告诉你“查询已完成”，终端里也恰好有这五个字。你�
 
 ## 在本机阅读
 
-下载仓库并解压，双击 [visualizations/index.html](visualizations/index.html)。用目录搜索、单步前进、回看变量，在原例和改动版之间切换。阅读器不连接模型，不执行外部代码。手机或电脑直接看 Markdown 也可以，图解有[静态版](visualizations/README.md)。
+[下载仓库](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/heads/main.zip)并解压，双击 [visualizations/index.html](visualizations/index.html)。用目录搜索、单步前进、回看变量，在原例和改动版之间切换。阅读器不连接模型，不执行外部代码。手机或电脑直接看 Markdown 也可以，图解有[静态版](visualizations/README.md)。
 
 需要自己运行时，建议使用 CPython 3.13。在仓库根目录打开终端，按需执行一行。
 

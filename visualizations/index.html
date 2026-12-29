@@ -340,7 +340,10 @@ const labEN = [
 ]
 const $=id=>document.getElementById(id), fmt=x=>String(x).padStart(3,'0'), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'), txt=x=>esc(x).replace(/`([^`]+)`/g,'<code>$1</code>').replaceAll('\n','<br>'), get=(k,f)=>{try{return JSON.parse(localStorage.getItem('pyread_'+k))??f}catch{return f}}, put=(k,v)=>{try{localStorage.setItem('pyread_'+k,JSON.stringify(v))}catch{}}
 let done=new Set(get('done',[])),last=get('last',1),n,d,lab,timer,index=0,count=0,mode='s'
-let english = get('language','zh-CN') === 'en'
+// A README link can request a language without changing the saved preference.
+const requestedLanguage = new URLSearchParams(location.search).get('lang')
+const explicitLanguage = ['en','zh-CN'].includes(requestedLanguage)
+let english = (explicitLanguage ? requestedLanguage : get('language','zh-CN')) === 'en'
 const t = (zh,en) => english ? en : zh
 const chapterName = x => t(x.title,chapterEN[x.n-1])
 const labName = j => t(labs[j][0],labEN[j][0])
@@ -386,6 +389,11 @@ function switchLanguage(){
  const playing=!!timer, menuOpen=document.body.classList.contains('show')
  english=!english
  put('language',t('zh-CN','en'))
+ if(explicitLanguage && location.protocol !== 'file:'){
+  const url = new URL(location.href)
+  url.searchParams.set('lang',t('zh-CN','en'))
+  history.replaceState(null,'',url)
+ }
  updateHeader()
  render({mode,index})
  document.querySelectorAll('#toc details, #paper details').forEach((el,i)=>el.open=opened[i])
