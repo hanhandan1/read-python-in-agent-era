@@ -1,3 +1,5 @@
+[English](../en/appendix/start.md) · [全书目录](../SUMMARY.md)
+
 # 第一次打开 .py 文件
 
 [全书目录](../SUMMARY.md) · [从第 001 章读起](../book/001%20源码、解释器与%20print%20输出.md) · [练习看懂一条报错](../book/004%20字符串与整数转换.md)

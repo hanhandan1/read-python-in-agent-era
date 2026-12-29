@@ -1,3 +1,5 @@
+[English](../../en/projects/library/README.md) · [全书目录](../../SUMMARY.md)
+
 # 馆规助手 · 让每一句答复都能查回原文
 
 [全书目录](../../SUMMARY.md) · [程序入口](main.py) · [决策与检查](agent.py) · [资料与检索](tools.py) · [自动化测试](test_agent.py)

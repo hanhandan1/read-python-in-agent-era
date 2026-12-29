@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 440" width="1300" height="440" role="img" aria-labelledby="title">
+<title id="title">Reading Python in the Age of Agents</title>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#79ad9d" opacity=".42"/></pattern></defs>
+<path fill="#103b38" d="M0 0h1300v440H0z"/><path fill="url(#dots)" d="M763 0h537v440H763z"/>
+<g font-family="Microsoft Yahei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<path d="M69 54h37v4H69z" fill="#ffbb7f"/><text x="125" y="63" font-size="18" letter-spacing="5" fill="#b6d9c9">CODE READING GUIDE</text>
+<text x="64" y="171" font-weight="bold" font-family="Georgia,serif" font-size="80" fill="#fff6e5">Reading Python</text>
+<g font-size="54" fill="#fff6e5" font-weight="bold"><text x="67" y="248">in the Age</text><text x="67" y="319">of <tspan fill="#ffc084" font-family="Georgia,serif" font-size="61">Agents</tspan></text></g>
+<text x="69" y="394" fill="#c3e0d6" font-size="21" letter-spacing="2">Read a line   /   Trace a call   /   Verify a change</text>
+</g>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M798 138 Q890 105 1000 172Q1110 106 1212 136V353Q1110 329 1000 382Q890 325 798 353Z" fill="#f1a960" stroke="#f1a960" stroke-width="12"/>
+<path d="M800 125Q908 103 1000 156Q1100 93 1210 125V338Q1110 312 1000 368Q893 313 800 338Z" fill="#fdf4dd" stroke="#123c38" stroke-width="4"/>
+<path d="M1000 156Q1100 93 1210 125V338Q1110 312 1000 368Z" fill="#c4e2cd"/>
+<path d="M1150 116V221L1169 204L1188 220V121" fill="#df7146"/>
+<g stroke="#247569" stroke-width="9" fill="none"><path d="M836 174l47 3m-27 26 85 13m-84 16 45 7m-67 19 115 19m-115 12 61 7"/><path d="M1074 193l-30 38 30 23m69-12 31 22-31 37m-24-118-26 121"/></g>
+<path d="M915 182l34 8m-24 54 34 6m-108-40 0 0" stroke="#dc7347" stroke-width="8"/>
+<path d="M987 102l-18-38m55 41 24-45m10 60 45-25" fill="none" stroke="#ffbc81" stroke-width="6"/></g></svg>

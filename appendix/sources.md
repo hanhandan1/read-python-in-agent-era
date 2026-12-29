@@ -1,3 +1,5 @@
+[English](../en/appendix/sources.md) · [全书目录](../SUMMARY.md)
+
 # 怎样继续查证
 
 [返回目录](../SUMMARY.md)
@@ -13,3 +15,7 @@
 | 092～112 | [函数调用](https://developers.openai.com/api/docs/guides/function-calling) · [嵌入](https://developers.openai.com/api/docs/guides/embeddings) · [MCP 架构](https://modelcontextprotocol.io/docs/learn/architecture) · [工具协议 2025-06-18](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) | 哪些字段属于协议？工具由谁执行？书里的简化演算省略了哪些环节？ |
 | 113～126 | [异常回溯](https://docs.python.org/zh-cn/3.13/library/traceback.html) · [单元测试](https://docs.python.org/zh-cn/3.13/library/unittest.html) · [缓存与装饰器](https://docs.python.org/zh-cn/3.13/library/functools.html) | 测试覆盖了哪一条路径？ |
 | 框架实验 | [Pydantic](https://docs.pydantic.dev/latest/concepts/models/) · [FastAPI](https://fastapi.tiangolo.com/tutorial/body/) · [HTTPX](https://www.python-httpx.org/quickstart/) · [Requests](https://requests.readthedocs.io/en/latest/user/quickstart/) · [SQLAlchemy](https://docs.sqlalchemy.org/en/20/orm/quickstart.html) | 请求何时真正发送，校验和持久化分别在哪里发生？ |
+
+## 127–158 · 工程实践
+
+[MCP](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) · [OpenAI](https://developers.openai.com/api/docs/guides/function-calling) · [Anthropic](https://docs.anthropic.com/) · [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) · [Agents SDK](https://openai.github.io/openai-agents-python/) · [PyTorch](https://pytorch.org/docs/stable/) · [Packaging](https://packaging.python.org/) · [Playwright](https://playwright.dev/python/) · [pytest](https://docs.pytest.org/) · [TypeScript](https://www.typescriptlang.org/docs/)

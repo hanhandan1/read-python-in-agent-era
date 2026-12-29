@@ -1,3 +1,5 @@
+[English](../en/appendix/review.md) · [全书目录](../SUMMARY.md)
+
 # 收到 Agent 写的代码，先读哪几行
 
 [目录](../SUMMARY.md) · [对照实战项目](../projects/library/README.md)

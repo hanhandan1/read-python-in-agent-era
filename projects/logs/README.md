@@ -1,3 +1,5 @@
+[English](../../en/projects/logs/README.md) · [全书目录](../../SUMMARY.md)
+
 # 日志分析器
 
 [项目列表](../README.md)　 /　 [无注释源码](main.py)

@@ -1,3 +1,5 @@
+[English](../en/appendix/deeper.md) · [全书目录](../SUMMARY.md)
+
 # 拿一个读得懂的小例子，走进 CPython
 
 [目录](../SUMMARY.md)　 /　 [第 7 章](../book/007%20编译与字节码.md)　 /　 [第 118 章](../book/118%20缓存命中与性能分析.md)
