@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 440" width="1300" height="440" role="img" aria-labelledby="title">
-<title id="title">Python，像看书一样在agent开发中看懂代码</title>
+<title id="title">Python，像看书一样在agent开发中读懂代码</title>
 <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#79ad9d" opacity=".42"/></pattern></defs>
 <path fill="#103b38" d="M0 0h1300v440H0z"/><path fill="url(#dots)" d="M763 0h537v440H763z"/>
 <g font-family="Microsoft Yahei, PingFang SC, Noto Sans CJK SC, sans-serif">
 <path d="M69 54h37v4H69z" fill="#ffbb7f"/><text x="125" y="63" font-size="18" letter-spacing="5" fill="#b6d9c9">代码阅读手册　 /　 PYTHON</text>
 <text x="64" y="171" font-weight="bold" font-family="Georgia,serif" font-size="94" fill="#fff6e5">Python，</text>
-<g font-size="54" fill="#fff6e5" font-weight="bold"><text x="67" y="248">像看书一样</text><text x="67" y="319">在<tspan fill="#ffc084" font-family="Georgia,serif" font-size="61">agent</tspan>开发中看懂代码</text></g>
+<g font-size="54" fill="#fff6e5" font-weight="bold"><text x="67" y="248">像看书一样</text><text x="67" y="319">在<tspan fill="#ffc084" font-family="Georgia,serif" font-size="61">agent</tspan>开发中读懂代码</text></g>
 <text x="69" y="394" fill="#c3e0d6" font-size="21" letter-spacing="2">读懂一行　 /　 跟完一次调用　 /　 验证一处改动</text>
 </g>
 <g stroke-linejoin="round" stroke-linecap="round">

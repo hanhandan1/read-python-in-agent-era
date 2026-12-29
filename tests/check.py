@@ -1,6 +1,7 @@
 """Read the Markdown as test fixtures and run each script in a fresh interpreter."""
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import unquote
 import argparse
 import re
 import subprocess
@@ -33,7 +34,7 @@ def local_links():
                 if dest.startswith(("https:", "http:")):
                     continue
                 name, _, fragment = dest.partition("#")
-                target = (path.parent / name).resolve()
+                target = (path.parent / unquote(name)).resolve()
                 if not target.is_relative_to(ROOT) or not target.is_file():
                     raise ValueError(f"Broken link: {path} -> {dest}")
                 if fragment and f'id="{fragment}"' not in target.read_text(encoding="utf-8"):
@@ -51,9 +52,14 @@ def main():
     parser.add_argument("--frameworks", action="store_true")
     args = parser.parse_args()
     print("Links checked:", local_links())
+    chapters = sorted((ROOT / "book").glob("*.md"))
+    if len(chapters) != 126:
+        raise ValueError(f"Expected 126 chapters, found {len(chapters)}")
     cases = []
-    for n in range(1, 127):
-        md = read(f"book/{n:03}.md")
+    for n, chapter in enumerate(chapters, 1):
+        if not re.fullmatch(rf"{n:03} \S.*", chapter.stem):
+            raise ValueError(f"Expected chapter {n:03} followed by keywords: {chapter.name}")
+        md = read(chapter)
         source = blocks(md, "python")
         outputs = blocks(md, "text")
         if len(source) != 2 or len(outputs) != 2 or outputs[0] == outputs[1]:
