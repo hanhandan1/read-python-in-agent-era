@@ -130,6 +130,12 @@ Doubling the temperature reduces the effective gap. The second share rises from 
 
 </details>
 
+## Independent review
+
+Vary only temperature. Compare probability changes with the ranking of the largest score.
+
+[Workshop](../appendix/studio.md) · 092 How does temperature change sampling?
+
 ---
 
 [简体中文](../../book/096%20%E6%B8%A9%E5%BA%A6%E4%B8%8E%E7%94%9F%E6%88%90%E6%A6%82%E7%8E%87.md) · [Contents](../SUMMARY.md) · [← 095](095%20How%20attention%20combines%20clues.md) · [097 →](097%20How%20embedding%20directions%20capture%20similarity.md)

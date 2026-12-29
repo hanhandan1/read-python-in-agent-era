@@ -100,6 +100,12 @@ The nested check becomes visible. Editing by short name alone could target the w
 
 </details>
 
+## Independent review
+
+Recursive traversal finds nested names too. Restrict the scope before editing.
+
+[Workshop](../appendix/studio.md) · 113 Which node identifies the edit?
+
 ---
 
 [简体中文](../../book/150%20%E7%94%A8%20AST%20%E5%AE%9A%E4%BD%8D%E4%BB%A3%E7%A0%81%E4%BF%AE%E6%94%B9%E7%82%B9.md) · [Contents](../SUMMARY.md) · [← 149](149%20Previewing%20browser%20and%20file%20actions.md) · [151 →](151%20Binding%20approval%20to%20a%20specific%20edit.md)

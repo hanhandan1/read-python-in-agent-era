@@ -116,6 +116,12 @@ Review the diff, protected tests, boundary cases and rollback plan.
 
 </details>
 
+## Independent review
+
+Keep five independent cases from 0 to 4. Checking only 3 makes an upper bound of 4 look correct.
+
+[Workshop](../appendix/studio.md) · 016 Why test 4 after fixing 3?
+
 ---
 
 [简体中文](../../book/158%20%E7%BB%BC%E5%90%88%E5%AE%9E%E6%88%98%E4%B8%8E%E4%BF%AE%E5%A4%8D%E9%97%AD%E7%8E%AF.md) · [Contents](../SUMMARY.md) · [← 157](157%20Reviewing%20an%20AI%20generated%20change.md)

@@ -94,6 +94,12 @@ No. The period replaces the arrow and its spaces. The next message follows immed
 
 </details>
 
+## Independent review
+
+Inspect separators and line endings. Would a consumer know where the first message ends?
+
+[Workshop](../appendix/studio.md) · 018 How does argument order shape the output?
+
 ---
 
 [简体中文](../../book/002%20%E5%87%BD%E6%95%B0%E8%B0%83%E7%94%A8%E4%B8%8E%E5%AE%9E%E5%8F%82.md) · [Contents](../SUMMARY.md) · [← 001](001%20Who%20reads%20the%20first%20line%20of%20code.md) · [003 →](003%20What%20happens%20to%20the%20old%20value%20when%20a%20name%20changes.md)

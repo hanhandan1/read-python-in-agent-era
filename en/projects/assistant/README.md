@@ -2,6 +2,14 @@
 
 # A coding assistant for one comparison
 
+[Workshop · 1.1](../../appendix/studio.md) · [steps.py](../../../projects/assistant/steps.py)
+
+From the repository root
+
+```powershell
+python projects/assistant/steps.py 16
+```
+
 **Task**　Allow attempts one through three and reject zero and four. The original rejects three. Work in this project directory. Inspect the candidate before granting approval for the fixed change. Your source files remain untouched.
 
 [Main program](main.py) · [MCP client and server](bridge.py) · [Independent tests](test_main.py)

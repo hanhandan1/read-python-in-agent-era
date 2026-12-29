@@ -114,6 +114,12 @@ Zero is falsy. Test for absence explicitly when zero is a valid setting.
 
 </details>
 
+## Independent review
+
+Pass None, zero and empty text separately. Identify which one the tool treats as unset.
+
+[Workshop](../appendix/studio.md) · 025 Are None, zero and empty text interchangeable?
+
 ---
 
 [简体中文](../../book/014%20None%20%E4%B8%8E%E7%A9%BA%E5%80%BC%E5%88%A4%E6%96%AD.md) · [Contents](../SUMMARY.md) · [← 013](013%20How%20a%20default%20turns%20zero%20retries%20into%20three.md) · [015 →](015%20Reading%20slices%20with%20two%20boundaries.md)

@@ -120,6 +120,12 @@ Verify the path, environment overrides and whether startup cached an older value
 
 </details>
 
+## Independent review
+
+A new import alias may still point to the same module. Inspect the cache key.
+
+[Workshop](../appendix/studio.md) · 057 Which module survives a second import?
+
 ---
 
 [简体中文](../../book/070%20%E6%A8%A1%E5%9D%97%E7%BC%93%E5%AD%98.md) · [Contents](../SUMMARY.md) · [← 069](069%20Which%20configuration%20takes%20precedence.md) · [071 →](071%20Reading%20path%20components%20with%20pathlib.md)

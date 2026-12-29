@@ -2,9 +2,15 @@
 
 # Offline replay and labs
 
+[Workshop · 1.1](../appendix/studio.md)
+
+Open Studio and Paths. Select a token to inspect it, a line number to toggle a breakpoint or use arrow keys to step. Predict the outcome before switching examples. In My study, export notes, missed tasks and mastery. Import merges learning data and retains prior notes.
+
+The 115 labs use 115 chapters of recorded Python main-thread events. Of these, 29 also offer adjustable simulations. The original 16 walkthroughs remain in their labs. The editor simulates a small syntax subset. Save a .py file for full local Python. Models, services and approvals use fixtures. Export before moving the reader, since storage may depend on the path.
+
 Open [the standalone file](../../visualizations/index.html) in a browser. Choose English. The reader embeds the lessons, examples, output, references and projects. The GitHub link opens the repository in a new tab. Local storage remembers theme, progress and language where available. A different browser, path or private session can have separate state.
 
-Switch between Original and Variant. A highlighted line is about to execute. Advance to see its effect. Drag the slider to revisit an event. Recordings cover main-thread events from the example. Long values may be shortened. Switching scopes can hide outer bindings. The reader never runs edited source.
+Switch between Original and Variant. A highlighted line is about to execute. Advance to see its effect. Drag the slider to revisit an event. Recordings cover main-thread events from the example. Long values may be shortened. Switching scopes can hide outer bindings. Replay itself uses pre-recorded events.
 
 Every chapter has a two-choice prediction exercise. Read the variant, select an output, then open the reasoning. Your choice stays visible across language changes. The 16 labs below illustrate related ideas.
 

@@ -122,6 +122,12 @@ It also substitutes thirty for an explicit zero. Five still passes unchanged.
 
 </details>
 
+## Independent review
+
+Test defaults with a valid zero. A truth test may be too broad.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/058%20%E5%8F%AF%E7%A9%BA%E7%B1%BB%E5%9E%8B%E4%B8%8E%E9%BB%98%E8%AE%A4%E5%80%BC.md) · [Contents](../SUMMARY.md) · [← 057](057%20What%20do%20type%20annotations%20guarantee.md) · [059 →](059%20Describing%20a%20dictionary%20with%20TypedDict.md)

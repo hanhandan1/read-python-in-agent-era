@@ -128,6 +128,12 @@ The extra membership check rejects the second copy after trimming. Earlier entri
 
 </details>
 
+## Independent review
+
+Feed empty and duplicate tags. Filtering blanks does not ensure uniqueness or define ordering.
+
+[Workshop](../appendix/studio.md) · 002 Which iteration appends a value?
+
 ---
 
 [简体中文](../../book/023%20for%20%E5%BE%AA%E7%8E%AF%E4%B8%8E%E7%AD%9B%E9%80%89.md) · [Contents](../SUMMARY.md) · [← 022](022%20Which%20matching%20rule%20wins.md) · [024 →](024%20Page%20numbers%20start%20at%20one%20indexes%20at%20zero.md)

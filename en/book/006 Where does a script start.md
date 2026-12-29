@@ -105,6 +105,12 @@ Only the middle message disappears on direct execution. An ordinary import would
 
 </details>
 
+## Independent review
+
+Import the module as a plug-in. Check that the entry guard prevents a job from starting on import.
+
+[Workshop](../appendix/studio.md) · 026 Does the entry guard run?
+
 ---
 
 [简体中文](../../book/006%20%E8%84%9A%E6%9C%AC%E5%90%AF%E5%8A%A8%E5%85%A5%E5%8F%A3.md) · [Contents](../SUMMARY.md) · [← 005](005%20Tracing%20a%20tool%20back%20to%20its%20import.md) · [007 →](007%20From%20source%20code%20to%20bytecode.md)

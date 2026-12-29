@@ -150,6 +150,12 @@ Replacement now requires R3. The draft lacks that entry, so the new failure join
 
 </details>
 
+## Independent review
+
+Specify the expected source per question. Is an unsupported answer withheld?
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/120%20%E9%A6%86%E8%A7%84%E5%8A%A9%E6%89%8B%E9%9C%80%E6%B1%82%E4%B8%8E%E9%AA%8C%E6%94%B6.md) · [Contents](../SUMMARY.md) · [← 119](119%20Following%20tool%20permissions%20to%20side%20effects.md) · [121 →](121%20Library%20assistant%202%20Filtering%20by%20access%20rights.md)

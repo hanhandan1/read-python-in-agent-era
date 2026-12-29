@@ -114,6 +114,12 @@ The expression still reads mode. Without a local binding it now finds the global
 
 </details>
 
+## Independent review
+
+Remove the same-name local assignment. Which scope now supplies the configuration?
+
+[Workshop](../appendix/studio.md) · 054 Which scope owns this name?
+
 ---
 
 [简体中文](../../book/033%20%E5%8F%98%E9%87%8F%E4%BD%9C%E7%94%A8%E5%9F%9F.md) · [Contents](../SUMMARY.md) · [← 032](032%20Checking%20every%20return%20path.md) · [034 →](034%20How%20a%20closure%20remembers%20the%20last%20call.md)

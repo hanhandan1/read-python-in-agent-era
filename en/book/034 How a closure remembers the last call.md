@@ -132,6 +132,12 @@ It creates another reference to the same closure. Calls advance one sequence thr
 
 </details>
 
+## Independent review
+
+Give each user a counter. Compare aliasing a function with calling its factory twice.
+
+[Workshop](../appendix/studio.md) · 048 What survives in the closure?
+
 ---
 
 [简体中文](../../book/034%20%E9%97%AD%E5%8C%85%E4%B8%8E%20nonlocal.md) · [Contents](../SUMMARY.md) · [← 033](033%20What%20does%20a%20name%20mean%20inside%20a%20function.md) · [035 →](035%20Following%20recursion%20through%20the%20call%20stack.md)

@@ -96,6 +96,12 @@ ready
 
 </details>
 
+## 独立审查
+
+必要权限不足时拒绝启动。删去多余能力后复测最小可用集合。
+
+[动手实验](../appendix/studio.md) · 108 清单允许了哪些工具？
+
 ---
 
 [English](../en/book/145%20Skill%20manifests%20and%20capabilities.md) · [目录](../SUMMARY.md) · [← 144](144%20MCP%20%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8E%E6%9C%8D%E5%8A%A1%E7%AB%AF%E5%88%86%E5%B7%A5.md) · [146 →](146%20%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E9%97%A8%E6%A7%9B.md)

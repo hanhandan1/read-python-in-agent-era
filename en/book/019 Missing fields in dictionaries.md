@@ -111,6 +111,12 @@ The membership test becomes False and get returns zero. With the key present, No
 
 </details>
 
+## Independent review
+
+Ask for a default via get, then add 10. Test an absent key, None and zero. Only absence selects the default. None plus an integer raises TypeError.
+
+[Workshop](../appendix/studio.md) · 038 Missing score or explicit None?
+
 ---
 
 [简体中文](../../book/019%20%E5%AD%97%E5%85%B8%E5%8F%96%E5%80%BC%E4%B8%8E%E7%BC%BA%E5%A4%B1%E9%94%AE.md) · [Contents](../SUMMARY.md) · [← 018](018%20Why%20does%20a%20one%20item%20tuple%20need%20a%20comma.md) · [020 →](020%20Finding%20duplicates%20and%20gaps%20with%20sets.md)

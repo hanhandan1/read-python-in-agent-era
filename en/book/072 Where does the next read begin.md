@@ -134,6 +134,12 @@ Reading one character consumes only pi. The euro sign and AI remain together.
 
 </details>
 
+## Independent review
+
+Read a header and parse the body. Check the cursor did not skip a character.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/072%20%E6%96%87%E6%9C%AC%E7%BC%96%E7%A0%81%E4%B8%8E%E8%AF%BB%E5%8F%96%E4%BD%8D%E7%BD%AE.md) · [Contents](../SUMMARY.md) · [← 071](071%20Reading%20path%20components%20with%20pathlib.md) · [073 →](073%20What%20do%20the%20quotes%20in%20JSON%20contain.md)

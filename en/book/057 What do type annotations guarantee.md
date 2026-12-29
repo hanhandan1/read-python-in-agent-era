@@ -130,6 +130,12 @@ Integer multiplication produces 24 of type int. The function itself is unchanged
 
 </details>
 
+## Independent review
+
+Annotate an amount as int, pass text and locate actual enforcement.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/057%20%E7%B1%BB%E5%9E%8B%E6%8F%90%E7%A4%BA.md) · [Contents](../SUMMARY.md) · [← 056](056%20The%20special%20methods%20behind%20len%20and%20if.md) · [058 →](058%20Optional%20arguments%20and%20nullable%20values.md)

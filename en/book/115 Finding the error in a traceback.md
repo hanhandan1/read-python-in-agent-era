@@ -160,6 +160,12 @@ Conversion succeeds. The caller prints ten and the exception handler never runs.
 
 </details>
 
+## Independent review
+
+Locate the failing conversion, then walk up to its caller.
+
+[Workshop](../appendix/studio.md) · 110 Where did the exception originate?
+
 ---
 
 [简体中文](../../book/115%20Traceback%20%E5%BC%82%E5%B8%B8%E5%AE%9A%E4%BD%8D.md) · [Contents](../SUMMARY.md) · [← 114](114%20Why%20did%20the%20same%20function%20take%20a%20different%20branch.md) · [116 →](116%20Spotting%20behavior%20changes%20in%20a%20Git%20diff.md)

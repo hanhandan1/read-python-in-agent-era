@@ -122,6 +122,12 @@ Both dictionaries now reference the same list. Appending B appears in the parent
 
 </details>
 
+## Independent review
+
+A shallow copy cannot model process isolation. Mutate a nested element.
+
+[Workshop](../appendix/studio.md) · 069 What crosses the process boundary?
+
 ---
 
 [简体中文](../../book/087%20%E8%BF%9B%E7%A8%8B%E9%9A%94%E7%A6%BB%E4%B8%8E%20GIL.md) · [Contents](../SUMMARY.md) · [← 086](086%20Collecting%20results%20from%20a%20thread%20pool.md) · [088 →](088%20When%20does%20a%20coroutine%20start%20running.md)

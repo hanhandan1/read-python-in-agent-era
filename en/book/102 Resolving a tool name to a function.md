@@ -150,6 +150,12 @@ No callable is registered under that name. The refusal branch runs without execu
 
 </details>
 
+## Independent review
+
+Propose an unregistered name and locate the guard preventing dispatch.
+
+[Workshop](../appendix/studio.md) · 099 Can an unknown tool run?
+
 ---
 
 [简体中文](../../book/102%20%E5%B7%A5%E5%85%B7%E6%B3%A8%E5%86%8C%E4%B8%8E%E5%88%86%E6%B4%BE.md) · [Contents](../SUMMARY.md) · [← 101](101%20Required%20fields%20in%20a%20tool%20description.md) · [103 →](103%20Why%20a%20tool%20result%20needs%20a%20call%20ID.md)

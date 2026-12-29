@@ -106,6 +106,12 @@ With two endpoints, steps becomes an empty list. Spreading it adds nothing to th
 
 </details>
 
+## Independent review
+
+A message with only endpoints yields an empty middle list. Avoid indexing its first tool.
+
+[Workshop](../appendix/studio.md) · 041 What lands in the starred variable?
+
 ---
 
 [简体中文](../../book/038%20%E6%98%9F%E5%8F%B7%E8%A7%A3%E5%8C%85.md) · [Contents](../SUMMARY.md) · [← 037](037%20Which%20records%20disappear%20in%20a%20dictionary.md) · [039 →](039%20Reading%20and%20in%20tool%20calls.md)

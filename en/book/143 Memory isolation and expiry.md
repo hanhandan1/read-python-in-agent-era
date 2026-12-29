@@ -107,6 +107,12 @@ The upper bound is exclusive. Expired data stays in storage but is no longer ret
 
 </details>
 
+## Independent review
+
+Query just before, at and after expiry, then switch users.
+
+[Workshop](../appendix/studio.md) · 085 Who can see an expired record?
+
 ---
 
 [简体中文](../../book/143%20%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E7%9A%84%E9%9A%94%E7%A6%BB%E4%B8%8E%E8%BF%87%E6%9C%9F.md) · [Contents](../SUMMARY.md) · [← 142](142%20Choosing%20prompt%20context.md) · [144 →](144%20MCP%20client%20and%20server%20roles.md)

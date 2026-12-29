@@ -114,6 +114,12 @@ Check the status, format and completeness before using it.
 
 </details>
 
+## Independent review
+
+Compare no argument with an explicitly empty string.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/130%20%E6%8A%8A%E8%84%9A%E6%9C%AC%E5%8F%98%E6%88%90%E5%91%BD%E4%BB%A4%E8%A1%8C%E9%97%AE%E7%AD%94.md) · [Contents](../SUMMARY.md) · [← 129](129%20Linux%20pipes%20and%20exit%20codes.md) · [131 →](131%20A%20queue%20for%20shortest%20dependency%20paths.md)

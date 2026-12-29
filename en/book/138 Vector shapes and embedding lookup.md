@@ -107,6 +107,12 @@ Both rows end in one. Repetition shifts only the first two averages.
 
 </details>
 
+## Independent review
+
+Keep both positions for a repeated token. Lookup is not deduplication.
+
+[Workshop](../appendix/studio.md) · 095 How does an ID select a vector?
+
 ---
 
 [简体中文](../../book/138%20%E5%90%91%E9%87%8F%E5%BD%A2%E7%8A%B6%E4%B8%8E%E5%B5%8C%E5%85%A5%E6%9F%A5%E8%A1%A8.md) · [Contents](../SUMMARY.md) · [← 137](137%20Unique%20constraints%20and%20duplicate%20writes.md) · [139 →](139%20Local%20inference%20and%20output%20projection.md)

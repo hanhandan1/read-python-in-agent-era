@@ -110,6 +110,12 @@ The timeout becomes fifteen. The local log mapping still contains just the level
 
 </details>
 
+## Independent review
+
+Let three configuration sources compete for one key. Assert the winner.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/069%20%E9%85%8D%E7%BD%AE%E5%90%88%E5%B9%B6%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7.md) · [Contents](../SUMMARY.md) · [← 068](068%20Why%20is%20the%20string%20false%20truthy.md) · [070 →](070%20Why%20a%20second%20import%20reuses%20the%20module.md)

@@ -1,8 +1,10 @@
 [简体中文](../SUMMARY.md) · [Home](../README.en.md)
 
-# Reading Python in the Age of Agents · 1.0
+# Reading Python in the Age of Agents · 1.1
 
-[Five study paths](ROADMAP.md) · [First run](appendix/start.md) · [Quick reference](cheatsheets/README.md) · [Examples](examples/README.md) · [Exercises](exercises/README.md) · [Solutions](solutions/README.md) · [Inside CPython](appendix/deeper.md) · [Five framework labs](appendix/frameworks.md) · [Lab setup](frameworks/README.md) · [Library guide](appendix/toolkit.md) · [Projects](projects/README.md) · [Coding assistant](projects/assistant/README.md) · [Review checklist](appendix/review.md) · [References](appendix/sources.md) · [Offline guide](visualizations/README.md)
+[Workshop · 1.1](appendix/studio.md)
+
+[Six study paths](ROADMAP.md) · [First run](appendix/start.md) · [Quick reference](cheatsheets/README.md) · [Examples](examples/README.md) · [Exercises](exercises/README.md) · [Solutions](solutions/README.md) · [Inside CPython](appendix/deeper.md) · [Five framework labs](appendix/frameworks.md) · [Lab setup](frameworks/README.md) · [Library guide](appendix/toolkit.md) · [Projects](projects/README.md) · [Coding assistant](projects/assistant/README.md) · [Review checklist](appendix/review.md) · [References](appendix/sources.md) · [Offline guide](visualizations/README.md)
 
 ## Part 01 · From a script to its first output
 

@@ -130,6 +130,12 @@ list exhausts the generator before the outer print runs. The two yielded values 
 
 </details>
 
+## Independent review
+
+Compare when generator effects occur during stepping and full collection.
+
+[Workshop](../appendix/studio.md) · 050 Where does the generator resume?
+
 ---
 
 [简体中文](../../book/051%20%E7%94%9F%E6%88%90%E5%99%A8%E4%B8%8E%20yield.md) · [Contents](../SUMMARY.md) · [← 050](050%20How%20for%20uses%20iter%20and%20next.md) · [052 →](052%20Does%20a%20lazy%20pipeline%20remember%20an%20old%20condition.md)

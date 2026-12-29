@@ -133,6 +133,12 @@ The raw ampersand starts another field. The parsed search term becomes A and the
 
 </details>
 
+## Independent review
+
+Include & and = in a query. Round-trip it and verify every parameter.
+
+[Workshop](../appendix/studio.md) · 076 How are reserved characters encoded?
+
 ---
 
 [简体中文](../../book/078%20URL%20%E6%9F%A5%E8%AF%A2%E5%8F%82%E6%95%B0%E7%BC%96%E7%A0%81.md) · [Contents](../SUMMARY.md) · [← 077](077%20The%20most%20frequent%20tool%20and%20the%20first%20tool.md) · [079 →](079%20When%20is%20an%20HTTP%20request%20actually%20sent.md)

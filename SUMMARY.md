@@ -1,8 +1,10 @@
 [English](en/SUMMARY.md) · [首页](README.md)
 
-# Python，像看书一样在 Agent 开发中读懂代码 · 1.0
+# Python，像看书一样在 Agent 开发中读懂代码 · 1.1
 
-[五条路线](ROADMAP.md) · [第一次运行](appendix/start.md) · [知识速查](cheatsheets/README.md) · [原例](examples/README.md) · [练习](exercises/README.md) · [答案](solutions/README.md) · [深入原理](appendix/deeper.md) · [五个框架](appendix/frameworks.md) · [框架环境](frameworks/README.md) · [库与源码](appendix/toolkit.md) · [综合项目](projects/README.md) · [编程助手](projects/assistant/README.md) · [审查清单](appendix/review.md) · [参考资料](appendix/sources.md) · [离线阅读](visualizations/README.md)
+[动手读代码 · 1.1](appendix/studio.md)
+
+[六条路线](ROADMAP.md) · [第一次运行](appendix/start.md) · [知识速查](cheatsheets/README.md) · [原例](examples/README.md) · [练习](exercises/README.md) · [答案](solutions/README.md) · [深入原理](appendix/deeper.md) · [五个框架](appendix/frameworks.md) · [框架环境](frameworks/README.md) · [库与源码](appendix/toolkit.md) · [综合项目](projects/README.md) · [编程助手](projects/assistant/README.md) · [审查清单](appendix/review.md) · [参考资料](appendix/sources.md) · [离线阅读](visualizations/README.md)
 
 ## 第 01 篇　从双击脚本到第一行输出
 

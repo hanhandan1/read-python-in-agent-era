@@ -142,6 +142,12 @@ Only the comprehension uses a strict comparison. It drops Ann while the expanded
 
 </details>
 
+## Independent review
+
+Include an exact threshold hit. Values on either side alone cannot distinguish > from >=.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/036%20%E5%88%97%E8%A1%A8%E6%8E%A8%E5%AF%BC%E5%BC%8F.md) · [Contents](../SUMMARY.md) · [← 035](035%20Following%20recursion%20through%20the%20call%20stack.md) · [037 →](037%20Which%20records%20disappear%20in%20a%20dictionary.md)

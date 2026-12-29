@@ -110,6 +110,12 @@ The final zero overwrites one. Choosing the newest version would require an expl
 
 </details>
 
+## Independent review
+
+Register the same tool twice. A dictionary retains the last assignment. Decide if overriding is allowed.
+
+[Workshop](../appendix/studio.md) · 040 Which duplicate wins?
+
 ---
 
 [简体中文](../../book/037%20%E5%AD%97%E5%85%B8%E6%8E%A8%E5%AF%BC%E5%BC%8F%E4%B8%8E%E9%87%8D%E5%A4%8D%E9%94%AE.md) · [Contents](../SUMMARY.md) · [← 036](036%20Expanding%20a%20list%20comprehension%20into%20a%20loop.md) · [038 →](038%20Capturing%20the%20middle%20items%20with%20a%20star.md)

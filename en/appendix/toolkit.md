@@ -2,6 +2,8 @@
 
 # Reading libraries through a task
 
+[Workshop · 1.1](../appendix/studio.md)
+
 Run the standard-library lesson first. This is a selection and source-reading guide. Choose the component you need.
 
 [Five runnable framework labs](frameworks.md)

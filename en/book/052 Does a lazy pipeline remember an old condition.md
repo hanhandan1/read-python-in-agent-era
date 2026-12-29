@@ -112,6 +112,12 @@ The list tests against four immediately, retaining five and nine. Later reassign
 
 </details>
 
+## Independent review
+
+Change the threshold after constructing the filter. When is it read?
+
+[Workshop](../appendix/studio.md) · 056 Which value does lazy evaluation read?
+
 ---
 
 [简体中文](../../book/052%20%E7%94%9F%E6%88%90%E5%99%A8%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%B8%8E%E6%83%B0%E6%80%A7%E6%B1%82%E5%80%BC.md) · [Contents](../SUMMARY.md) · [← 051](051%20Where%20does%20execution%20resume%20after%20yield.md) · [053 →](053%20Where%20does%20a%20decorated%20name%20point.md)

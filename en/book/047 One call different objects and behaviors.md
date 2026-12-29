@@ -136,6 +136,12 @@ The compact renderer reads just the title, so the page remains in the record but
 
 </details>
 
+## Independent review
+
+Keep input fixed and swap the reporter. Does the caller rely on one implementation's formatting?
+
+[Workshop](../appendix/studio.md) · 063 Why does dispatch change the result?
+
 ---
 
 [简体中文](../../book/047%20%E5%A4%9A%E6%80%81%E4%B8%8E%E6%96%B9%E6%B3%95%E8%B0%83%E7%94%A8.md) · [Contents](../SUMMARY.md) · [← 046](046%20Finding%20the%20next%20implementation%20with%20super.md) · [048 →](048%20Composition%20with%20a%20retriever%20and%20an%20assistant.md)

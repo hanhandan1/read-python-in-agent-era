@@ -130,6 +130,12 @@ The cutoff now admits the runner-up with one matching term. B still leads with t
 
 </details>
 
+## Independent review
+
+Raise the candidate count from one to two. Distinguish retrieval hits from answer quality.
+
+[Workshop](../appendix/studio.md) · 103 Does first place guarantee relevance?
+
 ---
 
 [简体中文](../../book/107%20%E6%A3%80%E7%B4%A2%E6%8E%92%E5%BA%8F%E4%B8%8E%20Top%20K.md) · [Contents](../SUMMARY.md) · [← 106](106%20Chunking%20evidence%20for%20RAG.md) · [108 →](108%20Tracing%20a%20citation%20to%20the%20original%20sentence.md)

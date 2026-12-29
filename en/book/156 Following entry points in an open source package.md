@@ -104,6 +104,12 @@ The module remains reader.cli. The wrapper now resolves review. Verify that it e
 
 </details>
 
+## Independent review
+
+Split the entry point into module and object. Follow the changed right side to its definition.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/156%20%E6%B2%BF%E5%8C%85%E5%85%A5%E5%8F%A3%E8%AF%BB%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE.md) · [Contents](../SUMMARY.md) · [← 155](155%20Deployment%20and%20tail%20latency.md) · [157 →](157%20Reviewing%20an%20AI%20generated%20change.md)

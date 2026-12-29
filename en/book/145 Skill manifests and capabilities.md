@@ -96,6 +96,12 @@ All requirements are covered. The empty difference permits startup. Each call st
 
 </details>
 
+## Independent review
+
+Deny startup when required grants are absent. Remove unnecessary requests and retest.
+
+[Workshop](../appendix/studio.md) · 108 Which tools were granted?
+
 ---
 
 [简体中文](../../book/145%20Skill%20%E6%B8%85%E5%8D%95%E4%B8%8E%E5%B7%A5%E5%85%B7%E6%9D%83%E9%99%90.md) · [Contents](../SUMMARY.md) · [← 144](144%20MCP%20client%20and%20server%20roles.md) · [146 →](146%20Vector%20retrieval%20with%20an%20evidence%20threshold.md)

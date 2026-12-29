@@ -152,6 +152,12 @@ The search still runs and the log appears, but the wrapper falls through and ret
 
 </details>
 
+## Independent review
+
+Logging can succeed with a missing wrapper return. Assert what the caller receives.
+
+[Workshop](../appendix/studio.md) · 006 Who receives the decorated call?
+
 ---
 
 [简体中文](../../book/053%20%E8%A3%85%E9%A5%B0%E5%99%A8%E4%B8%8E%E5%87%BD%E6%95%B0%E5%8C%85%E8%A3%85.md) · [Contents](../SUMMARY.md) · [← 052](052%20Does%20a%20lazy%20pipeline%20remember%20an%20old%20condition.md) · [054 →](054%20How%20a%20decorator%20with%20arguments%20is%20built.md)

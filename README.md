@@ -2,22 +2,24 @@
 
 # Python，像看书一样在 Agent 开发中读懂代码
 
+[动手读代码 · 1.1](appendix/studio.md) · [下载 1.1 离线版](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.1.zip) · [直达 115 个实验](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#studio)
+
 > [!TIP]
-> **建议使用在线阅读网站 → [打开中文阅读器](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN)**
+> **正式版 1.1 → [打开中文阅读器](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN)**
 >
 > 无需安装 Python。点击「下一步」观察变量与输出，或切换到「改动版」比较两次运行。右上角可以切换中英文正文和深浅色主题。
 >
-> [第 19 章 · 试读字典取值](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#19)　·　[图解实验 · 变量与内存](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#lab1)　·　[下载离线版](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/heads/main.zip)
+> [第 19 章 · 试读字典取值](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#19)　·　[图解实验 · 变量与内存](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#lab1)　·　[下载离线版](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.1.zip)
 
 [![Python，像看书一样在 Agent 开发中读懂代码](assets/cover.svg)](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN)
 
-**[从第 1 章开始](book/001%20源码、解释器与%20print%20输出.md)　 ·　 [完整目录](SUMMARY.md)　 ·　 [五条学习路线](ROADMAP.md)　 ·　 [离线阅读器与图解](visualizations/README.md)**
+**[从第 1 章开始](book/001%20源码、解释器与%20print%20输出.md)　 ·　 [完整目录](SUMMARY.md)　 ·　 [六条学习路线](ROADMAP.md)　 ·　 [离线阅读器与图解](visualizations/README.md)**
 
 Agent 告诉你“查询已完成”，终端里也恰好有这五个字。你能从代码里找出它查了什么、查了几次、失败时又会说什么吗？
 
 这本书从这样的疑问出发。先学会把一行 Python 翻译成自己的话，再跟着一个值穿过函数、类和文件。最后，拿一个能运行的馆规助手，亲手验证 Agent 交来的修改有没有改变原来的行为。
 
-**正式版 1.0** · [阅读第 127 章起的工程实践](book/127%20%E4%BB%8E%E5%86%85%E5%AD%98%E9%87%8C%E7%9A%84%E5%AD%97%E8%8A%82%E5%88%B0%E7%A3%81%E7%9B%98%E4%B8%8A%E7%9A%84%E6%96%87%E4%BB%B6.md) · [贯穿项目](projects/assistant/README.md) · [库与源码](appendix/toolkit.md)。上方在线入口及离线阅读器提供相同教材。
+**正式版 1.1** · [阅读第 127 章起的工程实践](book/127%20%E4%BB%8E%E5%86%85%E5%AD%98%E9%87%8C%E7%9A%84%E5%AD%97%E8%8A%82%E5%88%B0%E7%A3%81%E7%9B%98%E4%B8%8A%E7%9A%84%E6%96%87%E4%BB%B6.md) · [贯穿项目](projects/assistant/README.md) · [库与源码](appendix/toolkit.md)。在线和离线阅读器均支持中英文切换。
 
 ## 先试读 10 分钟
 
@@ -28,6 +30,10 @@ Agent 告诉你“查询已完成”，终端里也恰好有这五个字。你�
 刚接触编程，可以先看[第一次打开 .py 文件](appendix/start.md)。已经跟着旧课程读到类与对象，可以从[第 43 章](book/043%20类与实例.md)接上。每篇按知识依赖分组，篇末有一道复盘题。
 
 ## 阅读器预览
+
+[![1.1 浅拷贝模拟，两份外层列表共享内层列表](assets/studio-11-zh.png)](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#lab4)
+
+试试实验 004。先选浅拷贝，走到第 3 步，观察 A 和 B 如何通过箭头指向内层列表 C。再换深拷贝，比较两次打印结果。
 
 | [逐行回放 · 第 19 章](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#19) | [深色模式 · 变量与内存](https://hanhandan1.github.io/read-python-in-agent-era/?lang=zh-CN#lab1) |
 |:---:|:---:|
@@ -65,7 +71,7 @@ Agent 告诉你“查询已完成”，终端里也恰好有这五个字。你�
 
 ## 在本机阅读
 
-[下载仓库](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/heads/main.zip)并解压，双击 [visualizations/index.html](visualizations/index.html)。用目录搜索、单步前进、回看变量，在原例和改动版之间切换。阅读器不连接模型，不执行外部代码。手机或电脑直接看 Markdown 也可以，图解有[静态版](visualizations/README.md)。
+[下载仓库](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.1.zip)并解压，双击 [visualizations/index.html](visualizations/index.html)。用目录搜索、单步前进、回看变量，在原例和改动版之间切换。阅读器不连接模型，不执行外部代码。手机或电脑直接看 Markdown 也可以，图解有[静态版](visualizations/README.md)。
 
 需要自己运行时，建议使用 CPython 3.13。在仓库根目录打开终端，按需执行一行。
 
@@ -82,6 +88,6 @@ python tests/check.py
 
 [知识点速查](cheatsheets/README.md) · [无注释练习](exercises/README.md) · [答案](solutions/README.md) · [深入原理](appendix/deeper.md) · [五个框架](appendix/frameworks.md) · [六个项目](projects/README.md) · [审查清单](appendix/review.md) · [参考资料](appendix/sources.md)
 
-正文为 25 篇 158 章，附 16 个交互实验，每章两份可运行代码。模型、网络和权限相关案例采用本地数据、规则或模拟响应，重点观察控制流、数据变化及证据。模拟结果不能用于判断真实模型质量。框架篇另有独立依赖，详见[环境说明](frameworks/README.md)。
+正文为 25 篇 158 章，附 115 个交互实验，每章两份可运行代码。模型、网络和权限相关案例采用本地数据、规则或模拟响应，重点观察控制流、数据变化及证据。模拟结果不能用于判断真实模型质量。框架篇另有独立依赖，详见[环境说明](frameworks/README.md)。
 
 [如何参与校订](CONTRIBUTING.md) · [修订记录](CHANGELOG.md)

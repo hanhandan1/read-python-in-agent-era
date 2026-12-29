@@ -130,6 +130,12 @@ Four becomes valid under the second patch. Three remains valid relative to the o
 
 </details>
 
+## Independent review
+
+Changing both comparator and bound can widen acceptance. List new inputs.
+
+[Workshop](../appendix/studio.md) · 111 Which symbol changes the behavior?
+
 ---
 
 [简体中文](../../book/116%20Git%20Diff%20%E5%AE%A1%E6%9F%A5.md) · [Contents](../SUMMARY.md) · [← 115](115%20Finding%20the%20error%20in%20a%20traceback.md) · [117 →](117%20Turning%20a%20bug%20into%20a%20regression%20test.md)

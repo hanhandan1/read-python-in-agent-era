@@ -126,6 +126,12 @@ Both simulated loads supply the entry marker, so each enters the branch.
 
 </details>
 
+## Independent review
+
+Simulate an imported worker. Separate initialization from running its main job.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/066%20%E6%A8%A1%E5%9D%97%E5%AF%BC%E5%85%A5%E4%B8%8E%E5%85%A5%E5%8F%A3%E4%BF%9D%E6%8A%A4.md) · [Contents](../SUMMARY.md) · [← 065](065%20Following%20a%20package%20path%20to%20a%20submodule.md) · [067 →](067%20Why%20does%20the%20project%20fail%20on%20another%20machine.md)

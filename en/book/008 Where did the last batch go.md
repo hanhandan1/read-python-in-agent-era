@@ -113,6 +113,12 @@ Twenty items fill four batches. Ordinary division still produces a float, but th
 
 </details>
 
+## Independent review
+
+Test zero, one, a full batch and one extra item. When would unconditional rounding up send an empty request?
+
+[Workshop](../appendix/studio.md) · 020 How many jobs are left in the last batch?
+
 ---
 
 [简体中文](../../book/008%20%E9%99%A4%E6%B3%95%E3%80%81%E6%95%B4%E9%99%A4%E4%B8%8E%E5%8F%96%E4%BD%99.md) · [Contents](../SUMMARY.md) · [← 007](007%20From%20source%20code%20to%20bytecode.md) · [009 →](009%20Why%20does%20the%20total%20cost%20look%20slightly%20off.md)

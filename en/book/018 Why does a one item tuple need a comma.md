@@ -104,6 +104,12 @@ The grouped expression is the string index. Its length is five and its first ele
 
 </details>
 
+## Independent review
+
+Pass one tool name to a batch. Does iteration yield the name or individual characters?
+
+[Workshop](../appendix/studio.md) · 037 What makes a one-item tuple?
+
 ---
 
 [简体中文](../../book/018%20%E5%85%83%E7%BB%84%E4%B8%8E%E5%8D%95%E5%85%83%E7%B4%A0%E5%85%83%E7%BB%84.md) · [Contents](../SUMMARY.md) · [← 017](017%20When%20does%20a%20list%20change%20in%20place.md) · [019 →](019%20Missing%20fields%20in%20dictionaries.md)

@@ -120,6 +120,12 @@ The second call now appends to a distinct object. first retains only question A 
 
 </details>
 
+## Independent review
+
+Simulate two users. A default list created at definition time can carry state across calls.
+
+[Workshop](../appendix/studio.md) · 053 Why does the default retain state?
+
 ---
 
 [简体中文](../../book/031%20%E5%8F%AF%E5%8F%98%E9%BB%98%E8%AE%A4%E5%8F%82%E6%95%B0.md) · [Contents](../SUMMARY.md) · [← 030](030%20Matching%20positional%20and%20keyword%20arguments.md) · [032 →](032%20Checking%20every%20return%20path.md)

@@ -144,6 +144,12 @@ Inspect supplied text and authorized tool results. A filename alone provides no 
 
 </details>
 
+## Independent review
+
+Send a valid JSON true as a duration. Check that booleans are rejected.
+
+[Workshop](../appendix/studio.md) · 094 Where is malformed output rejected?
+
 ---
 
 [简体中文](../../book/098%20%E7%BB%93%E6%9E%84%E5%8C%96%E8%BE%93%E5%87%BA%E6%A0%A1%E9%AA%8C.md) · [Contents](../SUMMARY.md) · [← 097](097%20How%20embedding%20directions%20capture%20similarity.md) · [099 →](099%20Who%20chooses%20the%20agent%20s%20next%20step.md)

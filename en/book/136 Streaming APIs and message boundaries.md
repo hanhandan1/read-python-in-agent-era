@@ -128,6 +128,12 @@ The framing rule requires a newline. The tail stays buffered. At connection clos
 
 </details>
 
+## Independent review
+
+Split a message at arbitrary bytes. Commit only after its delimiter and report leftover bytes.
+
+[Workshop](../appendix/studio.md) · 014 Which bytes remain in the buffer?
+
 ---
 
 [简体中文](../../book/136%20%E6%B5%81%E5%BC%8F%20API%20%E4%B8%8E%E6%B6%88%E6%81%AF%E8%BE%B9%E7%95%8C.md) · [Contents](../SUMMARY.md) · [← 135](135%20Adapters%20and%20dependency%20injection.md) · [137 →](137%20Unique%20constraints%20and%20duplicate%20writes.md)

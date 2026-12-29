@@ -136,6 +136,12 @@ Object creation still precedes entry. Only the final returned text changes to bo
 
 </details>
 
+## Independent review
+
+Log at the start of a coroutine body. Compare creation with awaiting.
+
+[Workshop](../appendix/studio.md) · 070 Does creating a coroutine run it?
+
 ---
 
 [简体中文](../../book/088%20%E5%8D%8F%E7%A8%8B%E4%B8%8E%20await.md) · [Contents](../SUMMARY.md) · [← 087](087%20Process%20boundaries%20and%20the%20GIL.md) · [089 →](089%20Waiting%20for%20tasks%20with%20gather.md)

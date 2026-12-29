@@ -114,6 +114,12 @@ Only the task field changes. The Friday deadline and format stay fixed. No model
 
 </details>
 
+## Independent review
+
+Change the instruction but keep the input fixed. Inspect the final prompt.
+
+[Workshop](../appendix/studio.md) · 090 Which instructions survive formatting?
+
 ---
 
 [简体中文](../../book/094%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E7%BB%84%E8%A3%85.md) · [Contents](../SUMMARY.md) · [← 093](093%20Dividing%20up%20the%20context%20window.md) · [095 →](095%20How%20attention%20combines%20clues.md)

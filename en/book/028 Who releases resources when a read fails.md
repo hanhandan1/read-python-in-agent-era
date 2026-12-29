@@ -164,6 +164,12 @@ continue skips the rest of one iteration. break exits the closest loop. Put a go
 
 </details>
 
+## Independent review
+
+Force a conversion failure and inspect closed. Cleanup must cover failure paths too.
+
+[Workshop](../appendix/studio.md) · 032 Who performs cleanup after failure?
+
 ---
 
 [简体中文](../../book/028%20finally%20%E4%B8%8E%E8%B5%84%E6%BA%90%E9%87%8A%E6%94%BE.md) · [Contents](../SUMMARY.md) · [← 027](027%20How%20exceptions%20change%20control%20flow.md) · [029 →](029%20When%20does%20a%20function%20run.md)

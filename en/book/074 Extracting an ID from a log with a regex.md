@@ -108,6 +108,12 @@ Removing the group changes what findall returns, even though the same two spans 
 
 </details>
 
+## Independent review
+
+Check whether extraction returns a capture group or the entire match.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/074%20%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%B8%8E%E5%88%86%E7%BB%84.md) · [Contents](../SUMMARY.md) · [← 073](073%20What%20do%20the%20quotes%20in%20JSON%20contain.md) · [075 →](075%20Why%20is%20the%20log%20message%20missing.md)

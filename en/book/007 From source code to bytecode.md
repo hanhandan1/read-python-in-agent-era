@@ -108,6 +108,12 @@ Find the write operation, destination and failure path. A message alone proves n
 
 </details>
 
+## Independent review
+
+Compare names in the two billing expressions. Which configuration does a constant multiplier silently ignore?
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/007%20%E7%BC%96%E8%AF%91%E4%B8%8E%E5%AD%97%E8%8A%82%E7%A0%81.md) · [Contents](../SUMMARY.md) · [← 006](006%20Where%20does%20a%20script%20start.md) · [008 →](008%20Where%20did%20the%20last%20batch%20go.md)

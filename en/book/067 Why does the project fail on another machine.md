@@ -120,6 +120,12 @@ The new floor excludes 3.10 in addition to 3.9. The 3.13 pair still passes.
 
 </details>
 
+## Independent review
+
+Test a version requirement right at the interpreter boundary.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/067%20%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E4%B8%8E%E7%89%88%E6%9C%AC%E5%85%BC%E5%AE%B9.md) · [Contents](../SUMMARY.md) · [← 066](066%20What%20does%20the%20main%20guard%20prevent.md) · [068 →](068%20Why%20is%20the%20string%20false%20truthy.md)

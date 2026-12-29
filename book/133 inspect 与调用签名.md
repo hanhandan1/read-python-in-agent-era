@@ -120,6 +120,12 @@ invalid
 
 </details>
 
+## 独立审查
+
+拼错关键字时检查失败发生在绑定阶段还是函数内部。
+
+[动手实验](../appendix/studio.md) · 052 签名绑定会提前拒绝什么？
+
 ---
 
 [English](../en/book/133%20Binding%20tool%20arguments%20with%20inspect.md) · [目录](../SUMMARY.md) · [← 132](132%20%E9%97%AD%E5%8C%85%E4%B8%8E%E5%AD%97%E8%8A%82%E7%A0%81%E5%8F%96%E5%80%BC.md) · [134 →](134%20%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E4%B8%8E%E4%BE%9D%E8%B5%96%E7%BA%A6%E6%9D%9F.md)

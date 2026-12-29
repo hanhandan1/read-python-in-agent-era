@@ -2,6 +2,14 @@
 
 # 编程助手实战 · 只改一个比较符
 
+[动手读代码 · 1.1](../../appendix/studio.md) · [steps.py](steps.py)
+
+在仓库根目录运行
+
+```powershell
+python projects/assistant/steps.py 16
+```
+
 **任务**　允许第 1 到第 3 次尝试，拒绝第 0、4 次。原函数漏掉 3。把程序运行在本项目目录，先看补丁，再批准这一份固定改动。示例从不修改读者的源文件。
 
 [主程序](main.py) · [MCP 双端](bridge.py) · [独立回归测试](test_main.py)

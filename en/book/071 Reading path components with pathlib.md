@@ -133,6 +133,12 @@ It removes .gz first, leaving .tar for the next replacement. The final name beco
 
 </details>
 
+## Independent review
+
+Rename a double-suffix archive and check which suffixes survive.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/071%20pathlib%20%E8%B7%AF%E5%BE%84%E8%A7%A3%E6%9E%90.md) · [Contents](../SUMMARY.md) · [← 070](070%20Why%20a%20second%20import%20reuses%20the%20module.md) · [072 →](072%20Where%20does%20the%20next%20read%20begin.md)

@@ -158,6 +158,12 @@ The registry contains no edit function. The first condition rejects it before an
 
 </details>
 
+## Independent review
+
+Substitute an edit for a search and verify rejection before dispatch.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/124%20%E6%A3%80%E7%B4%A2%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%9D%83%E9%99%90%E9%99%90%E5%88%B6.md) · [Contents](../SUMMARY.md) · [← 123](123%20Library%20assistant%204%20Stopping%20on%20conflicting%20evidence.md) · [125 →](125%20Library%20assistant%206%20Citing%20the%20exact%20sentence.md)

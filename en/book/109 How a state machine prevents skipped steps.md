@@ -145,6 +145,12 @@ PASS moves the draft from review to approved. The publish transition exists from
 
 </details>
 
+## Independent review
+
+Try publishing without approval. Check whether the rejected transition preserves state.
+
+[Workshop](../appendix/studio.md) · 105 Is the shortcut permitted?
+
 ---
 
 [简体中文](../../book/109%20%E7%8A%B6%E6%80%81%E6%9C%BA%E4%B8%8E%E7%8A%B6%E6%80%81%E8%BD%AC%E7%A7%BB.md) · [Contents](../SUMMARY.md) · [← 108](108%20Tracing%20a%20citation%20to%20the%20original%20sentence.md) · [110 →](110%20What%20agents%20pass%20to%20one%20another.md)

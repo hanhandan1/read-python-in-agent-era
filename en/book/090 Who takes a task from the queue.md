@@ -134,6 +134,12 @@ Page two arrives first and one item remains. Capacity is still three.
 
 </details>
 
+## Independent review
+
+A dequeued job may still be running. Distinguish retrieval from acknowledgement.
+
+[Workshop](../appendix/studio.md) · 044 Which end supplies the next job?
+
 ---
 
 [简体中文](../../book/090%20%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97%E4%B8%8E%E6%B6%88%E8%B4%B9%E8%80%85.md) · [Contents](../SUMMARY.md) · [← 089](089%20Waiting%20for%20tasks%20with%20gather.md) · [091 →](091%20How%20an%20update%20gets%20lost.md)

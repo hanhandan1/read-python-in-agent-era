@@ -150,6 +150,12 @@ With one slot, db displaces ai. The last ai is recomputed. Outputs agree but mis
 
 </details>
 
+## Independent review
+
+Alternate two requests. Does a small cache keep evicting the next needed item?
+
+[Workshop](../appendix/studio.md) · 086 Which computations did the cache save?
+
 ---
 
 [简体中文](../../book/118%20%E7%BC%93%E5%AD%98%E5%91%BD%E4%B8%AD%E4%B8%8E%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90.md) · [Contents](../SUMMARY.md) · [← 117](117%20Turning%20a%20bug%20into%20a%20regression%20test.md) · [119 →](119%20Following%20tool%20permissions%20to%20side%20effects.md)

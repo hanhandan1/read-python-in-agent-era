@@ -128,6 +128,12 @@ Left stripping leaves the space after preface and index. The positions remain st
 
 </details>
 
+## Independent review
+
+After swapping a pool worker, check whitespace at both ends and result order.
+
+[Workshop](../appendix/studio.md) · 068 Do submissions predict finish order?
+
 ---
 
 [简体中文](../../book/086%20%E7%BA%BF%E7%A8%8B%E6%B1%A0%E4%B8%8E%E4%BB%BB%E5%8A%A1%E7%BB%93%E6%9E%9C.md) · [Contents](../SUMMARY.md) · [← 085](085%20Who%20is%20waiting%20for%20whom.md) · [087 →](087%20Process%20boundaries%20and%20the%20GIL.md)

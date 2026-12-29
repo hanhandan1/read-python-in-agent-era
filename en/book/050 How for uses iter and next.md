@@ -119,6 +119,12 @@ No. list uses the original collection independently. The cursor still yields sum
 
 </details>
 
+## Independent review
+
+Preview one tool before handing the iterator downstream. Was the first item consumed by the preview?
+
+[Workshop](../appendix/studio.md) · 055 When does iteration end?
+
 ---
 
 [简体中文](../../book/050%20%E8%BF%AD%E4%BB%A3%E5%99%A8%E4%B8%8E%20next.md) · [Contents](../SUMMARY.md) · [← 049](049%20What%20can%20an%20abstract%20class%20enforce.md) · [051 →](051%20Where%20does%20execution%20resume%20after%20yield.md)

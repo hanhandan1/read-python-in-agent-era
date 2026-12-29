@@ -122,6 +122,12 @@ Both readers may see the same old value. Locate suspension points before the wri
 
 </details>
 
+## Independent review
+
+Two writers can read the same stale value. Treat read and update as one critical section.
+
+[Workshop](../appendix/studio.md) · 071 Why is one update lost?
+
 ---
 
 [简体中文](../../book/091%20%E7%AB%9E%E6%80%81%E6%9D%A1%E4%BB%B6%E4%B8%8E%E4%B8%A2%E5%A4%B1%E6%9B%B4%E6%96%B0.md) · [Contents](../SUMMARY.md) · [← 090](090%20Who%20takes%20a%20task%20from%20the%20queue.md) · [092 →](092%20How%20many%20tokens%20are%20in%20a%20sentence.md)

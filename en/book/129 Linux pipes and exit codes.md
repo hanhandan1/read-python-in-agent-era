@@ -98,6 +98,12 @@ The write came first and the buffer flushes on ordinary shutdown. The parent see
 
 </details>
 
+## Independent review
+
+Return a nonzero status alongside normal text. Which signal controls the pipeline?
+
+[Workshop](../appendix/studio.md) · 012 Does output imply a successful exit?
+
 ---
 
 [简体中文](../../book/129%20Linux%20%E7%AE%A1%E9%81%93%E4%B8%8E%E8%BF%9B%E7%A8%8B%E9%80%80%E5%87%BA%E7%A0%81.md) · [Contents](../SUMMARY.md) · [← 128](128%20Linux%20paths%20and%20working%20directories.md) · [130 →](130%20From%20a%20script%20to%20a%20command%20line%20question.md)

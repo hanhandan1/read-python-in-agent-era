@@ -105,6 +105,12 @@ It takes the newly appended final task, leaving the original pair in place.
 
 </details>
 
+## Independent review
+
+Queue A, B and C. Verify whether A or C runs first.
+
+[Workshop](../appendix/studio.md) · 036 Which item is removed first?
+
 ---
 
 [简体中文](../../book/017%20%E5%88%97%E8%A1%A8%E7%9A%84%E5%8E%9F%E5%9C%B0%E4%BF%AE%E6%94%B9.md) · [Contents](../SUMMARY.md) · [← 016](016%20Splitting%20and%20rejoining%20a%20configuration%20line.md) · [018 →](018%20Why%20does%20a%20one%20item%20tuple%20need%20a%20comma.md)

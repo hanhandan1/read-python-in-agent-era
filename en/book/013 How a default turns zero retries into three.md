@@ -104,6 +104,12 @@ Two survives or, enables the label through and and becomes False under not.
 
 </details>
 
+## Independent review
+
+Set retries to zero. Compare an explicit None check with or to detect a silent fallback.
+
+[Workshop](../appendix/studio.md) · 024 How do we keep an explicit zero?
+
 ---
 
 [简体中文](../../book/013%20%E7%9C%9F%E5%80%BC%E4%B8%8E%E7%9F%AD%E8%B7%AF%E6%B1%82%E5%80%BC.md) · [Contents](../SUMMARY.md) · [← 012](012%20Will%20a%20request%20at%20the%20limit%20pass.md) · [014 →](014%20Telling%20None%20zero%20and%20the%20empty%20string%20apart.md)

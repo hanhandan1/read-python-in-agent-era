@@ -108,6 +108,12 @@ Only the appendix was visited outside the plan. The shared index remains in the 
 
 </details>
 
+## Independent review
+
+Check set subtraction in both directions. Missing permissions and unexpected grants require different actions.
+
+[Workshop](../appendix/studio.md) · 039 Which set members are missing?
+
 ---
 
 [简体中文](../../book/020%20%E9%9B%86%E5%90%88%E5%8E%BB%E9%87%8D%E4%B8%8E%E5%B7%AE%E9%9B%86.md) · [Contents](../SUMMARY.md) · [← 019](019%20Missing%20fields%20in%20dictionaries.md) · [021 →](021%20Why%20did%20the%20backup%20change%20too.md)

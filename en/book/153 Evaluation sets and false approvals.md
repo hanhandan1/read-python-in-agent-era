@@ -114,6 +114,12 @@ Check receipts, target revision and authorization first.
 
 </details>
 
+## Independent review
+
+For tied totals, count false denials and false approvals separately and weigh their cost.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/153%20%E8%AF%84%E6%B5%8B%E9%9B%86%E4%B8%8E%E8%AF%AF%E6%94%BE%E8%A1%8C.md) · [Contents](../SUMMARY.md) · [← 152](152%20Checkpoints%20and%20failure%20recovery.md) · [154 →](154%20Ordering%20web%20and%20desktop%20events.md)

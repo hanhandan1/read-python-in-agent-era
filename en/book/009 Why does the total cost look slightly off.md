@@ -102,6 +102,12 @@ It compares equal to the same literal because both round the same way. That does
 
 </details>
 
+## Independent review
+
+Check billing in minor currency units. Printing 0.30 does not establish exact equality of two floats.
+
+[Workshop](../appendix/studio.md) · 021 Where does rounding occur?
+
 ---
 
 [简体中文](../../book/009%20%E6%B5%AE%E7%82%B9%E6%95%B0%E7%B2%BE%E5%BA%A6.md) · [Contents](../SUMMARY.md) · [← 008](008%20Where%20did%20the%20last%20batch%20go.md) · [010 →](010%20How%20many%20lines%20are%20in%20the%20log.md)

@@ -146,6 +146,12 @@ Explicitly passing the first list bypasses the second factory. Appending through
 
 </details>
 
+## Independent review
+
+A default factory cannot isolate an explicitly shared list. Pass the same list twice.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/062%20dataclass%20%E6%95%B0%E6%8D%AE%E7%B1%BB.md) · [Contents](../SUMMARY.md) · [← 061](061%20Expressing%20caller%20requirements%20with%20Protocol.md) · [063 →](063%20Validating%20an%20unknown%20page%20count.md)

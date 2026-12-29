@@ -164,6 +164,12 @@ No route owns the new path. The dispatcher falls through to 404 instead of recog
 
 </details>
 
+## Independent review
+
+Test absent paths separately from unsupported methods.
+
+[Workshop](../appendix/studio.md) · 079 Which handler serves this path?
+
 ---
 
 [简体中文](../../book/082%20%E8%B7%AF%E7%94%B1%E4%B8%8E%E8%AF%B7%E6%B1%82%E5%88%86%E6%B4%BE.md) · [Contents](../SUMMARY.md) · [← 081](081%20Does%20an%20empty%20page%20end%20the%20search.md) · [083 →](083%20Who%20fills%20in%20SQL%20placeholders.md)

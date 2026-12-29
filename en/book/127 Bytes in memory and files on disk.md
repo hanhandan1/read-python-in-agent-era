@@ -103,6 +103,12 @@ A occupies one byte and pi occupies two. The first three bytes form two whole ch
 
 </details>
 
+## Independent review
+
+After truncation, distinguish a missing final character from an incomplete byte sequence.
+
+[Workshop](../appendix/studio.md) · 058 Where are the bytes read from?
+
 ---
 
 [简体中文](../../book/127%20%E4%BB%8E%E5%86%85%E5%AD%98%E9%87%8C%E7%9A%84%E5%AD%97%E8%8A%82%E5%88%B0%E7%A3%81%E7%9B%98%E4%B8%8A%E7%9A%84%E6%96%87%E4%BB%B6.md) · [Contents](../SUMMARY.md) · [← 126](126%20Library%20assistant%207%20Rerunning%20tests%20after%20a%20merge.md) · [128 →](128%20Linux%20paths%20and%20working%20directories.md)

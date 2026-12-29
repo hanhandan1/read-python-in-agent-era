@@ -130,6 +130,12 @@ The inclusive test returns Manual unchanged. The other call still cuts at two ch
 
 </details>
 
+## Independent review
+
+Review whether width includes the suffix and test a short input. Keyword names should clarify units.
+
+[Workshop](../appendix/studio.md) · 046 Which value binds to each parameter?
+
 ---
 
 [简体中文](../../book/030%20%E4%BD%8D%E7%BD%AE%E5%8F%82%E6%95%B0%E4%B8%8E%E5%85%B3%E9%94%AE%E5%AD%97%E5%8F%82%E6%95%B0.md) · [Contents](../SUMMARY.md) · [← 029](029%20When%20does%20a%20function%20run.md) · [031 →](031%20How%20a%20default%20list%20remembers%20the%20previous%20user.md)

@@ -152,6 +152,12 @@ Follow the branch that ran. Printing writes to a stream. Falling off the end ret
 
 </details>
 
+## Independent review
+
+Add an empty branch, then a leaf. Predict each count change. Cyclic inputs need an additional guard.
+
+[Workshop](../appendix/studio.md) · 003 When does recursion unwind?
+
 ---
 
 [简体中文](../../book/035%20%E9%80%92%E5%BD%92%E4%B8%8E%E8%B0%83%E7%94%A8%E6%A0%88.md) · [Contents](../SUMMARY.md) · [← 034](034%20How%20a%20closure%20remembers%20the%20last%20call.md) · [036 →](036%20Expanding%20a%20list%20comprehension%20into%20a%20loop.md)

@@ -210,6 +210,12 @@ Trace the entry and data flow. Predict which test a minimal change breaks, then 
 
 </details>
 
+## Independent review
+
+Introduce overlapping keywords and rerun the suite to catch unintended matches.
+
+[Workshop](../appendix/studio.md) · 011 Which modules take part?
+
 ---
 
 [简体中文](../../book/126%20%E9%A6%86%E8%A7%84%E5%8A%A9%E6%89%8B%E9%9B%86%E6%88%90%E9%AA%8C%E6%94%B6.md) · [Contents](../SUMMARY.md) · [← 125](125%20Library%20assistant%206%20Citing%20the%20exact%20sentence.md) · [127 →](127%20Bytes%20in%20memory%20and%20files%20on%20disk.md)

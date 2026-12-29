@@ -142,6 +142,12 @@ It contributes no recognized terms. The explicit nonempty guard prevents any mat
 
 </details>
 
+## Independent review
+
+Ask a new question outside the supported topics. Check that no old topic is forced.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/122%20%E9%97%AE%E5%8F%A5%E8%A7%84%E8%8C%83%E5%8C%96%E4%B8%8E%E6%A3%80%E7%B4%A2.md) · [Contents](../SUMMARY.md) · [← 121](121%20Library%20assistant%202%20Filtering%20by%20access%20rights.md) · [123 →](123%20Library%20assistant%204%20Stopping%20on%20conflicting%20evidence.md)

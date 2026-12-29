@@ -118,6 +118,12 @@ Check types, versions, permissions and inputs.
 
 </details>
 
+## Independent review
+
+Change the response shape, update only the adapter and assert downstream text.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/135%20%E9%80%82%E9%85%8D%E5%99%A8%E4%B8%8E%E4%BE%9D%E8%B5%96%E6%B3%A8%E5%85%A5.md) · [Contents](../SUMMARY.md) · [← 134](134%20Environments%20and%20dependency%20constraints.md) · [136 →](136%20Streaming%20APIs%20and%20message%20boundaries.md)

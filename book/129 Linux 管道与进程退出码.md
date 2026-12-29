@@ -98,6 +98,12 @@ ready False
 
 </details>
 
+## 独立审查
+
+让子进程输出正常文本却返回非零状态，检查管道判定依据。
+
+[动手实验](../appendix/studio.md) · 012 如何区分正常输出与进程失败？
+
 ---
 
 [English](../en/book/129%20Linux%20pipes%20and%20exit%20codes.md) · [目录](../SUMMARY.md) · [← 128](128%20Linux%20%E8%B7%AF%E5%BE%84%E4%B8%8E%E5%B7%A5%E4%BD%9C%E7%9B%AE%E5%BD%95.md) · [130 →](130%20%E6%8A%8A%E8%84%9A%E6%9C%AC%E5%8F%98%E6%88%90%E5%91%BD%E4%BB%A4%E8%A1%8C%E9%97%AE%E7%AD%94.md)

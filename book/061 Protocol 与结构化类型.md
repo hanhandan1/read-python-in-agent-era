@@ -167,6 +167,12 @@ print(count(Sample()))
 
 </details>
 
+## 独立审查
+
+两个读取器都满足接口，尾随空白是否需要由调用方去掉？
+
+[动手实验](../appendix/studio.md) · 在本章展开调用栈与变量动画。
+
 ---
 
 [← 第 60 章](060%20TypeVar%20与泛型.md)　 /　 [全书目录](../SUMMARY.md)　 /　 [第 62 章 →](062%20dataclass%20数据类.md)

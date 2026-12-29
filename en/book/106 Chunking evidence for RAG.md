@@ -150,6 +150,12 @@ The middle window combining weekend opening and self-service returns is lost. Ea
 
 </details>
 
+## Independent review
+
+Change the stride and check whether the key phrase survives a chunk boundary.
+
+[Workshop](../appendix/studio.md) · 010 Which evidence reaches the answer?
+
 ---
 
 [简体中文](../../book/106%20RAG%20%E6%96%87%E6%9C%AC%E5%88%86%E5%9D%97.md) · [Contents](../SUMMARY.md) · [← 105](105%20Memory%20planning%20and%20stopping%20conditions.md) · [107 →](107%20Why%20ranking%20can%20miss%20the%20answer.md)

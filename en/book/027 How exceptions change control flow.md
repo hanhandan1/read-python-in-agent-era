@@ -122,6 +122,12 @@ The minus sign is valid integer syntax. Conversion succeeds and the success bran
 
 </details>
 
+## Independent review
+
+Malformed numbers and negative numbers are different. Validate the domain after parsing.
+
+[Workshop](../appendix/studio.md) · 031 Which line does the exception skip?
+
 ---
 
 [简体中文](../../book/027%20%E5%BC%82%E5%B8%B8%E6%8D%95%E8%8E%B7%E4%B8%8E%E5%88%86%E6%94%AF.md) · [Contents](../SUMMARY.md) · [← 026](026%20Skip%20one%20item%20or%20stop%20the%20search.md) · [028 →](028%20Who%20releases%20resources%20when%20a%20read%20fails.md)

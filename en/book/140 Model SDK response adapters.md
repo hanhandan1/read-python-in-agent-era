@@ -104,6 +104,12 @@ An empty collection yields needs_action. The host should inspect the stop reason
 
 </details>
 
+## Independent review
+
+A successful response can lack text. Avoid treating that as task completion.
+
+[Workshop](../appendix/studio.md) · 081 How do two response shapes converge?
+
 ---
 
 [简体中文](../../book/140%20%E6%A8%A1%E5%9E%8B%20SDK%20%E7%9A%84%E5%93%8D%E5%BA%94%E9%80%82%E9%85%8D.md) · [Contents](../SUMMARY.md) · [← 139](139%20Local%20inference%20and%20output%20projection.md) · [141 →](141%20Writing%20an%20agent%20observation%20loop.md)

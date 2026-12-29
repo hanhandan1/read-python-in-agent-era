@@ -124,6 +124,12 @@ The new vector points exactly along the query. The numerator and denominator are
 
 </details>
 
+## Independent review
+
+Scale a vector without rotating it. Compare dot product with cosine similarity.
+
+[Workshop](../appendix/studio.md) · 093 How do direction and length differ?
+
 ---
 
 [简体中文](../../book/097%20%E5%B5%8C%E5%85%A5%E5%90%91%E9%87%8F%E4%B8%8E%E4%BD%99%E5%BC%A6%E7%9B%B8%E4%BC%BC%E5%BA%A6.md) · [Contents](../SUMMARY.md) · [← 096](096%20From%20candidate%20scores%20to%20the%20next%20token.md) · [098 →](098%20Checking%20structured%20output.md)

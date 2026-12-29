@@ -1,6 +1,8 @@
 [简体中文](../ROADMAP.md) · [Contents](SUMMARY.md)
 
-# Five ways through the book
+# Six ways through the book
+
+[Workshop · 1.1](appendix/studio.md)
 
 Read in order on your first pass. Use these paths for review and return to prerequisite links if you get stuck.
 
@@ -9,6 +11,12 @@ Read in order on your first pass. Use these paths for review and return to prere
 [001 Who reads the first line of code?](book/001%20Who%20reads%20the%20first%20line%20of%20code.md) → [003 What happens to the old value when a name changes?](book/003%20What%20happens%20to%20the%20old%20value%20when%20a%20name%20changes.md) → [004 Why does typing 3 give us 33?](book/004%20Why%20does%20typing%203%20give%20us%2033.md) → [008 Where did the last batch go?](book/008%20Where%20did%20the%20last%20batch%20go.md) → [012 Will a request at the limit pass?](book/012%20Will%20a%20request%20at%20the%20limit%20pass.md) → [014 Telling None, zero and the empty string apart](book/014%20Telling%20None%20zero%20and%20the%20empty%20string%20apart.md) → [015 Reading slices with two boundaries](book/015%20Reading%20slices%20with%20two%20boundaries.md) → [017 When does a list change in place?](book/017%20When%20does%20a%20list%20change%20in%20place.md) → [019 Missing fields in dictionaries](book/019%20Missing%20fields%20in%20dictionaries.md) → [022 Which matching rule wins?](book/022%20Which%20matching%20rule%20wins.md) → [023 Tracking a growing list of results](book/023%20Tracking%20a%20growing%20list%20of%20results.md) → [027 How exceptions change control flow](book/027%20How%20exceptions%20change%20control%20flow.md) → [029 When does a function run?](book/029%20When%20does%20a%20function%20run.md) → [032 Checking every return path](book/032%20Checking%20every%20return%20path.md) → [036 Expanding a list comprehension into a loop](book/036%20Expanding%20a%20list%20comprehension%20into%20a%20loop.md) → [043 Why create two instances of the same class?](book/043%20Why%20create%20two%20instances%20of%20the%20same%20class.md) → [127 Bytes in memory and files on disk](book/127%20Bytes%20in%20memory%20and%20files%20on%20disk.md) → [128 Linux paths and working directories](book/128%20Linux%20paths%20and%20working%20directories.md) → [129 Linux pipes and exit codes](book/129%20Linux%20pipes%20and%20exit%20codes.md) → [130 From a script to a command-line question](book/130%20From%20a%20script%20to%20a%20command%20line%20question.md)
 
 **Checkpoint**　Explain the input, filter and output in chapter 36. Then run one CLI query.
+
+## Read Python quickly
+
+[003 What happens to the old value when a name changes?](book/003%20What%20happens%20to%20the%20old%20value%20when%20a%20name%20changes.md) → [012 Will a request at the limit pass?](book/012%20Will%20a%20request%20at%20the%20limit%20pass.md) → [019 Missing fields in dictionaries](book/019%20Missing%20fields%20in%20dictionaries.md) → [026 Skip one item or stop the search?](book/026%20Skip%20one%20item%20or%20stop%20the%20search.md) → [029 When does a function run?](book/029%20When%20does%20a%20function%20run.md) → [030 Matching positional and keyword arguments](book/030%20Matching%20positional%20and%20keyword%20arguments.md) → [033 What does a name mean inside a function?](book/033%20What%20does%20a%20name%20mean%20inside%20a%20function.md) → [039 Reading * and ** in tool calls](book/039%20Reading%20and%20in%20tool%20calls.md) → [044 Who supplies self in a method call?](book/044%20Who%20supplies%20self%20in%20a%20method%20call.md) → [057 What do type annotations guarantee?](book/057%20What%20do%20type%20annotations%20guarantee.md) → [064 Which name does import introduce?](book/064%20Which%20name%20does%20import%20introduce.md) → [066 What does the main guard prevent?](book/066%20What%20does%20the%20main%20guard%20prevent.md) → [073 What do the quotes in JSON contain?](book/073%20What%20do%20the%20quotes%20in%20JSON%20contain.md) → [079 When is an HTTP request actually sent?](book/079%20When%20is%20an%20HTTP%20request%20actually%20sent.md) → [113 Following calls from entry point to data source](book/113%20Following%20calls%20from%20entry%20point%20to%20data%20source.md)
+
+Trace one value from the call site to the final output.
 
 ## Reading an agent-generated repository
 

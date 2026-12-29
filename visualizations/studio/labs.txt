@@ -1,0 +1,128 @@
+# group | lesson | question in Chinese | question in English | optional simulation
+基础语法|Python basics
+3|两个名字何时分开？|When do two names diverge?|alias
+1|哪一步才把文字写到屏幕？|When does text reach the screen?
+2|参数的顺序怎样改变输出？|How does argument order shape the output?
+4|数字与文本的加号有什么不同？|What does plus mean for strings and numbers?
+8|最后一批还有几个任务？|How many jobs are left in the last batch?
+9|舍入发生在哪一步？|Where does rounding occur?
+10|换行符是一个字符还是两个？|How long is a newline?
+11|表达式什么时候变成文本？|When does the expression turn into text?
+13|怎样保留用户设置的零？|How do we keep an explicit zero?
+14|空值、零和空串能互换吗？|Are None, zero and empty text interchangeable?
+程序执行|Control flow
+23|哪一轮把元素加入结果？|Which iteration appends a value?|loop
+129|如何区分正常输出与进程失败？|Does output imply a successful exit?
+6|直接启动与导入走哪条路？|Does the entry guard run?
+12|边界值会被放行吗？|Is the boundary included?
+22|哪个分支最先命中？|Which branch wins?
+25|循环在哪一轮停止？|Which iteration ends the loop?
+26|跳过一次还是停止整个搜索？|Skip one item or end the search?
+27|异常跳过了哪一行？|Which line does the exception skip?
+28|出错时谁来释放资源？|Who performs cleanup after failure?
+42|结构匹配选中了哪种消息？|Which message pattern matches?
+数据结构|Data structures
+131|如何沿最少的边到达目标？|Which nodes are reached first?|graph
+15|切片的右端点取到了吗？|Does the slice include the end?
+16|去掉空白后还剩几个字段？|What survives trimming and splitting?
+17|出队顺序为何重要？|Which item is removed first?
+18|括号里为什么要有逗号？|What makes a one-item tuple?
+19|缺少评分与评分为空如何区分？|Missing score or explicit None?|score
+20|还缺哪几个集合成员？|Which set members are missing?
+37|重复键留下的是哪条记录？|Which duplicate wins?
+38|星号收到了哪些中间项？|What lands in the starred variable?
+40|排序键改变了什么？|How does the sort key affect order?
+77|计数并列时谁在前？|Which count wins a tie?
+90|从队首还是队尾取任务？|Which end supplies the next job?|structures
+函数与调用|Functions
+35|递归在哪一层开始返回？|When does recursion unwind?|recursion
+53|装饰前后的调用入口相同吗？|Who receives the decorated call?
+29|定义函数时会执行函数体吗？|Does a definition run its body?
+30|参数如何逐个绑定？|Which value binds to each parameter?
+32|哪条路径没有返回值？|Which path has no explicit return?
+34|闭包在下次调用时记住了什么？|What survives in the closure?
+39|双星号如何展开关键字参数？|How are keyword arguments unpacked?
+51|第二次取值从哪里继续？|Where does the generator resume?
+54|装饰器工厂先执行哪一层？|What runs first in the factory?
+133|签名绑定会提前拒绝什么？|What does argument binding reject?
+内存与引用|Memory
+21|外层独立为何内层联动？|Which nested object is shared?|copy
+31|默认参数为何留有旧内容？|Why does the default retain state?
+33|同名变量究竟在第几层？|Which scope owns this name?
+50|迭代器何时耗尽？|When does iteration end?
+52|惰性求值读取的是新值吗？|Which value does lazy evaluation read?
+70|缓存中保存了哪个模块？|Which module survives a second import?
+127|字节写入后从哪里读回？|Where are the bytes read from?
+132|自由变量从哪个单元取值？|Where does the free variable live?|gc
+面向对象|Objects
+45|会话共享的是哪一份历史？|Which history do the sessions share?|history
+43|两个实例的状态会相互影响吗？|Are the instances independent?
+44|谁传入了 self？|Who supplies self?
+46|super 接下来调用谁？|Where does super continue?
+47|同一次调用为何返回不同内容？|Why does dispatch change the result?
+48|检索器是在何处装配的？|Where does the retriever enter?
+49|哪些类不能被实例化？|Which class cannot be instantiated?
+56|真假测试触发了哪个方法？|What does a truth test call?
+并发与异步|Concurrency
+89|并发等待节省了多少时间？|How much waiting can overlap?|time
+85|哪些步骤可以同时等待？|Which waits can overlap?
+86|任务提交顺序等于结束顺序吗？|Do submissions predict finish order?
+87|进程间共享了什么？|What crosses the process boundary?
+88|创建协程会开始执行吗？|Does creating a coroutine run it?
+91|两次写入为何只增加一次？|Why is one update lost?|race
+111|超时后重试会重复扣费吗？|Can a retry charge twice?
+147|并行交接时哪个版本会被拒绝？|Which stale handoff is refused?
+152|恢复任务时从哪里继续？|Where does recovery resume?
+154|旧响应如何覆盖新界面？|Can a stale reply replace a new one?
+网络通信|Networking
+79|请求从构造到返回经过哪些站点？|How does a request travel?|http
+136|分片末尾的半条消息留在哪里？|Which bytes remain in the buffer?|stream
+78|查询词里的特殊字符去了哪里？|How are reserved characters encoded?
+80|状态码成功时正文一定有效吗？|Does success guarantee a valid body?
+81|遇到空页还能继续翻页吗？|Does an empty page end pagination?
+82|路径由谁分派到函数？|Which handler serves this path?
+100|模型请求从哪里离开程序？|Where is the model boundary?|socket
+140|两种响应如何适配成一份文本？|How do two response shapes converge?|sse
+数据库|Databases
+83|值什么时候绑定到问号？|When are query values bound?|index
+84|提交和回滚分别留下什么？|What survives commit or rollback?|tx
+137|相同编号写入两次会怎样？|What if a key is inserted twice?|lock
+143|过期记录对谁可见？|Who can see an expired record?
+118|缓存命中省下了几次计算？|Which computations did the cache save?
+155|哪一个样本决定尾部延迟？|Which observation determines tail latency?
+大模型原理|Language models
+92|分词怎样改变编号序列？|How does segmentation change IDs?|tokens
+93|窗口里还能放下多少内容？|How much context fits?|window
+94|最终发出的提示包含了什么？|Which instructions survive formatting?
+95|混合后的信息来自哪些位置？|Which positions contribute most?|attention
+96|温度如何改变抽样分布？|How does temperature change sampling?|temp
+97|向量方向与长度有何区别？|How do direction and length differ?|vector
+98|结构化结果在哪里被拒绝？|Where is malformed output rejected?
+138|一个编号如何查到整行向量？|How does an ID select a vector?|embed
+139|哪个候选的得分最高？|Which output score is largest?|cache
+142|提示过长时保留哪一段？|What is retained when space runs out?
+Agent 与检索|Agents and retrieval
+99|模型建议何时成为工具调用？|When does a proposal become an action?|agent
+106|哪段证据会进入回答？|Which evidence reaches the answer?|rag
+144|乱序响应属于哪个请求？|Which request owns each reply?|mcp
+101|缺少必填参数还能执行吗？|Can a required argument be omitted?
+102|未知工具名能否执行？|Can an unknown tool run?
+103|回填结果时为什么要带编号？|Why attach a call ID?
+104|客户端将工具名传给了谁？|Where does the client send the name?
+105|停止条件在哪一轮生效？|Which turn triggers the stop?
+107|排名第一的文档就是答案吗？|Does first place guarantee relevance?
+108|引用可以追到原文吗？|Can the citation be traced?
+109|允许跳过中间状态吗？|Is the shortcut permitted?
+110|下一位协作者收到了什么？|What reaches the next agent?
+141|观察结果如何改变下一次决策？|How does observation change the plan?
+145|清单允许了哪些工具？|Which tools were granted?
+146|证据不足时会返回什么？|What if the evidence is too weak?
+软件工程|Software engineering
+126|跨文件调用经过哪些模块？|Which modules take part?
+158|修复了 3 为什么还要测 4？|Why test 4 after fixing 3?|patch
+115|异常最初在哪一行出现？|Where did the exception originate?
+116|哪一个符号改变了行为？|Which symbol changes the behavior?
+117|怎样写一个能复现缺陷的测试？|Which test reproduces the bug?
+150|语法树指向哪处改动？|Which node identifies the edit?
+151|批准旧补丁可以放行新补丁吗？|Can a prior approval authorize a new patch?
+157|验收标准覆盖了哪些边界？|Which boundaries are under test?

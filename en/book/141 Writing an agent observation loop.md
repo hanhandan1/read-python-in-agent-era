@@ -120,6 +120,12 @@ Turn one only records an observation. Without another turn to answer, the loop e
 
 </details>
 
+## Independent review
+
+A tool observation is present without a final answer. Test turn exhaustion.
+
+[Workshop](../appendix/studio.md) · 107 How does observation change the plan?
+
 ---
 
 [简体中文](../../book/141%20%E6%89%8B%E5%86%99%20Agent%20%E7%9A%84%E8%A7%82%E5%AF%9F%E5%BE%AA%E7%8E%AF.md) · [Contents](../SUMMARY.md) · [← 140](140%20Model%20SDK%20response%20adapters.md) · [142 →](142%20Choosing%20prompt%20context.md)

@@ -120,6 +120,12 @@ incomplete
 
 </details>
 
+## 独立审查
+
+观察事件已有结果却没有最终答复。测试轮次耗尽后的状态。
+
+[动手实验](../appendix/studio.md) · 107 观察结果如何改变下一次决策？
+
 ---
 
 [English](../en/book/141%20Writing%20an%20agent%20observation%20loop.md) · [目录](../SUMMARY.md) · [← 140](140%20%E6%A8%A1%E5%9E%8B%20SDK%20%E7%9A%84%E5%93%8D%E5%BA%94%E9%80%82%E9%85%8D.md) · [142 →](142%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%B8%8E%E4%B8%8A%E4%B8%8B%E6%96%87%E5%8F%96%E8%88%8D.md)

@@ -112,6 +112,12 @@ Only the nested argument changes. The tool name, method and illustrative request
 
 </details>
 
+## Independent review
+
+Check page bounds inside the tool. Protocol matching cannot validate business rules.
+
+[Workshop](../appendix/studio.md) · 101 Where does the client send the name?
+
 ---
 
 [简体中文](../../book/104%20MCP%20%E6%B6%88%E6%81%AF%E4%B8%8E%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8.md) · [Contents](../SUMMARY.md) · [← 103](103%20Why%20a%20tool%20result%20needs%20a%20call%20ID.md) · [105 →](105%20Memory%20planning%20and%20stopping%20conditions.md)

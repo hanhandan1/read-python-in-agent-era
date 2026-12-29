@@ -124,6 +124,12 @@ The missing ID gets pending. The year stays associated with b.
 
 </details>
 
+## Independent review
+
+Drop one result. Confirm the other is never assigned to the wrong request.
+
+[Workshop](../appendix/studio.md) · 100 Why attach a call ID?
+
 ---
 
 [简体中文](../../book/103%20%E8%B0%83%E7%94%A8%E7%BC%96%E5%8F%B7%E4%B8%8E%E7%BB%93%E6%9E%9C%E5%9B%9E%E5%A1%AB.md) · [Contents](../SUMMARY.md) · [← 102](102%20Resolving%20a%20tool%20name%20to%20a%20function.md) · [104 →](104%20Tracing%20MCP%20messages%20to%20a%20tool.md)

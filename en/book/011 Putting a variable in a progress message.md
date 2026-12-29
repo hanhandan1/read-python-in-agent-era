@@ -108,6 +108,12 @@ Fixed-point formatting gives 0.667. The ratio printed beside the message still r
 
 </details>
 
+## Independent review
+
+If formatting turns 0.35 into 35%, what would an extra multiplication do? Check the stored unit.
+
+[Workshop](../appendix/studio.md) · 023 When does the expression turn into text?
+
 ---
 
 [简体中文](../../book/011%20f-string%20%E6%A0%BC%E5%BC%8F%E5%8C%96.md) · [Contents](../SUMMARY.md) · [← 010](010%20How%20many%20lines%20are%20in%20the%20log.md) · [012 →](012%20Will%20a%20request%20at%20the%20limit%20pass.md)

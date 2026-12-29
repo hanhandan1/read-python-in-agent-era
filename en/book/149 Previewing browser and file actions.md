@@ -103,6 +103,12 @@ Both buttons match. A real download also needs a controlled directory, filename 
 
 </details>
 
+## Independent review
+
+Put identical buttons in two regions. Preview only when the target is ambiguous.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/149%20%E6%B5%8F%E8%A7%88%E5%99%A8%E6%93%8D%E4%BD%9C%E4%B8%8E%E6%96%87%E4%BB%B6%E9%A2%84%E6%BC%94.md) · [Contents](../SUMMARY.md) · [← 148](148%20Reading%20framework%20scheduling%20through%20state%20graphs.md) · [150 →](150%20Locating%20edits%20with%20the%20AST.md)

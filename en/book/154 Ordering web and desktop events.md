@@ -115,6 +115,12 @@ The second result appears first and is overwritten by the late first response.
 
 </details>
 
+## Independent review
+
+Return an older request last. Only the current request may update the view.
+
+[Workshop](../appendix/studio.md) · 075 Can a stale reply replace a new one?
+
 ---
 
 [简体中文](../../book/154%20%E5%89%8D%E7%AB%AF%E4%B8%8E%E6%A1%8C%E9%9D%A2%E4%BA%8B%E4%BB%B6%E7%9A%84%E5%85%88%E5%90%8E%E9%A1%BA%E5%BA%8F.md) · [Contents](../SUMMARY.md) · [← 153](153%20Evaluation%20sets%20and%20false%20approvals.md) · [155 →](155%20Deployment%20and%20tail%20latency.md)

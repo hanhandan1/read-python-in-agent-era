@@ -113,6 +113,12 @@ Assignment creates an instance attribute on a. The class list visible through b 
 
 </details>
 
+## Independent review
+
+Reproduce history leakage across sessions. Inspect the instance then the class. Compare append with rebinding.
+
+[Workshop](../appendix/studio.md) · 005 Which history do the sessions share?
+
 ---
 
 [简体中文](../../book/045%20%E7%B1%BB%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%AE%9E%E4%BE%8B%E5%B1%9E%E6%80%A7.md) · [Contents](../SUMMARY.md) · [← 044](044%20Who%20supplies%20self%20in%20a%20method%20call.md) · [046 →](046%20Finding%20the%20next%20implementation%20with%20super.md)

@@ -130,6 +130,12 @@ The key exists, so get returns its empty value. Only the title and separator rem
 
 </details>
 
+## Independent review
+
+Test citation formatting with missing attribution and empty text.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/059%20TypedDict%20%E4%B8%8E%E5%8F%AF%E9%80%89%E9%94%AE.md) · [Contents](../SUMMARY.md) · [← 058](058%20Optional%20arguments%20and%20nullable%20values.md) · [060 →](060%20Linking%20input%20and%20output%20with%20a%20type%20variable.md)

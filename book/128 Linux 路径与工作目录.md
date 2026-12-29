@@ -98,6 +98,12 @@ print(posixpath.normpath(path))
 
 </details>
 
+## 独立审查
+
+从项目根目录和测试目录各解析一次相对路径。
+
+[动手实验](../appendix/studio.md) · 在本章展开调用栈与变量动画。
+
 ---
 
 [English](../en/book/128%20Linux%20paths%20and%20working%20directories.md) · [目录](../SUMMARY.md) · [← 127](127%20%E4%BB%8E%E5%86%85%E5%AD%98%E9%87%8C%E7%9A%84%E5%AD%97%E8%8A%82%E5%88%B0%E7%A3%81%E7%9B%98%E4%B8%8A%E7%9A%84%E6%96%87%E4%BB%B6.md) · [129 →](129%20Linux%20%E7%AE%A1%E9%81%93%E4%B8%8E%E8%BF%9B%E7%A8%8B%E9%80%80%E5%87%BA%E7%A0%81.md)

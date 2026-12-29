@@ -96,6 +96,12 @@ Only before moves to done. The original state still says queued.
 
 </details>
 
+## Independent review
+
+Rebind a task state after saving a snapshot. Which string does the earlier name still reference?
+
+[Workshop](../appendix/studio.md) · 001 When do two names diverge?
+
 ---
 
 [简体中文](../../book/003%20%E8%B5%8B%E5%80%BC%E4%B8%8E%E5%8F%98%E9%87%8F%E7%BB%91%E5%AE%9A.md) · [Contents](../SUMMARY.md) · [← 002](002%20Reading%20a%20call%20from%20its%20parentheses.md) · [004 →](004%20Why%20does%20typing%203%20give%20us%2033.md)

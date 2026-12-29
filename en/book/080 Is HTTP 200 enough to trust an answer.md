@@ -168,6 +168,12 @@ The status stays 200. The field now meets the string contract and passes. The em
 
 </details>
 
+## Independent review
+
+Validate fields after HTTP success. Numeric text is still text.
+
+[Workshop](../appendix/studio.md) · 077 Does success guarantee a valid body?
+
 ---
 
 [简体中文](../../book/080%20HTTP%20%E7%8A%B6%E6%80%81%E4%B8%8E%E5%93%8D%E5%BA%94%E6%A0%A1%E9%AA%8C.md) · [Contents](../SUMMARY.md) · [← 079](079%20When%20is%20an%20HTTP%20request%20actually%20sent.md) · [081 →](081%20Does%20an%20empty%20page%20end%20the%20search.md)

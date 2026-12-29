@@ -140,6 +140,12 @@ The ASCII escape for the euro sign occupies six characters. All characters now e
 
 </details>
 
+## Independent review
+
+Inspect payload bytes. Escaping can change the transmitted length.
+
+[Workshop](../appendix/studio.md) · 008 How does a request travel?
+
 ---
 
 [简体中文](../../book/079%20HTTP%20%E8%AF%B7%E6%B1%82%E6%9E%84%E9%80%A0%E4%B8%8E%E5%8F%91%E9%80%81.md) · [Contents](../SUMMARY.md) · [← 078](078%20What%20happens%20to%20in%20a%20search%20query.md) · [080 →](080%20Is%20HTTP%20200%20enough%20to%20trust%20an%20answer.md)

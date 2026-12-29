@@ -126,6 +126,12 @@ The entire list occupies one position in a one-element tuple. Keyword options st
 
 </details>
 
+## Independent review
+
+Count the arguments in a call. A single sequence and several unpacked positional arguments bind differently.
+
+[Workshop](../appendix/studio.md) · 049 How are keyword arguments unpacked?
+
 ---
 
 [简体中文](../../book/039%20%E5%8F%AF%E5%8F%98%E5%8F%82%E6%95%B0%E4%B8%8E%E5%8F%82%E6%95%B0%E8%A7%A3%E5%8C%85.md) · [Contents](../SUMMARY.md) · [← 038](038%20Capturing%20the%20middle%20items%20with%20a%20star.md) · [040 →](040%20The%20key%20function%20behind%20a%20sort.md)

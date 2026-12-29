@@ -146,6 +146,12 @@ Verify permission, actual tool execution and a valid receipt.
 
 </details>
 
+## Independent review
+
+What status represents a tool call with no budget left to summarize?
+
+[Workshop](../appendix/studio.md) · 102 Which turn triggers the stop?
+
 ---
 
 [简体中文](../../book/105%20%E8%AE%B0%E5%BF%86%E3%80%81%E8%AE%A1%E5%88%92%E4%B8%8E%E5%81%9C%E6%AD%A2%E6%9D%A1%E4%BB%B6.md) · [Contents](../SUMMARY.md) · [← 104](104%20Tracing%20MCP%20messages%20to%20a%20tool.md) · [106 →](106%20Chunking%20evidence%20for%20RAG.md)

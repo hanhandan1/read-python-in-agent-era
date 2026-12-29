@@ -138,6 +138,12 @@ In a simple filtered comprehension the filter runs before the expression. Reject
 
 </details>
 
+## Independent review
+
+Correct shape does not guarantee a valid quantity. Exercise the guard with zero and negative numbers.
+
+[Workshop](../appendix/studio.md) · 033 Which message pattern matches?
+
 ---
 
 [简体中文](../../book/042%20match%20%E6%A8%A1%E5%BC%8F%E5%8C%B9%E9%85%8D.md) · [Contents](../SUMMARY.md) · [← 041](041%20What%20does%20the%20walrus%20operator%20save.md) · [043 →](043%20Why%20create%20two%20instances%20of%20the%20same%20class.md)

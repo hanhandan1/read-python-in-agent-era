@@ -100,6 +100,12 @@ The protected tests also changed. Confirm an explicit reason to modify acceptanc
 
 </details>
 
+## Independent review
+
+Inspect file scope after passing tests. Add an unrelated change as a counterexample.
+
+[Workshop](../appendix/studio.md) · 115 Which boundaries are under test?
+
 ---
 
 [简体中文](../../book/157%20%E8%AE%A9%20AI%20%E6%94%B9%E5%8A%A8%E5%8F%AF%E4%BB%A5%E9%AA%8C%E6%94%B6.md) · [Contents](../SUMMARY.md) · [← 156](156%20Following%20entry%20points%20in%20an%20open%20source%20package.md) · [158 →](158%20Closing%20the%20repair%20loop.md)

@@ -143,6 +143,12 @@ Breaking at the blank prevents B from being read. Only A has reached the list.
 
 </details>
 
+## Independent review
+
+Put one malformed record between two valid ones. Check whether the last item still runs.
+
+[Workshop](../appendix/studio.md) · 030 Skip one item or end the search?
+
 ---
 
 [简体中文](../../book/026%20continue%20%E4%B8%8E%20break.md) · [Contents](../SUMMARY.md) · [← 025](025%20Finding%20the%20exit%20from%20a%20while%20loop.md) · [027 →](027%20How%20exceptions%20change%20control%20flow.md)

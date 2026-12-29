@@ -154,6 +154,12 @@ The index supplies its fallback. The assistant still adds its usual prefix.
 
 </details>
 
+## Independent review
+
+Inject a retriever that returns no hits. Can the assistant report insufficient evidence?
+
+[Workshop](../appendix/studio.md) · 064 Where does the retriever enter?
+
 ---
 
 [简体中文](../../book/048%20%E5%AF%B9%E8%B1%A1%E7%BB%84%E5%90%88%E4%B8%8E%E5%A7%94%E6%89%98.md) · [Contents](../SUMMARY.md) · [← 047](047%20One%20call%20different%20objects%20and%20behaviors.md) · [049 →](049%20What%20can%20an%20abstract%20class%20enforce.md)

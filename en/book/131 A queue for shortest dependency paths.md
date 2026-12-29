@@ -133,6 +133,12 @@ The index still leads to the database in two hops instead of one. The back edge 
 
 </details>
 
+## Independent review
+
+Remove the direct edge and trace the remaining path via another node.
+
+[Workshop](../appendix/studio.md) · 013 Which nodes are reached first?
+
 ---
 
 [简体中文](../../book/131%20%E9%98%9F%E5%88%97%E4%B8%8E%E6%9C%80%E7%9F%AD%E4%BE%9D%E8%B5%96%E8%B7%AF%E5%BE%84.md) · [Contents](../SUMMARY.md) · [← 130](130%20From%20a%20script%20to%20a%20command%20line%20question.md) · [132 →](132%20Closure%20cells%20in%20bytecode.md)

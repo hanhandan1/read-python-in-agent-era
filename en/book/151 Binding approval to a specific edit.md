@@ -114,6 +114,12 @@ The first accepted attempt consumes the grant. A matching revision alone cannot 
 
 </details>
 
+## Independent review
+
+Reuse an approval twice. The first success cannot authorize the second action.
+
+[Workshop](../appendix/studio.md) · 114 Can a prior approval authorize a new patch?
+
 ---
 
 [简体中文](../../book/151%20%E6%8A%8A%E5%AE%A1%E6%89%B9%E7%BB%91%E5%AE%9A%E5%88%B0%E5%85%B7%E4%BD%93%E6%94%B9%E5%8A%A8.md) · [Contents](../SUMMARY.md) · [← 150](150%20Locating%20edits%20with%20the%20AST.md) · [152 →](152%20Checkpoints%20and%20failure%20recovery.md)

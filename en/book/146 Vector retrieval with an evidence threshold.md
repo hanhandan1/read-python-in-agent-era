@@ -104,6 +104,12 @@ Tests still wins at 0.8. The higher cutoff changes only whether its evidence rea
 
 </details>
 
+## Independent review
+
+Raise the threshold with ranking fixed. Even the top hit may fail.
+
+[Workshop](../appendix/studio.md) · 109 What if the evidence is too weak?
+
 ---
 
 [简体中文](../../book/146%20%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E9%97%A8%E6%A7%9B.md) · [Contents](../SUMMARY.md) · [← 145](145%20Skill%20manifests%20and%20capabilities.md) · [147 →](147%20Versioned%20handoffs%20between%20agents.md)

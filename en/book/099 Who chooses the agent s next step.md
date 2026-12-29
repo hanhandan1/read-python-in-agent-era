@@ -157,6 +157,12 @@ The lookup stores the fallback as an observation. The next turn reports it witho
 
 </details>
 
+## Independent review
+
+Where should an unknown topic stop? Separate lookup, observation and final answer.
+
+[Workshop](../appendix/studio.md) · 009 When does a proposal become an action?
+
 ---
 
 [简体中文](../../book/099%20Agent%20%E5%86%B3%E7%AD%96%E5%BE%AA%E7%8E%AF.md) · [Contents](../SUMMARY.md) · [← 098](098%20Checking%20structured%20output.md) · [100 →](100%20Where%20does%20a%20model%20call%20begin%20and%20end.md)

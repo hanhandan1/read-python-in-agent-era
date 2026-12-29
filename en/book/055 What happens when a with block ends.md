@@ -156,6 +156,12 @@ The data appears inside the block before close. The outer print then receives No
 
 </details>
 
+## Independent review
+
+Can the next step use the result after cleanup? Printing alone does not return it.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/055%20with%20%E4%B8%8E%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86%E5%99%A8.md) · [Contents](../SUMMARY.md) · [← 054](054%20How%20a%20decorator%20with%20arguments%20is%20built.md) · [056 →](056%20The%20special%20methods%20behind%20len%20and%20if.md)

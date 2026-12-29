@@ -97,6 +97,12 @@ floor gives two full pages. The final three records get no page.
 
 </details>
 
+## Independent review
+
+Split 11 tasks into batches of five. Which batch would rounding down lose?
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/005%20import%20%E4%B8%8E%E6%A0%87%E5%87%86%E5%BA%93.md) · [Contents](../SUMMARY.md) · [← 004](004%20Why%20does%20typing%203%20give%20us%2033.md) · [006 →](006%20Where%20does%20a%20script%20start.md)

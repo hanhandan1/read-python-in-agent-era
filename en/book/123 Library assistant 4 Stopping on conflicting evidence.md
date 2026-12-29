@@ -148,6 +148,12 @@ The second record no longer contains return. Only R1 matches both terms, so the 
 
 </details>
 
+## Independent review
+
+Two rules mention weekends. Do they concern the same action?
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/123%20%E9%A6%86%E8%A7%84%E5%86%B2%E7%AA%81%E5%A4%84%E7%90%86.md) · [Contents](../SUMMARY.md) · [← 122](122%20Library%20assistant%203%20Matching%20everyday%20language%20to%20rules.md) · [124 →](124%20Library%20assistant%205%20Calling%20a%20restricted%20search%20tool.md)

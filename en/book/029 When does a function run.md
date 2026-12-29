@@ -126,6 +126,12 @@ Each call runs the print even though trimming an already clean string leaves its
 
 </details>
 
+## Independent review
+
+Clean the same input twice. Compare results and count any logging or billing side effects.
+
+[Workshop](../appendix/studio.md) · 045 Does a definition run its body?
+
 ---
 
 [简体中文](../../book/029%20%E5%87%BD%E6%95%B0%E5%AE%9A%E4%B9%89%E4%B8%8E%E8%B0%83%E7%94%A8.md) · [Contents](../SUMMARY.md) · [← 028](028%20Who%20releases%20resources%20when%20a%20read%20fails.md) · [030 →](030%20Matching%20positional%20and%20keyword%20arguments.md)

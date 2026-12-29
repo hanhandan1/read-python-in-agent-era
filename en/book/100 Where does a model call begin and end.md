@@ -132,6 +132,12 @@ The new query selects the editors entry. The same cleanup removes its padding.
 
 </details>
 
+## Independent review
+
+Replace the fixture sender. Only the boundary adapter should know the wire format.
+
+[Workshop](../appendix/studio.md) · 080 Where is the model boundary?
+
 ---
 
 [简体中文](../../book/100%20%E6%A8%A1%E5%9E%8B%E8%AF%B7%E6%B1%82%E4%B8%8E%E5%93%8D%E5%BA%94.md) · [Contents](../SUMMARY.md) · [← 099](099%20Who%20chooses%20the%20agent%20s%20next%20step.md) · [101 →](101%20Required%20fields%20in%20a%20tool%20description.md)

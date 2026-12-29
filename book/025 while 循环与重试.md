@@ -150,6 +150,12 @@ print(attempts, ok)
 
 </details>
 
+## 独立审查
+
+检索一直失败时，找出每条路径上减少预算的语句，尤其检查提前跳过的分支。
+
+[动手实验](../appendix/studio.md) · 029 循环在哪一轮停止？
+
 ---
 
 [← 第 24 章](024%20range%20与%20enumerate.md)　 /　 [全书目录](../SUMMARY.md)　 /　 [第 26 章 →](026%20continue%20与%20break.md)

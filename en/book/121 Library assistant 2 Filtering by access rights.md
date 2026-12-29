@@ -156,6 +156,12 @@ The allowed set explicitly includes internal material. Such an expansion needs a
 
 </details>
 
+## Independent review
+
+Filter by visibility before ranking. Add a private record to test isolation.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/121%20%E9%A6%86%E8%A7%84%E8%B5%84%E6%96%99%E6%9D%83%E9%99%90%E7%AD%9B%E9%80%89.md) · [Contents](../SUMMARY.md) · [← 120](120%20Library%20assistant%201%20Acceptance%20criteria.md) · [122 →](122%20Library%20assistant%203%20Matching%20everyday%20language%20to%20rules.md)

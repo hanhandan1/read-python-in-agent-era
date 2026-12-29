@@ -118,6 +118,12 @@ The server already computed the text. Rejecting a mismatched reply cannot undo a
 
 </details>
 
+## Independent review
+
+Shift a response ID. A tool may have run even though the client must reject the reply.
+
+[Workshop](../appendix/studio.md) · 015 Which request owns each reply?
+
 ---
 
 [简体中文](../../book/144%20MCP%20%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%B8%8E%E6%9C%8D%E5%8A%A1%E7%AB%AF%E5%88%86%E5%B7%A5.md) · [Contents](../SUMMARY.md) · [← 143](143%20Memory%20isolation%20and%20expiry.md) · [145 →](145%20Skill%20manifests%20and%20capabilities.md)

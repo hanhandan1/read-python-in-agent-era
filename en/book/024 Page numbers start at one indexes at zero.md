@@ -126,6 +126,12 @@ Only the labels change to ten through twelve. The original indices and page orde
 
 </details>
 
+## Independent review
+
+Start displayed ranks at 10. Check their conversion back to list offsets.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/024%20range%20%E4%B8%8E%20enumerate.md) · [Contents](../SUMMARY.md) · [← 023](023%20Tracking%20a%20growing%20list%20of%20results.md) · [025 →](025%20Finding%20the%20exit%20from%20a%20while%20loop.md)

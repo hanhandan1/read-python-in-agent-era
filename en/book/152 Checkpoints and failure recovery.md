@@ -116,6 +116,12 @@ The checkpoint still points at step two but the receipt skips it. This replay us
 
 </details>
 
+## Independent review
+
+Restart after a completed step and inspect receipts to avoid duplicate effects.
+
+[Workshop](../appendix/studio.md) · 074 Where does recovery resume?
+
 ---
 
 [简体中文](../../book/152%20%E6%A3%80%E6%9F%A5%E7%82%B9%E4%B8%8E%E6%95%85%E9%9A%9C%E6%81%A2%E5%A4%8D.md) · [Contents](../SUMMARY.md) · [← 151](151%20Binding%20approval%20to%20a%20specific%20edit.md) · [153 →](153%20Evaluation%20sets%20and%20false%20approvals.md)

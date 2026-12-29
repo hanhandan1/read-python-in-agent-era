@@ -108,6 +108,12 @@ They create an empty string. join still inserts a separator on either side of th
 
 </details>
 
+## Independent review
+
+Repeated separators can encode an empty field. Decide whether to keep, reject or remove it.
+
+[Workshop](../appendix/studio.md) · 035 What survives trimming and splitting?
+
 ---
 
 [简体中文](../../book/016%20%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%8B%86%E5%88%86%E4%B8%8E%E6%8B%BC%E6%8E%A5.md) · [Contents](../SUMMARY.md) · [← 015](015%20Reading%20slices%20with%20two%20boundaries.md) · [017 →](017%20When%20does%20a%20list%20change%20in%20place.md)

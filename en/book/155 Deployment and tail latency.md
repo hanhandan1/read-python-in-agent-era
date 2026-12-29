@@ -100,6 +100,12 @@ Rank nineteen of twenty is ten with one slow sample and nine hundred with two. T
 
 </details>
 
+## Independent review
+
+Mark the percentile observation in sorted order before adding another slow request.
+
+[Workshop](../appendix/studio.md) · 087 Which observation determines tail latency?
+
 ---
 
 [简体中文](../../book/155%20%E9%83%A8%E7%BD%B2%E7%9B%91%E6%8E%A7%E4%B8%8E%E5%B0%BE%E9%83%A8%E5%BB%B6%E8%BF%9F.md) · [Contents](../SUMMARY.md) · [← 154](154%20Ordering%20web%20and%20desktop%20events.md) · [156 →](156%20Following%20entry%20points%20in%20an%20open%20source%20package.md)

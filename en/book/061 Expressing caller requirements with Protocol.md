@@ -151,6 +151,12 @@ Two spaces on each side contribute four extra characters when strip is omitted.
 
 </details>
 
+## Independent review
+
+Both readers meet the interface. Who trims trailing whitespace?
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/061%20Protocol%20%E4%B8%8E%E7%BB%93%E6%9E%84%E5%8C%96%E7%B1%BB%E5%9E%8B.md) · [Contents](../SUMMARY.md) · [← 060](060%20Linking%20input%20and%20output%20with%20a%20type%20variable.md) · [062 →](062%20Where%20do%20dataclass%20methods%20come%20from.md)

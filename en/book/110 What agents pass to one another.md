@@ -148,6 +148,12 @@ The authoritative record now says closed. The proposal still says open, so equal
 
 </details>
 
+## Independent review
+
+A source changed under the same ID. Verify version or content during handoff.
+
+[Workshop](../appendix/studio.md) · 106 What reaches the next agent?
+
 ---
 
 [简体中文](../../book/110%20%E5%A4%9A%20Agent%20%E5%8D%8F%E4%BD%9C%E4%B8%8E%E4%BA%A4%E6%8E%A5.md) · [Contents](../SUMMARY.md) · [← 109](109%20How%20a%20state%20machine%20prevents%20skipped%20steps.md) · [111 →](111%20Retries%20budgets%20and%20duplicate%20charges.md)

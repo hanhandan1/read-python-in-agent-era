@@ -100,6 +100,12 @@ The strings retain both zeros in 0303. The integer has value 3 either way, so th
 
 </details>
 
+## Independent review
+
+A page number can be numeric. A ticket ID may need its leading zero. Decide before converting either.
+
+[Workshop](../appendix/studio.md) · 019 What does plus mean for strings and numbers?
+
 ---
 
 [简体中文](../../book/004%20%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%8E%E6%95%B4%E6%95%B0%E8%BD%AC%E6%8D%A2.md) · [Contents](../SUMMARY.md) · [← 003](003%20What%20happens%20to%20the%20old%20value%20when%20a%20name%20changes.md) · [005 →](005%20Tracing%20a%20tool%20back%20to%20its%20import.md)

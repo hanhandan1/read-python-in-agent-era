@@ -124,6 +124,12 @@ No. The clock still says eighteen but now at UTC plus eight, so equality fails.
 
 </details>
 
+## Independent review
+
+Compare timestamps after a timezone change. Relabeling can alter the instant.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/076%20%E6%97%A5%E6%9C%9F%E4%B8%8E%E6%97%B6%E5%8C%BA%E8%BD%AC%E6%8D%A2.md) · [Contents](../SUMMARY.md) · [← 075](075%20Why%20is%20the%20log%20message%20missing.md) · [077 →](077%20The%20most%20frequent%20tool%20and%20the%20first%20tool.md)

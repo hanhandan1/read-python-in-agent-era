@@ -104,6 +104,12 @@ The vocabulary stays fixed. Scores move from four and one to two and two. On a t
 
 </details>
 
+## Independent review
+
+Change the hidden vector. Check the vocabulary independently of output ranking.
+
+[Workshop](../appendix/studio.md) · 096 Which output score is largest?
+
 ---
 
 [简体中文](../../book/139%20%E6%9C%AC%E5%9C%B0%E6%8E%A8%E7%90%86%E4%B8%8E%E8%BE%93%E5%87%BA%E6%8A%95%E5%BD%B1.md) · [Contents](../SUMMARY.md) · [← 138](138%20Vector%20shapes%20and%20embedding%20lookup.md) · [140 →](140%20Model%20SDK%20response%20adapters.md)

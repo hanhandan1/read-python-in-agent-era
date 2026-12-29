@@ -158,6 +158,12 @@ The second page now returns None as its successor. The loop ends before C can su
 
 </details>
 
+## Independent review
+
+An empty page may carry another cursor. Consult the pagination contract.
+
+[Workshop](../appendix/studio.md) · 078 Does an empty page end pagination?
+
 ---
 
 [简体中文](../../book/081%20%E6%B8%B8%E6%A0%87%E5%88%86%E9%A1%B5%E4%B8%8E%E7%BB%88%E6%AD%A2%E6%9D%A1%E4%BB%B6.md) · [Contents](../SUMMARY.md) · [← 080](080%20Is%20HTTP%20200%20enough%20to%20trust%20an%20answer.md) · [082 →](082%20Mapping%20a%20route%20to%20a%20handler.md)

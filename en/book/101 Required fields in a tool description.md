@@ -114,6 +114,12 @@ Adding page to required exposes its absence. Describing its type alone never req
 
 </details>
 
+## Independent review
+
+Reject missing required fields before invoking an updated tool.
+
+[Workshop](../appendix/studio.md) · 098 Can a required argument be omitted?
+
 ---
 
 [简体中文](../../book/101%20%E5%B7%A5%E5%85%B7%E5%8F%82%E6%95%B0%E4%B8%8E%E5%BF%85%E5%A1%AB%E9%A1%B9.md) · [Contents](../SUMMARY.md) · [← 100](100%20Where%20does%20a%20model%20call%20begin%20and%20end.md) · [102 →](102%20Resolving%20a%20tool%20name%20to%20a%20function.md)

@@ -96,6 +96,12 @@ The bound rejects 2.2 and the exclusion removes 2.1. Only 2.0 remains. Real prer
 
 </details>
 
+## Independent review
+
+Place a version exactly at the upper bound and test whether it is included.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/134%20%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E4%B8%8E%E4%BE%9D%E8%B5%96%E7%BA%A6%E6%9D%9F.md) · [Contents](../SUMMARY.md) · [← 133](133%20Binding%20tool%20arguments%20with%20inspect.md) · [135 →](135%20Adapters%20and%20dependency%20injection.md)

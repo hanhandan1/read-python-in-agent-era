@@ -142,6 +142,12 @@ The first test still detects blank input. The second measures the untrimmed leng
 
 </details>
 
+## Independent review
+
+Create a message matching both rules. Can a second if overwrite the earlier decision?
+
+[Workshop](../appendix/studio.md) · 028 Which branch wins?
+
 ---
 
 [简体中文](../../book/022%20%E6%9D%A1%E4%BB%B6%E5%88%86%E6%94%AF.md) · [Contents](../SUMMARY.md) · [← 021](021%20Why%20did%20the%20backup%20change%20too.md) · [023 →](023%20Tracking%20a%20growing%20list%20of%20results.md)

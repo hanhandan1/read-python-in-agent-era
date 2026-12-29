@@ -110,6 +110,12 @@ A still precedes C. Both now come before B. The original input list never moves.
 
 </details>
 
+## Independent review
+
+Add tied hits and check both sort direction and stable tie order.
+
+[Workshop](../appendix/studio.md) · 042 How does the sort key affect order?
+
 ---
 
 [简体中文](../../book/040%20lambda%20%E4%B8%8E%E6%8E%92%E5%BA%8F%E9%94%AE.md) · [Contents](../SUMMARY.md) · [← 039](039%20Reading%20and%20in%20tool%20calls.md) · [041 →](041%20What%20does%20the%20walrus%20operator%20save.md)

@@ -127,6 +127,12 @@ Inspect directory, encoding, syntax, top-level type and field types independentl
 
 </details>
 
+## Independent review
+
+Read a missing Counter key via indexing and get. Inspect the resulting types.
+
+[Workshop](../appendix/studio.md) · 043 Which count wins a tie?
+
 ---
 
 [简体中文](../../book/077%20Counter%20%E9%A2%91%E6%AC%A1%E7%BB%9F%E8%AE%A1.md) · [Contents](../SUMMARY.md) · [← 076](076%20One%20instant%20two%20calendar%20dates.md) · [078 →](078%20What%20happens%20to%20in%20a%20search%20query.md)

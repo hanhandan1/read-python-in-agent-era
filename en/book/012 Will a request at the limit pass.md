@@ -101,6 +101,12 @@ A request for exactly eight now fails. Smaller positive requests still pass.
 
 </details>
 
+## Independent review
+
+Replay a request exactly at quota. A strict inequality can reject the last permitted attempt.
+
+[Workshop](../appendix/studio.md) · 027 Is the boundary included?
+
 ---
 
 [简体中文](../../book/012%20%E9%93%BE%E5%BC%8F%E6%AF%94%E8%BE%83%E4%B8%8E%E8%BE%B9%E7%95%8C.md) · [Contents](../SUMMARY.md) · [← 011](011%20Putting%20a%20variable%20in%20a%20progress%20message.md) · [013 →](013%20How%20a%20default%20turns%20zero%20retries%20into%20three.md)

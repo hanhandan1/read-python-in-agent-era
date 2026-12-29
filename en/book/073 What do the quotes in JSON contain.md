@@ -128,6 +128,12 @@ The outer encoder escapes the inner quotes. One loads call leaves JSON text inst
 
 </details>
 
+## Independent review
+
+Inspect the type after one decode. Text can reveal double serialization.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/073%20JSON%20%E7%BC%96%E8%A7%A3%E7%A0%81.md) · [Contents](../SUMMARY.md) · [← 072](072%20Where%20does%20the%20next%20read%20begin.md) · [074 →](074%20Extracting%20an%20ID%20from%20a%20log%20with%20a%20regex.md)

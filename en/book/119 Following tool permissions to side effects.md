@@ -141,6 +141,12 @@ Try the limit itself and its nearest legal neighbors. Equality is the deciding c
 
 </details>
 
+## Independent review
+
+Approve draft A and switch to B. Check both target and operation.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/119%20%E5%B7%A5%E5%85%B7%E6%9D%83%E9%99%90%E4%B8%8E%E5%89%AF%E4%BD%9C%E7%94%A8.md) · [Contents](../SUMMARY.md) · [← 118](118%20Finding%20repeated%20work%20with%20cache%20statistics.md) · [120 →](120%20Library%20assistant%201%20Acceptance%20criteria.md)

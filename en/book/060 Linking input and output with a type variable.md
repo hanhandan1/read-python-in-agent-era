@@ -137,6 +137,12 @@ Yes. Index minus one selects the last element. The number becomes nine after add
 
 </details>
 
+## Independent review
+
+A generic element type cannot tell first from last. Assert the selected value.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/060%20TypeVar%20%E4%B8%8E%E6%B3%9B%E5%9E%8B.md) · [Contents](../SUMMARY.md) · [← 059](059%20Describing%20a%20dictionary%20with%20TypedDict.md) · [061 →](061%20Expressing%20caller%20requirements%20with%20Protocol.md)

@@ -142,6 +142,12 @@ for number, title in enumerate(pages, start=10):
 
 </details>
 
+## 独立审查
+
+结果页展示从 10 开始的编号。回读原列表前检查展示编号与下标的换算。
+
+[动手实验](../appendix/studio.md) · 在本章展开调用栈与变量动画。
+
 ---
 
 [← 第 23 章](023%20for%20循环与筛选.md)　 /　 [全书目录](../SUMMARY.md)　 /　 [第 25 章 →](025%20while%20循环与重试.md)

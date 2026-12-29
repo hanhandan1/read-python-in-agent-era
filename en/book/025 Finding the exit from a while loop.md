@@ -134,6 +134,12 @@ The second failure exhausts a budget of two. The third result is never read.
 
 </details>
 
+## Independent review
+
+Assume lookup always fails. Locate the budget decrement on each path, especially early exits.
+
+[Workshop](../appendix/studio.md) · 029 Which iteration ends the loop?
+
 ---
 
 [简体中文](../../book/025%20while%20%E5%BE%AA%E7%8E%AF%E4%B8%8E%E9%87%8D%E8%AF%95.md) · [Contents](../SUMMARY.md) · [← 024](024%20Page%20numbers%20start%20at%20one%20indexes%20at%20zero.md) · [026 →](026%20Skip%20one%20item%20or%20stop%20the%20search.md)

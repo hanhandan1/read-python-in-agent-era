@@ -112,6 +112,12 @@ Its full name is urllib.parse, matching the function's module here. The identity
 
 </details>
 
+## Independent review
+
+Check the qualified module name and parent package before resolving a relative import.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/065%20%E5%8C%85%E4%B8%8E%E5%AD%90%E6%A8%A1%E5%9D%97.md) · [Contents](../SUMMARY.md) · [← 064](064%20Which%20name%20does%20import%20introduce.md) · [066 →](066%20What%20does%20the%20main%20guard%20prevent.md)

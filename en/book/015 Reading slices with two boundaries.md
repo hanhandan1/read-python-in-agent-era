@@ -115,6 +115,12 @@ Index seven holds a hyphen. Moving the stop to eight includes it without affecti
 
 </details>
 
+## Independent review
+
+Append a check digit to the ticket. Would a wider slice accidentally include it in the ID?
+
+[Workshop](../appendix/studio.md) · 034 Does the slice include the end?
+
 ---
 
 [简体中文](../../book/015%20%E7%B4%A2%E5%BC%95%E4%B8%8E%E5%88%87%E7%89%87.md) · [Contents](../SUMMARY.md) · [← 014](014%20Telling%20None%20zero%20and%20the%20empty%20string%20apart.md) · [016 →](016%20Splitting%20and%20rejoining%20a%20configuration%20line.md)

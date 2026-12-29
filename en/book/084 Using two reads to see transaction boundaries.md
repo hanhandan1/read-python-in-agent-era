@@ -161,6 +161,12 @@ Check the business response and transaction commit. Query the stored result inde
 
 </details>
 
+## Independent review
+
+Query after rollback to verify the visible state.
+
+[Workshop](../appendix/studio.md) · 083 What survives commit or rollback?
+
 ---
 
 [简体中文](../../book/084%20%E4%BA%8B%E5%8A%A1%E6%8F%90%E4%BA%A4%E4%B8%8E%E5%9B%9E%E6%BB%9A.md) · [Contents](../SUMMARY.md) · [← 083](083%20Who%20fills%20in%20SQL%20placeholders.md) · [085 →](085%20Who%20is%20waiting%20for%20whom.md)

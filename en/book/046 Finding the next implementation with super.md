@@ -133,6 +133,12 @@ Both leading and trailing spaces remain inside the tagged result. repr makes the
 
 </details>
 
+## Independent review
+
+If a subclass loses a common prefix, trace the method resolution order and locate the skipped super call.
+
+[Workshop](../appendix/studio.md) · 062 Where does super continue?
+
 ---
 
 [简体中文](../../book/046%20%E7%BB%A7%E6%89%BF%E4%B8%8E%20super.md) · [Contents](../SUMMARY.md) · [← 045](045%20Why%20do%20two%20sessions%20share%20a%20history.md) · [047 →](047%20One%20call%20different%20objects%20and%20behaviors.md)

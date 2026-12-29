@@ -1,0 +1,158 @@
+工具说“已执行”时，先找真正的调用。只写一个字符串能在脚本里留下日志吗？|A tool claims success. Find the call that actually emits the log. Would a bare string in a script do that?
+检查分隔符和行尾。把两次输出拼成一条协议消息，消费方能否看出边界？|Inspect separators and line endings. Would a consumer know where the first message ends?
+保存任务快照后再给状态重新赋值。先前的名字还指向哪个字符串？|Rebind a task state after saving a snapshot. Which string does the earlier name still reference?
+页码可以转成整数，工单编号可能要保留前导零。哪一个字段不宜强制转换？|A page number can be numeric. A ticket ID may need its leading zero. Decide before converting either.
+给 11 个任务每批分 5 个位置。向下取整会漏掉哪一批？|Split 11 tasks into batches of five. Which batch would rounding down lose?
+把模块当成插件导入。检查入口条件能否避免导入时就启动任务。|Import the module as a plug-in. Check that the entry guard prevents a job from starting on import.
+比较两个计费表达式的名称表。固定倍数会让哪一个配置项失效？|Compare names in the two billing expressions. Which configuration does a constant multiplier silently ignore?
+给批处理补测 0、1、整批、整批加 1。无条件加一会生成哪种空请求？|Test zero, one, a full batch and one extra item. When would unconditional rounding up send an empty request?
+用最小货币单位核算。显示成 0.30 并不能证明底层浮点值精确相等。|Check billing in minor currency units. Printing 0.30 does not establish exact equality of two floats.
+日志中的反斜杠和真实换行会产生几条记录？用 repr 检查分隔符。|Count actual line breaks in a log. Use repr to distinguish a literal backslash from a newline.
+若面板把 0.35 显示成 35%，再乘 100 会发生什么？先确认存储单位。|If formatting turns 0.35 into 35%, what would an extra multiplication do? Check the stored unit.
+测试配额恰好用完的请求。要求允许最后一次时，严格小于会提早拒绝。|Replay a request exactly at quota. A strict inequality can reject the last permitted attempt.
+用户指定零次重试。把 or 改成显式 None 判断，再看是否偷偷恢复默认值。|Set retries to zero. Compare an explicit None check with or to detect a silent fallback.
+分别提交 None、0 和空串，写出工具契约中哪个代表未设置。|Pass None, zero and empty text separately. Identify which one the tool treats as unset.
+给工单尾部追加校验位。右端点多走一位会不会把它当成编号？|Append a check digit to the ticket. Would a wider slice accidentally include it in the ID?
+连续分隔符可能表示空字段。先决定丢弃、保留还是拒绝，再清洗参数。|Repeated separators can encode an empty field. Decide whether to keep, reject or remove it.
+把列表当任务队列时，分别入队 A、B、C。检查第一项究竟是 A 还是 C。|Queue A, B and C. Verify whether A or C runs first.
+单个工具名传给批处理前，检查迭代得到的是完整名字还是一个个字符。|Pass one tool name to a batch. Does iteration yield the name or individual characters?
+让 AI 用 get 加默认值后再加 10。分别测试缺键、None 和 0。只有缺键会启用默认值，None 加整数会抛出 TypeError。|Ask for a default via get, then add 10. Test an absent key, None and zero. Only absence selects the default. None plus an integer raises TypeError.
+检查权限差集的方向。缺少的能力和意外多出的能力需要不同处置。|Check set subtraction in both directions. Missing permissions and unexpected grants require different actions.
+为助手保存一份工具清单再追加工具。验证外层字典和内层列表各自的身份。|Save a tool registry and append a tool. Check identity separately for the outer dictionary and nested list.
+构造同时命中两条规则的消息。第二个 if 会不会覆盖先前判定？|Create a message matching both rules. Can a second if overwrite the earlier decision?
+给标签输入空串和重复值。过滤空值不能保证唯一，还要决定是否保留顺序。|Feed empty and duplicate tags. Filtering blanks does not ensure uniqueness or define ordering.
+结果页展示从 10 开始的编号。回读原列表前检查展示编号与下标的换算。|Start displayed ranks at 10. Check their conversion back to list offsets.
+检索一直失败时，找出每条路径上减少预算的语句，尤其检查提前跳过的分支。|Assume lookup always fails. Locate the budget decrement on each path, especially early exits.
+把一项坏输入放在两项好输入之间。最后一项能否处理，取决于退出的是哪一层。|Put one malformed record between two valid ones. Check whether the last item still runs.
+非数字和负数字符串是两类错误。int 成功后还要检查业务范围。|Malformed numbers and negative numbers are different. Validate the domain after parsing.
+故意使转换失败，再检查 closed。资源释放不能只覆盖成功路径。|Force a conversion failure and inspect closed. Cleanup must cover failure paths too.
+对相同输入连续清洗两次，比较结果。函数额外写日志或计费时也要检查副作用次数。|Clean the same input twice. Compare results and count any logging or billing side effects.
+关键字能明确单位和含义。复核 width 是否包含后缀，并用短输入测试。|Review whether width includes the suffix and test a short input. Keyword names should clarify units.
+连续模拟两个用户。默认列表在定义时产生，第二次调用可能读到前一次内容。|Simulate two users. A default list created at definition time can carry state across calls.
+让检索找不到标题。没有显式返回值时，调用者如何区分无结果与执行失败？|Force a search miss. How can the caller distinguish an implicit None from a failure?
+删掉函数中的同名局部赋值，观察配置读取落到哪一层作用域。|Remove the same-name local assignment. Which scope now supplies the configuration?
+两位用户分别需要计数器。比较复制函数引用与重新调用工厂，检查状态有没有隔离。|Give each user a counter. Compare aliasing a function with calling its factory twice.
+给树加一个空分支，再加一个叶节点，分别预测计数变化。含环输入还需额外防护。|Add an empty branch, then a leaf. Predict each count change. Cyclic inputs need an additional guard.
+在筛选阈值放入恰好相等的记录。仅测试两侧无法区分大于和大于等于。|Include an exact threshold hit. Values on either side alone cannot distinguish > from >=.
+重复注册同名工具。字典保留最后写入的值，先判断是否允许覆盖。|Register the same tool twice. A dictionary retains the last assignment. Decide if overriding is allowed.
+消息仅含首尾两项时，中间列表为空。消费方不能盲取第一个工具。|A message with only endpoints yields an empty middle list. Avoid indexing its first tool.
+检查日志里的参数个数。传入一整个序列与展开为多个位置参数会形成不同的调用。|Count the arguments in a call. A single sequence and several unpacked positional arguments bind differently.
+给检索结果加一对同分项。分别核对排序方向和同分时的原始顺序。|Add tied hits and check both sort direction and stable tie order.
+在输入中间放一行纯空白。去空白后的空串可能被当成文件结束。|Place a blank line inside the input. Stripping can make that line indistinguishable from EOF.
+形状正确仍可能违反数量限制。用零和负数检查模式守卫。|Correct shape does not guarantee a valid quantity. Exercise the guard with zero and negative numbers.
+让两个任务拥有不同的名字。若修改一个任务影响另一个，先检查创建了几次实例。|Use two distinct task names. If one update leaks, count how many instances were constructed.
+传给未绑定方法的实例决定谁被修改。调用成功并不说明原仪表已累加。|The instance passed to the unbound method receives the update. A successful call can change another meter.
+用两个会话复现历史串线。检查实例字典再检查类属性，比较 append 与实例重新绑定。|Reproduce history leakage across sessions. Inspect the instance then the class. Compare append with rebinding.
+子类改写结果时丢了公共前缀。追踪方法解析顺序，确认何处跳过了 super。|If a subclass loses a common prefix, trace the method resolution order and locate the skipped super call.
+替换报告器并保持输入不变。调用者是否依赖某个具体实现独有的格式？|Keep input fixed and swap the reporter. Does the caller rely on one implementation's formatting?
+用一个返回空结果的检索器替换正常检索器，观察助手能否明确表示没有证据。|Inject a retriever that returns no hits. Can the assistant report insufficient evidence?
+实现同义但不同名的方法不能满足抽象接口。实例化成功后仍要测行为。|A differently named method cannot fulfill an abstract name. Instantiation alone still does not test behavior.
+先取一个工具再把迭代器交给下游。丢失的首项是否已经被预览步骤消费？|Preview one tool before handing the iterator downstream. Was the first item consumed by the preview?
+逐项消费和一次性收集会在哪一步触发生成器内部动作？|Compare when generator effects occur during stepping and full collection.
+创建筛选器后改变阈值，检查读取配置的时间。|Change the threshold after constructing the filter. When is it read?
+装饰器遗漏 return 时，日志仍正常。给调用方的结果加断言。|Logging can succeed with a missing wrapper return. Assert what the caller receives.
+限制的是字符数还是 UTF-8 字节数？用同一个非 ASCII 输入核对。|Is the limit in characters or UTF-8 bytes? Use a non-ASCII input.
+检查资源退出后数据是否还能交给下一步。打印无法替代返回。|Can the next step use the result after cleanup? Printing alone does not return it.
+空批次也可能是有效响应。分开测试空容器与 None。|A valid batch may be empty. Test an empty container separately from None.
+给金额标注 int 后再传字符串，找到真正执行类型检查的位置。|Annotate an amount as int, pass text and locate actual enforcement.
+用合法的零值验证默认策略。空值判断的范围可能过宽。|Test defaults with a valid zero. A truth test may be too broad.
+来源可省略时，用缺失键和空文本分别检查引用格式。|Test citation formatting with missing attribution and empty text.
+泛型约束只描述元素类型。首项与末项类型相同也可能选错。|A generic element type cannot tell first from last. Assert the selected value.
+两个读取器都满足接口，尾随空白是否需要由调用方去掉？|Both readers meet the interface. Who trims trailing whitespace?
+默认工厂不会复制显式传入的列表。传同一份计划给两个实例试试。|A default factory cannot isolate an explicitly shared list. Pass the same list twice.
+用 True 测试页码。布尔值能通过 isinstance 的整数检查。|Pass True as a page number. It satisfies an isinstance check for int.
+加入一次特别慢的请求，分别计算均值和中位数。|Add one slow request and compare mean with median.
+相对导入需要包上下文。核对模块全名和所属包。|Check the qualified module name and parent package before resolving a relative import.
+模拟被导入的工作模块，确认初始化与主任务不会混在一起。|Simulate an imported worker. Separate initialization from running its main job.
+把最低版本设在当前解释器边界，核对元组比较。|Test a version requirement right at the interpreter boundary.
+配置写成字符串 False 时非空仍为真。对未知值也要规定处理方式。|Textual False is nonempty. Define how to handle unknown spellings too.
+三个配置源写入同一个键。把最终胜出者写成测试。|Let three configuration sources compete for one key. Assert the winner.
+同一模块换别名后仍可能指向同一个对象。检查缓存键。|A new import alias may still point to the same module. Inspect the cache key.
+为双后缀归档生成新名，确认只移除了预期的后缀。|Rename a double-suffix archive and check which suffixes survive.
+读取头部后直接解析正文，确认文件游标没有越过首字符。|Read a header and parse the body. Check the cursor did not skip a character.
+解码一次后检查结果类型。字符串提示上游可能重复编码。|Inspect the type after one decode. Text can reveal double serialization.
+提取编号时确认返回的是捕获组还是完整匹配。|Check whether extraction returns a capture group or the entire match.
+看不到调试信息时分别检查记录器和处理器的阈值。|For missing debug logs, inspect both logger and handler thresholds.
+改时区后比较时间戳，防止把换标签误作换算。|Compare timestamps after a timezone change. Relabeling can alter the instant.
+缺失计数器键用下标和 get 取值，检查输出类型。|Read a missing Counter key via indexing and get. Inspect the resulting types.
+给搜索词加入 & 和 =，编码后再解析，检查参数是否完整。|Include & and = in a query. Round-trip it and verify every parameter.
+检查请求正文的真实字节。转义策略会影响传输长度。|Inspect payload bytes. Escaping can change the transmitted length.
+HTTP 成功后仍要检查字段类型。数字文本不能直接用于整数运算。|Validate fields after HTTP success. Numeric text is still text.
+页内容为空但仍有游标时，按接口约定判断终止条件。|An empty page may carry another cursor. Consult the pagination contract.
+路径不存在和方法不受支持应分开测试。|Test absent paths separately from unsupported methods.
+用带单引号的书名验证参数绑定，不自己拼接 SQL。|Bind a title containing a quote as a query parameter. Avoid concatenation.
+事务撤销后重新查询，用实际可见数据验证回滚。|Query after rollback to verify the visible state.
+给等待任务加第三项，区分总工作量与理想并发耗时。|Add a third wait. Separate total work from ideal elapsed time.
+线程池替换清洗函数后，检查两端空白和结果顺序。|After swapping a pool worker, check whitespace at both ends and result order.
+浅拷贝不能直接模拟进程隔离。修改嵌套元素观察差异。|A shallow copy cannot model process isolation. Mutate a nested element.
+把日志放在协程函数体首行，检查创建时还是等待时出现。|Log at the start of a coroutine body. Compare creation with awaiting.
+故意让第二个任务先完成。核对 gather 返回值和传参顺序。|Make the second task finish first. Compare gather results with argument order.
+任务离开队列后还可能没有完成。区分取出与确认。|A dequeued job may still be running. Distinguish retrieval from acknowledgement.
+两个写入者读取相同旧值时会丢更新。把读取和修改放在一个临界区内考虑。|Two writers can read the same stale value. Treat read and update as one critical section.
+同一句话换分词表后，检查编号数量再估算成本。|Count IDs again after changing the tokenizer before estimating cost.
+先预留输出长度。输入装得下也可能没有空间回答。|Reserve output space first. A fitting prompt may leave no room to answer.
+改变任务指令后保留原文，核对最终发出的提示。|Change the instruction but keep the input fixed. Inspect the final prompt.
+交换注意力权重，检查数值组合向哪个来源偏移。|Swap attention weights and identify which source gains influence.
+只调温度，观察概率分布与最大分数的排名是否同时改变。|Vary only temperature. Compare probability changes with the ranking of the largest score.
+向量只放大不旋转时，比较点积与余弦相似度。|Scale a vector without rotating it. Compare dot product with cosine similarity.
+用合法 JSON 的 true 测试天数，检查是否拒绝布尔值。|Send a valid JSON true as a duration. Check that booleans are rejected.
+检索不到主题时应停在哪里？区分查询、观察与最终答复。|Where should an unknown topic stop? Separate lookup, observation and final answer.
+替换假发送器，确认只有边界适配器需要了解外部协议。|Replace the fixture sender. Only the boundary adapter should know the wire format.
+工具新增必填参数后，旧客户端缺字段要在调用前报告。|Reject missing required fields before invoking an updated tool.
+让模型提出未注册的名字。找出阻止实际调用的那一行。|Propose an unregistered name and locate the guard preventing dispatch.
+删除一份响应。确认剩余结果不会填给错误的请求。|Drop one result. Confirm the other is never assigned to the wrong request.
+工具收到页码后仍须确认范围。协议配对不替代业务检查。|Check page bounds inside the tool. Protocol matching cannot validate business rules.
+只够执行工具但不够总结时，任务状态应如何表示？|What status represents a tool call with no budget left to summarize?
+调整步长后检查跨块短语，确认关键证据没有被切断。|Change the stride and check whether the key phrase survives a chunk boundary.
+把候选数从一增至二。区分检索命中和回答正确。|Raise the candidate count from one to two. Distinguish retrieval hits from answer quality.
+保留正确编号但替换引用内容，检查能否识别不实引文。|Keep the source ID and change the quote. Can the verifier detect the mismatch?
+补测未批准直接发布的路径，核对非法转换后原状态是否保留。|Try publishing without approval. Check whether the rejected transition preserves state.
+同一编号的原文已变更。交接时还要验证版本或引用内容。|A source changed under the same ID. Verify version or content during handoff.
+超时前若已扣费，重放请求会怎样？对照相同操作编号。|What if the charge completed before timeout? Replay the same operation ID.
+评价检索时固定题集和分母，再改变候选数量。|Fix the evaluation set and denominator before varying candidate count.
+答案页码改变时沿调用链追到最早提供该值的位置。|Trace a changed page number back to its first data source.
+缺配置和指定简报模式分别走哪一条路径？|Which path handles an absent option versus an explicit brief mode?
+先找异常发生点，再向上查是谁传入了不合规文本。|Locate the failing conversion, then walk up to its caller.
+同时修改比较符和上界会扩大接受区间。列出新增的输入。|Changing both comparator and bound can widen acceptance. List new inputs.
+保留能触发旧缺陷的输入，同时测试边界外的第一项。|Retain the original failure and the first input beyond the boundary.
+交替请求两项数据，检查小缓存是否持续淘汰下一次需要的项。|Alternate two requests. Does a small cache keep evicting the next needed item?
+批准稿件甲后改成稿件乙，确认权限检查核对目标与操作。|Approve draft A and switch to B. Check both target and operation.
+给每条馆规问题写出预期出处。没有出处时能否明确拒答？|Specify the expected source per question. Is an unsupported answer withheld?
+先按访问范围过滤再排名。加入内部记录检验结果是否隔离。|Filter by visibility before ranking. Add a private record to test isolation.
+问一个没有覆盖的新问题，确认助手不会随意匹配到旧主题。|Ask a new question outside the supported topics. Check that no old topic is forced.
+两条规则都提到周末，检查讨论的动作是否相同。|Two rules mention weekends. Do they concern the same action?
+把查询换成编辑，检查只读助手能否在分派前拦下。|Substitute an edit for a search and verify rejection before dispatch.
+要求引用不存在的编号，检查助手是否拒绝编造原文。|Request an unknown source ID and check for invented text.
+让两条馆规共享关键词，重新跑整套验收，排查意外命中。|Introduce overlapping keywords and rerun the suite to catch unintended matches.
+截断字节后检查能否完整解码，区分丢失尾字符与截断多字节字符。|After truncation, distinguish a missing final character from an incomplete byte sequence.
+从项目根目录和测试目录各解析一次相对路径。|Resolve the same relative path from the project root and test directory.
+让子进程输出正常文本却返回非零状态，检查管道判定依据。|Return a nonzero status alongside normal text. Which signal controls the pipeline?
+空参数列表和显式给空字符串的含义是否相同？|Compare no argument with an explicitly empty string.
+删除一条直达边后，检查是否还能经中间节点到达目标。|Remove the direct edge and trace the remaining path via another node.
+把自由变量改成常量，比较闭包名称表，注意解释器版本差异。|Replace the free variable with a literal and compare captured names across interpreter versions.
+拼错关键字时检查失败发生在绑定阶段还是函数内部。|Misspell a keyword. Does binding fail before the function body runs?
+把候选版本放在上界上，测试开区间与闭区间的区别。|Place a version exactly at the upper bound and test whether it is included.
+让供应商返回嵌套对象，只改适配器并核对下游文本。|Change the response shape, update only the adapter and assert downstream text.
+把同一消息从任意字节切开。仅在约定的分隔符到齐后提交，记录残留字节。|Split a message at arbitrary bytes. Commit only after its delimiter and report leftover bytes.
+相同编号携带不同内容时，检查冲突策略保留了哪一份。|Reuse a key with different data and identify which record survives.
+相同词元出现两次也要保留两个位置。查表不会自动去重。|Keep both positions for a repeated token. Lookup is not deduplication.
+改变隐藏向量后核对候选得分，词表与输出排名分开验证。|Change the hidden vector. Check the vocabulary independently of output ranking.
+收到成功响应但没有文本块时，避免把空回答当成任务完成。|A successful response can lack text. Avoid treating that as task completion.
+观察事件已有结果却没有最终答复。测试轮次耗尽后的状态。|A tool observation is present without a final answer. Test turn exhaustion.
+提高输出预留量，记录哪份证据被移除及原因。|Reserve more output space and identify which evidence is displaced and why.
+在有效期前一刻、到期时刻及过期后各查一次，还要切换用户。|Query just before, at and after expiry, then switch users.
+把请求编号错开一位。工具可能执行过，客户端仍须拒绝错配响应。|Shift a response ID. A tool may have run even though the client must reject the reply.
+必要权限不足时拒绝启动。删去多余能力后复测最小可用集合。|Deny startup when required grants are absent. Remove unnecessary requests and retest.
+固定排序再调高阈值。第一名也可能达不到证据门槛。|Raise the threshold with ranking fixed. Even the top hit may fail.
+复核所用版本与执行版本分开记录，避免旧结论放行新内容。|Record reviewed and executed revisions separately to prevent stale approval.
+向同一状态连续写入两次，检查归并逻辑是追加还是覆盖。|Write twice into the same state and inspect whether the reducer appends or replaces.
+让两个区域同时出现同名按钮。无法唯一定位时只展示预览。|Put identical buttons in two regions. Preview only when the target is ambiguous.
+同名嵌套函数会被递归遍历找到。限定作用域再定位修改点。|Recursive traversal finds nested names too. Restrict the scope before editing.
+连续使用相同审批两次。第一次成功不能作为第二次的凭证。|Reuse an approval twice. The first success cannot authorize the second action.
+模拟步骤已完成但客户端重启。检查回执以避免重复副作用。|Restart after a completed step and inspect receipts to avoid duplicate effects.
+同分方案分别统计误拒和误放行，按错误代价评估。|For tied totals, count false denials and false approvals separately and weigh their cost.
+让旧请求最后返回。只有当前请求号匹配时才能更新界面。|Return an older request last. Only the current request may update the view.
+排序后标出分位点对应的样本，再增加一个慢请求。|Mark the percentile observation in sorted order before adding another slow request.
+入口字符串冒号两侧分别指向模块和对象。修改右侧后追到新定义。|Split the entry point into module and object. Follow the changed right side to its definition.
+测试通过仍需审查文件范围。把一处无关修改加入候选试试看。|Inspect file scope after passing tests. Add an unrelated change as a counterexample.
+保留 0、1、2、3、4 五个独立用例。只验证 3 会让错误上界 4 伪装成修复。|Keep five independent cases from 0 to 4. Checking only 3 makes an upper bound of 4 look correct.

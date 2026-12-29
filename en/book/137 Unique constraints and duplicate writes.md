@@ -122,6 +122,12 @@ Check receipts by stable ID and verify payload and commit state.
 
 </details>
 
+## Independent review
+
+Reuse a key with different data and identify which record survives.
+
+[Workshop](../appendix/studio.md) · 084 What if a key is inserted twice?
+
 ---
 
 [简体中文](../../book/137%20%E5%94%AF%E4%B8%80%E7%BA%A6%E6%9D%9F%E4%B8%8E%E9%87%8D%E5%A4%8D%E5%86%99%E5%85%A5.md) · [Contents](../SUMMARY.md) · [← 136](136%20Streaming%20APIs%20and%20message%20boundaries.md) · [138 →](138%20Vector%20shapes%20and%20embedding%20lookup.md)

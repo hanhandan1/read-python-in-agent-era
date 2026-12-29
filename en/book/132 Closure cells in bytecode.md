@@ -104,6 +104,12 @@ The function no longer references limit. Its free-variable tuple is empty even t
 
 </details>
 
+## Independent review
+
+Replace the free variable with a literal and compare captured names across interpreter versions.
+
+[Workshop](../appendix/studio.md) · 059 Where does the free variable live?
+
 ---
 
 [简体中文](../../book/132%20%E9%97%AD%E5%8C%85%E4%B8%8E%E5%AD%97%E8%8A%82%E7%A0%81%E5%8F%96%E5%80%BC.md) · [Contents](../SUMMARY.md) · [← 131](131%20A%20queue%20for%20shortest%20dependency%20paths.md) · [133 →](133%20Binding%20tool%20arguments%20with%20inspect.md)

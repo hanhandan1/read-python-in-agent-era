@@ -129,6 +129,12 @@ Assigning b from a skips construction. Both lookups then see Hill.
 
 </details>
 
+## Independent review
+
+Use two distinct task names. If one update leaks, count how many instances were constructed.
+
+[Workshop](../appendix/studio.md) · 060 Are the instances independent?
+
 ---
 
 [简体中文](../../book/043%20%E7%B1%BB%E4%B8%8E%E5%AE%9E%E4%BE%8B.md) · [Contents](../SUMMARY.md) · [← 042](042%20Matching%20the%20shape%20of%20a%20message.md) · [044 →](044%20Who%20supplies%20self%20in%20a%20method%20call.md)

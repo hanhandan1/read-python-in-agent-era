@@ -100,6 +100,12 @@ merge
 
 </details>
 
+## 独立审查
+
+复核所用版本与执行版本分开记录，避免旧结论放行新内容。
+
+[动手实验](../appendix/studio.md) · 073 并行交接时哪个版本会被拒绝？
+
 ---
 
 [English](../en/book/147%20Versioned%20handoffs%20between%20agents.md) · [目录](../SUMMARY.md) · [← 146](146%20%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E4%B8%8E%E8%AF%81%E6%8D%AE%E9%97%A8%E6%A7%9B.md) · [148 →](148%20%E4%BB%8E%E7%8A%B6%E6%80%81%E5%9B%BE%E8%AF%BB%E6%87%82%E6%A1%86%E6%9E%B6%E8%B0%83%E5%BA%A6.md)

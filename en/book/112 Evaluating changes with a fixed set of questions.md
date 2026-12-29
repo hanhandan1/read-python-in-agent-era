@@ -128,6 +128,12 @@ Even irrelevant candidates have a ranking. Verify match strength, provenance and
 
 </details>
 
+## Independent review
+
+Fix the evaluation set and denominator before varying candidate count.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/112%20%E6%A3%80%E7%B4%A2%E8%AF%84%E6%B5%8B%E4%B8%8E%E5%91%BD%E4%B8%AD%E7%8E%87.md) · [Contents](../SUMMARY.md) · [← 111](111%20Retries%20budgets%20and%20duplicate%20charges.md) · [113 →](113%20Following%20calls%20from%20entry%20point%20to%20data%20source.md)

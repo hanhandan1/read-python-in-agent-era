@@ -162,6 +162,12 @@ Locate list creation. A class attribute may be shared. Initialize separate lists
 
 </details>
 
+## Independent review
+
+A differently named method cannot fulfill an abstract name. Instantiation alone still does not test behavior.
+
+[Workshop](../appendix/studio.md) · 065 Which class cannot be instantiated?
+
 ---
 
 [简体中文](../../book/049%20%E6%8A%BD%E8%B1%A1%E5%9F%BA%E7%B1%BB%E4%B8%8E%E6%8A%BD%E8%B1%A1%E6%96%B9%E6%B3%95.md) · [Contents](../SUMMARY.md) · [← 048](048%20Composition%20with%20a%20retriever%20and%20an%20assistant.md) · [050 →](050%20How%20for%20uses%20iter%20and%20next.md)

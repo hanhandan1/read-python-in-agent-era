@@ -105,6 +105,12 @@ The slash and n survive as two characters, so the value grows by one and prints 
 
 </details>
 
+## Independent review
+
+Count actual line breaks in a log. Use repr to distinguish a literal backslash from a newline.
+
+[Workshop](../appendix/studio.md) · 022 How long is a newline?
+
 ---
 
 [简体中文](../../book/010%20%E8%BD%AC%E4%B9%89%E5%AD%97%E7%AC%A6%E4%B8%8E%20repr.md) · [Contents](../SUMMARY.md) · [← 009](009%20Why%20does%20the%20total%20cost%20look%20slightly%20off.md) · [011 →](011%20Putting%20a%20variable%20in%20a%20progress%20message.md)

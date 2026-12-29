@@ -116,6 +116,12 @@ Both resolve to the same function with the same input and return two.
 
 </details>
 
+## Independent review
+
+Add one slow request and compare mean with median.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/064%20%E5%AF%BC%E5%85%A5%E4%B8%8E%E5%88%AB%E5%90%8D.md) · [Contents](../SUMMARY.md) · [← 063](063%20Validating%20an%20unknown%20page%20count.md) · [065 →](065%20Following%20a%20package%20path%20to%20a%20submodule.md)

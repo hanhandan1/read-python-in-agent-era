@@ -147,6 +147,12 @@ Attempt three now returns True. Two and four still behave as required. The empty
 
 </details>
 
+## Independent review
+
+Retain the original failure and the first input beyond the boundary.
+
+[Workshop](../appendix/studio.md) · 112 Which test reproduces the bug?
+
 ---
 
 [简体中文](../../book/117%20%E8%BE%B9%E7%95%8C%E5%80%BC%E4%B8%8E%E5%9B%9E%E5%BD%92%E6%B5%8B%E8%AF%95.md) · [Contents](../SUMMARY.md) · [← 116](116%20Spotting%20behavior%20changes%20in%20a%20Git%20diff.md) · [118 →](118%20Finding%20repeated%20work%20with%20cache%20statistics.md)

@@ -98,6 +98,12 @@ The target now includes tests. For a module-relative file explicitly choose the 
 
 </details>
 
+## Independent review
+
+Resolve the same relative path from the project root and test directory.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/128%20Linux%20%E8%B7%AF%E5%BE%84%E4%B8%8E%E5%B7%A5%E4%BD%9C%E7%9B%AE%E5%BD%95.md) · [Contents](../SUMMARY.md) · [← 127](127%20Bytes%20in%20memory%20and%20files%20on%20disk.md) · [129 →](129%20Linux%20pipes%20and%20exit%20codes.md)

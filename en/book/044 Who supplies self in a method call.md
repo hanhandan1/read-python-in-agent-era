@@ -138,6 +138,12 @@ A temporary instance receives them. The saved meter still holds three.
 
 </details>
 
+## Independent review
+
+The instance passed to the unbound method receives the update. A successful call can change another meter.
+
+[Workshop](../appendix/studio.md) · 061 Who supplies self?
+
 ---
 
 [简体中文](../../book/044%20%E5%AE%9E%E4%BE%8B%E6%96%B9%E6%B3%95%E4%B8%8E%20self.md) · [Contents](../SUMMARY.md) · [← 043](043%20Why%20create%20two%20instances%20of%20the%20same%20class.md) · [045 →](045%20Why%20do%20two%20sessions%20share%20a%20history.md)

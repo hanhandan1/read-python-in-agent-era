@@ -120,6 +120,12 @@ An unexpected keyword raises TypeError. Omitting line without extra keys lets ap
 
 </details>
 
+## Independent review
+
+Misspell a keyword. Does binding fail before the function body runs?
+
+[Workshop](../appendix/studio.md) · 052 What does argument binding reject?
+
 ---
 
 [简体中文](../../book/133%20inspect%20%E4%B8%8E%E8%B0%83%E7%94%A8%E7%AD%BE%E5%90%8D.md) · [Contents](../SUMMARY.md) · [← 132](132%20Closure%20cells%20in%20bytecode.md) · [134 →](134%20Environments%20and%20dependency%20constraints.md)

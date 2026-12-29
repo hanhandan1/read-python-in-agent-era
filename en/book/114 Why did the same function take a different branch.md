@@ -134,6 +134,12 @@ The profile's detailed choice remains. The limit still comes from the defaults.
 
 </details>
 
+## Independent review
+
+Which path handles an absent option versus an explicit brief mode?
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/114%20%E9%85%8D%E7%BD%AE%E8%A6%86%E7%9B%96%E4%B8%8E%E5%88%86%E6%94%AF%E6%8E%92%E6%9F%A5.md) · [Contents](../SUMMARY.md) · [← 113](113%20Following%20calls%20from%20entry%20point%20to%20data%20source.md) · [115 →](115%20Finding%20the%20error%20in%20a%20traceback.md)

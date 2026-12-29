@@ -155,6 +155,12 @@ An exhausted generator cannot rewind. Create another generator or retain the fir
 
 </details>
 
+## Independent review
+
+A valid batch may be empty. Test an empty container separately from None.
+
+[Workshop](../appendix/studio.md) · 066 What does a truth test call?
+
 ---
 
 [简体中文](../../book/056%20%E7%89%B9%E6%AE%8A%E6%96%B9%E6%B3%95%E4%B8%8E%E7%9C%9F%E5%80%BC%E5%88%A4%E6%96%AD.md) · [Contents](../SUMMARY.md) · [← 055](055%20What%20happens%20when%20a%20with%20block%20ends.md) · [057 →](057%20What%20do%20type%20annotations%20guarantee.md)

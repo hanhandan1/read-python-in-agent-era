@@ -114,6 +114,12 @@ Check scope, expiry, correlation and the active revision.
 
 </details>
 
+## Independent review
+
+Write twice into the same state and inspect whether the reducer appends or replaces.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/148%20%E4%BB%8E%E7%8A%B6%E6%80%81%E5%9B%BE%E8%AF%BB%E6%87%82%E6%A1%86%E6%9E%B6%E8%B0%83%E5%BA%A6.md) · [Contents](../SUMMARY.md) · [← 147](147%20Versioned%20handoffs%20between%20agents.md) · [149 →](149%20Previewing%20browser%20and%20file%20actions.md)

@@ -132,6 +132,12 @@ The source exists but the proposed sentence does not. The result requires review
 
 </details>
 
+## Independent review
+
+Keep the source ID and change the quote. Can the verifier detect the mismatch?
+
+[Workshop](../appendix/studio.md) · 104 Can the citation be traced?
+
 ---
 
 [简体中文](../../book/108%20%E5%BC%95%E6%96%87%E4%B8%8E%E5%8E%9F%E6%96%87%E6%A0%B8%E5%AF%B9.md) · [Contents](../SUMMARY.md) · [← 107](107%20Why%20ranking%20can%20miss%20the%20answer.md) · [109 →](109%20How%20a%20state%20machine%20prevents%20skipped%20steps.md)

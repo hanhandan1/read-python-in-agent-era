@@ -112,6 +112,12 @@ The larger value receives three quarters of the weight. Its contribution rises t
 
 </details>
 
+## Independent review
+
+Swap attention weights and identify which source gains influence.
+
+[Workshop](../appendix/studio.md) · 091 Which positions contribute most?
+
 ---
 
 [简体中文](../../book/095%20%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%9C%BA%E5%88%B6.md) · [Contents](../SUMMARY.md) · [← 094](094%20Inspecting%20the%20prompt%20before%20sending%20it.md) · [096 →](096%20From%20candidate%20scores%20to%20the%20next%20token.md)

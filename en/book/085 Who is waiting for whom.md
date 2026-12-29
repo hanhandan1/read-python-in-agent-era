@@ -109,6 +109,12 @@ Serial time rises to ten. Perfect overlap still takes five because the longest w
 
 </details>
 
+## Independent review
+
+Add a third wait. Separate total work from ideal elapsed time.
+
+[Workshop](../appendix/studio.md) · 067 Which waits can overlap?
+
 ---
 
 [简体中文](../../book/085%20%E4%B8%B2%E8%A1%8C%E4%B8%8E%E5%B9%B6%E5%8F%91.md) · [Contents](../SUMMARY.md) · [← 084](084%20Using%20two%20reads%20to%20see%20transaction%20boundaries.md) · [086 →](086%20Collecting%20results%20from%20a%20thread%20pool.md)

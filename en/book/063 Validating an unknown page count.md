@@ -155,6 +155,12 @@ Ordinary functions do not enforce it. Find an actual validator and test a string
 
 </details>
 
+## Independent review
+
+Pass True as a page number. It satisfies an isinstance check for int.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/063%20%E8%BE%93%E5%85%A5%E7%B1%BB%E5%9E%8B%E4%B8%8E%E8%8C%83%E5%9B%B4%E6%A0%A1%E9%AA%8C.md) · [Contents](../SUMMARY.md) · [← 062](062%20Where%20do%20dataclass%20methods%20come%20from.md) · [064 →](064%20Which%20name%20does%20import%20introduce.md)

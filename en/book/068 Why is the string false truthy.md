@@ -120,6 +120,12 @@ The raw string stays nonempty in both runs. Only the parsed flag changes to True
 
 </details>
 
+## Independent review
+
+Textual False is nonempty. Define how to handle unknown spellings too.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/068%20%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E8%A7%A3%E6%9E%90.md) · [Contents](../SUMMARY.md) · [← 067](067%20Why%20does%20the%20project%20fail%20on%20another%20machine.md) · [069 →](069%20Which%20configuration%20takes%20precedence.md)

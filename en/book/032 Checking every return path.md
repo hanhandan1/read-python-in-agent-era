@@ -138,6 +138,12 @@ Both fail the truth test. Only the absent target returns None and fails the expl
 
 </details>
 
+## Independent review
+
+Force a search miss. How can the caller distinguish an implicit None from a failure?
+
+[Workshop](../appendix/studio.md) · 047 Which path has no explicit return?
+
 ---
 
 [简体中文](../../book/032%20return%20%E4%B8%8E%E8%BF%94%E5%9B%9E%E8%B7%AF%E5%BE%84.md) · [Contents](../SUMMARY.md) · [← 031](031%20How%20a%20default%20list%20remembers%20the%20previous%20user.md) · [033 →](033%20What%20does%20a%20name%20mean%20inside%20a%20function.md)

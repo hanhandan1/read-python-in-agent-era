@@ -100,6 +100,12 @@ The second revision now matches the active draft. Both approval flags were alrea
 
 </details>
 
+## Independent review
+
+Record reviewed and executed revisions separately to prevent stale approval.
+
+[Workshop](../appendix/studio.md) · 073 Which stale handoff is refused?
+
 ---
 
 [简体中文](../../book/147%20%E5%A4%9A%20Agent%20%E4%BA%A4%E6%8E%A5%E4%B8%8E%E7%89%88%E6%9C%AC%E5%86%B2%E7%AA%81.md) · [Contents](../SUMMARY.md) · [← 146](146%20Vector%20retrieval%20with%20an%20evidence%20threshold.md) · [148 →](148%20Reading%20framework%20scheduling%20through%20state%20graphs.md)

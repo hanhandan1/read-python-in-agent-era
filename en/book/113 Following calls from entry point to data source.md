@@ -151,6 +151,12 @@ The entry sequence stays fixed. Only the final formatted reference changes to pa
 
 </details>
 
+## Independent review
+
+Trace a changed page number back to its first data source.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/113%20%E8%B0%83%E7%94%A8%E9%93%BE%E4%B8%8E%E6%95%B0%E6%8D%AE%E6%BA%90.md) · [Contents](../SUMMARY.md) · [← 112](112%20Evaluating%20changes%20with%20a%20fixed%20set%20of%20questions.md) · [114 →](114%20Why%20did%20the%20same%20function%20take%20a%20different%20branch.md)

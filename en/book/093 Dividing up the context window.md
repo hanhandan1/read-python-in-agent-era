@@ -142,6 +142,12 @@ The six-unit example no longer fits after the follow-up. break prevents checking
 
 </details>
 
+## Independent review
+
+Reserve output space first. A fitting prompt may leave no room to answer.
+
+[Workshop](../appendix/studio.md) · 089 How much context fits?
+
 ---
 
 [简体中文](../../book/093%20%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AA%97%E5%8F%A3%E4%B8%8E%E9%A2%84%E7%AE%97.md) · [Contents](../SUMMARY.md) · [← 092](092%20How%20many%20tokens%20are%20in%20a%20sentence.md) · [094 →](094%20Inspecting%20the%20prompt%20before%20sending%20it.md)

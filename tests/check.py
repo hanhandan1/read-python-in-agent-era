@@ -83,6 +83,9 @@ def check_edition(language, frameworks):
             rendered = "\n".join(unescape(re.sub("<[^>]+>", "", line)) for line in record[key+"html"])
             if not source[i] == expected == record[key] == rendered:
                 raise ValueError(f"Out of sync: {path}")
+            for step, frame in enumerate(record[key+"tr"]):
+                if len(frame) != 6 or set(frame[2]) != set(frame[5]):
+                    raise ValueError(f"Incomplete type data at {path}, event {step}")
             if not outputs[i] == record[key+"out"] == record[key+"tr"][-1][3]:
                 raise ValueError(f"Replay output mismatch in {path}")
             if len(record["vn" if i else "notes"]) != len(expected.splitlines()):

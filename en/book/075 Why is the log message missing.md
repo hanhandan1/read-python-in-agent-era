@@ -157,6 +157,12 @@ Yes. The INFO logger permits it and the handler now does too. A DEBUG message wo
 
 </details>
 
+## Independent review
+
+For missing debug logs, inspect both logger and handler thresholds.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/075%20%E6%97%A5%E5%BF%97%E7%BA%A7%E5%88%AB%E4%B8%8E%E8%BF%87%E6%BB%A4.md) · [Contents](../SUMMARY.md) · [← 074](074%20Extracting%20an%20ID%20from%20a%20log%20with%20a%20regex.md) · [076 →](076%20One%20instant%20two%20calendar%20dates.md)

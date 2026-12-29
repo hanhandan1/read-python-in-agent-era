@@ -90,6 +90,12 @@ The first call now reports receipt. The second announces a search. Neither calls
 
 </details>
 
+## Independent review
+
+A tool claims success. Find the call that actually emits the log. Would a bare string in a script do that?
+
+[Workshop](../appendix/studio.md) · 017 When does text reach the screen?
+
 ---
 
 [简体中文](../../book/001%20%E6%BA%90%E7%A0%81%E3%80%81%E8%A7%A3%E9%87%8A%E5%99%A8%E4%B8%8E%20print%20%E8%BE%93%E5%87%BA.md) · [Contents](../SUMMARY.md) · [002 →](002%20Reading%20a%20call%20from%20its%20parentheses.md)

@@ -136,6 +136,12 @@ The two symbols occupy two and three UTF-8 bytes respectively. The byte count is
 
 </details>
 
+## Independent review
+
+Is the limit in characters or UTF-8 bytes? Use a non-ASCII input.
+
+[Workshop](../appendix/studio.md) · 051 What runs first in the factory?
+
 ---
 
 [简体中文](../../book/054%20%E5%B8%A6%E5%8F%82%E6%95%B0%E7%9A%84%E8%A3%85%E9%A5%B0%E5%99%A8.md) · [Contents](../SUMMARY.md) · [← 053](053%20Where%20does%20a%20decorated%20name%20point.md) · [055 →](055%20What%20happens%20when%20a%20with%20block%20ends.md)

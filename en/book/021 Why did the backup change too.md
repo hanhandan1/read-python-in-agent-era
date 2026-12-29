@@ -129,6 +129,12 @@ The new outer container still refers to the inner list. Compare both identities.
 
 </details>
 
+## Independent review
+
+Save a tool registry and append a tool. Check identity separately for the outer dictionary and nested list.
+
+[Workshop](../appendix/studio.md) · 004 Which nested object is shared?
+
 ---
 
 [简体中文](../../book/021%20%E6%B5%85%E6%8B%B7%E8%B4%9D%E4%B8%8E%E6%B7%B1%E6%8B%B7%E8%B4%9D.md) · [Contents](../SUMMARY.md) · [← 020](020%20Finding%20duplicates%20and%20gaps%20with%20sets.md) · [022 →](022%20Which%20matching%20rule%20wins.md)

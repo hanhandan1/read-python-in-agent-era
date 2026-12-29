@@ -125,6 +125,12 @@ Re and ad join back into Read. ReadCode still has eight characters but now needs
 
 </details>
 
+## Independent review
+
+Count IDs again after changing the tokenizer before estimating cost.
+
+[Workshop](../appendix/studio.md) · 088 How does segmentation change IDs?
+
 ---
 
 [简体中文](../../book/092%20%E5%88%86%E8%AF%8D%E4%B8%8E%20Token%20%E7%BC%96%E5%8F%B7.md) · [Contents](../SUMMARY.md) · [← 091](091%20How%20an%20update%20gets%20lost.md) · [093 →](093%20Dividing%20up%20the%20context%20window.md)

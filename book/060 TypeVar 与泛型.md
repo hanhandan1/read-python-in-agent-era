@@ -153,6 +153,12 @@ print(first(pages) + 1, first(labels))
 
 </details>
 
+## 独立审查
+
+泛型约束只描述元素类型。首项与末项类型相同也可能选错。
+
+[动手实验](../appendix/studio.md) · 在本章展开调用栈与变量动画。
+
 ---
 
 [← 第 59 章](059%20TypedDict%20与可选键.md)　 /　 [全书目录](../SUMMARY.md)　 /　 [第 61 章 →](061%20Protocol%20与结构化类型.md)

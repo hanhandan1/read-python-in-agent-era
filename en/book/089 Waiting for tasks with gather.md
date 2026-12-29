@@ -130,6 +130,12 @@ The result list now starts with chapter one. The output alone still cannot estab
 
 </details>
 
+## Independent review
+
+Make the second task finish first. Compare gather results with argument order.
+
+[Workshop](../appendix/studio.md) · 007 How much waiting can overlap?
+
 ---
 
 [简体中文](../../book/089%20gather%20%E5%B9%B6%E5%8F%91%E7%AD%89%E5%BE%85.md) · [Contents](../SUMMARY.md) · [← 088](088%20When%20does%20a%20coroutine%20start%20running.md) · [090 →](090%20Who%20takes%20a%20task%20from%20the%20queue.md)

@@ -142,6 +142,12 @@ Only the bound value changes. The second title selects the row with ID two.
 
 </details>
 
+## Independent review
+
+Bind a title containing a quote as a query parameter. Avoid concatenation.
+
+[Workshop](../appendix/studio.md) · 082 When are query values bound?
+
 ---
 
 [简体中文](../../book/083%20SQL%20%E5%8F%82%E6%95%B0%E7%BB%91%E5%AE%9A.md) · [Contents](../SUMMARY.md) · [← 082](082%20Mapping%20a%20route%20to%20a%20handler.md) · [084 →](084%20Using%20two%20reads%20to%20see%20transaction%20boundaries.md)

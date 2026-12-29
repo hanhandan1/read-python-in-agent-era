@@ -125,6 +125,12 @@ The blank line becomes empty, ending the loop before B. Trim after testing for e
 
 </details>
 
+## Independent review
+
+Place a blank line inside the input. Stripping can make that line indistinguishable from EOF.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/041%20%E6%B5%B7%E8%B1%A1%E8%BF%90%E7%AE%97%E7%AC%A6.md) · [Contents](../SUMMARY.md) · [← 040](040%20The%20key%20function%20behind%20a%20sort.md) · [042 →](042%20Matching%20the%20shape%20of%20a%20message.md)

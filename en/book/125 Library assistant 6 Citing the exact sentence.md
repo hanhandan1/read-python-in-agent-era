@@ -158,6 +158,12 @@ The list has exactly one ID but lookup finds no current text. The expired-source
 
 </details>
 
+## Independent review
+
+Request an unknown source ID and check for invented text.
+
+[Workshop](../appendix/studio.md) · Open the stack and variable animation in this lesson.
+
 ---
 
 [简体中文](../../book/125%20%E9%A6%86%E8%A7%84%E5%8E%9F%E6%96%87%E5%BC%95%E7%94%A8.md) · [Contents](../SUMMARY.md) · [← 124](124%20Library%20assistant%205%20Calling%20a%20restricted%20search%20tool.md) · [126 →](126%20Library%20assistant%207%20Rerunning%20tests%20after%20a%20merge.md)

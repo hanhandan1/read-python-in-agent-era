@@ -148,6 +148,12 @@ Six funds two attempts. After the timeout three remain, exactly enough for the s
 
 </details>
 
+## Independent review
+
+What if the charge completed before timeout? Replay the same operation ID.
+
+[Workshop](../appendix/studio.md) · 072 Can a retry charge twice?
+
 ---
 
 [简体中文](../../book/111%20%E9%87%8D%E8%AF%95%E4%B8%8E%E8%B4%B9%E7%94%A8%E9%A2%84%E7%AE%97.md) · [Contents](../SUMMARY.md) · [← 110](110%20What%20agents%20pass%20to%20one%20another.md) · [112 →](112%20Evaluating%20changes%20with%20a%20fixed%20set%20of%20questions.md)

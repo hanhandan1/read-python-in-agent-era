@@ -122,6 +122,12 @@ Validate, execute and return evidence, then check limits and stop conditions.
 
 </details>
 
+## Independent review
+
+Reserve more output space and identify which evidence is displaced and why.
+
+[Workshop](../appendix/studio.md) · 097 What is retained when space runs out?
+
 ---
 
 [简体中文](../../book/142%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%B8%8E%E4%B8%8A%E4%B8%8B%E6%96%87%E5%8F%96%E8%88%8D.md) · [Contents](../SUMMARY.md) · [← 141](141%20Writing%20an%20agent%20observation%20loop.md) · [143 →](143%20Memory%20isolation%20and%20expiry.md)
