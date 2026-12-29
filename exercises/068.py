@@ -1,0 +1,5 @@
+env = {"VERBOSE": " TRUE "}
+raw = env.get("VERBOSE", "false")
+key = raw.strip().lower()
+enabled = {"true": True, "false": False}[key]
+print(bool(raw), enabled)

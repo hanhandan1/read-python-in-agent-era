@@ -1,0 +1,11 @@
+import sqlite3
+from contextlib import closing
+with closing(sqlite3.connect(":memory:")) as db:
+    db.execute("CREATE TABLE jobs (id INTEGER PRIMARY KEY, state TEXT)")
+    db.execute("INSERT INTO jobs VALUES (1, '草稿')")
+    db.commit()
+    query = "SELECT state FROM jobs WHERE id = 1"
+    db.execute("UPDATE jobs SET state = '完成' WHERE id = 1")
+    print(db.execute(query).fetchone()[0])
+    db.commit()
+    print(db.execute(query).fetchone()[0])
