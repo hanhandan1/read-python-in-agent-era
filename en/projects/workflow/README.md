@@ -2,6 +2,8 @@
 
 # Budgeting a multistep task
 
+Compare budgets 2 and 4. Both runs read and summarize. With 4, another turn reaches stop. Why does the action list still contain only two entries?
+
 Separate the decision from execution. A small rule-based policy requests a note, summarizes it and stops.
 
 [Program](main.py)

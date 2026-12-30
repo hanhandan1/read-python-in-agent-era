@@ -70,9 +70,9 @@ main:has(.studying){padding:25px 3vw 60px}
 .memline{stroke:#8ed7ff;stroke-width:2.4;fill:none}
 .heat{margin:6px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;align-items:center;font:14px/1.6 Consolas,monospace;text-align:center}
 .heat span{padding:6px 1px;border-radius:5px}
-@keyframes drawlink{from{stroke-dashoffset:180}to{stroke-dashoffset:0}}
+@keyframes drawlink{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @media(prefers-reduced-motion:no-preference){
- body:not(.still) .memline{stroke-dasharray:180;animation:drawlink .34s ease-out}
+ body:not(.still) .memline{stroke-dasharray:1 1;animation:drawlink .34s ease-out}
  body:not(.still) .memnode.changed rect{animation:arrive .32s ease-out}
 }
 .board .meter i{display:block;height:100%;background:#75e3be;transform-origin:left}
@@ -118,7 +118,7 @@ main:has(.studying){padding:25px 3vw 60px}
 #paper .ok{color:var(--em);font-weight:650}
 #paper .wrong{color:var(--err);font-weight:650}
 #paper .sortItem{border:1px solid var(--line);background:var(--glass);padding:7px 10px;margin:5px 0;border-radius:8px;cursor:grab;display:flex;gap:8px;align-items:center}
-.sortItem code{flex:1;white-space:pre-wrap}
+.sortItem code{flex:1;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere}
 #paper .sortItem button{padding:4px 10px}
 .challenge h3,.mini h3{margin:0 0 8px;font-size:16px}
 #paper .tabs .danger{color:var(--err)}
@@ -128,7 +128,19 @@ main:has(.studying){padding:25px 3vw 60px}
 #paper .lesson-code{font:14px/1.65 Consolas,monospace;tab-size:4;white-space:pre;overflow:auto;background:#103334;color:#e1f1df}
 #paper .map{border-left:3px solid var(--em);padding-left:15px}
 #paper .map strong{color:var(--em)}
-#paper .map a{display:block}
+#paper .map a{display:block;padding:6px 4px;line-height:1.55}
+#paper .map a+a{border-top:1px solid var(--line)}
+#paper .map a:has(>small){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:10px}
+#paper .map a small{white-space:nowrap;font-size:13px;color:var(--mut)}
+#paper .tools a[aria-current=page],#paper .crumb a[aria-current=page]{background:var(--em);color:var(--card)}
+#paper .cardlink strong{display:block;line-height:1.5}
+#paper .cardlink>div,.board .mem>*{min-width:0;overflow-wrap:anywhere}
+#paper .board .mem button{white-space:pre-wrap;overflow-wrap:anywhere}
+#paper .pair p{line-height:1.75}
+#paper .challenge #judge:not(:empty){margin-top:10px;padding:8px 12px;border-left:3px solid currentColor;line-height:1.65}
+#paper :is(button,summary,select,textarea,a):focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+#paper .board button:focus-visible{outline-color:#ffcc86}
+@media(prefers-reduced-motion:reduce){#src .lit{transition:none}}
 .focus-mode aside,.focus-mode header{display:none}
 body.focus-mode main{margin:0;padding-top:16px}
 .focus-mode #paper{max-width:1440px}
@@ -161,7 +173,14 @@ body.focus-mode main{margin:0;padding-top:16px}
 @media(max-width:520px){
  #studio-links a{padding:6px 4px}
  #paper .actions{gap:5px}
- #paper .actions button{font-size:13px}
+ #paper .actions button{font-size:13px;min-height:36px}
+ #paper .tabs button,#paper .sortItem button,#paper .trail button{min-height:38px}
+ #paper .sortItem{gap:5px;padding:7px 6px}
+ #paper .sortItem button{padding:4px 8px}
+ #paper .pair{gap:6px}
+ #paper .map{padding-left:10px}
+ #paper .map a{padding:10px 2px}
+ #paper textarea{font-size:16px}
  #paper .bar{gap:6px}
  .board .mem{grid-template-columns:minmax(60px,.72fr) 20px minmax(0,1.3fr)}
  .room .code{font-size:13px}

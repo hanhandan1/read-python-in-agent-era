@@ -26,7 +26,7 @@ print(b.history)
 |Line|Source|What happens|
 |---:|---|---|
 |1|`class Chat:`|Define the chat type.|
-|2|`history = []`|Allocate one class-level list.|
+|2|`history = []`|The class body creates one list. Until an instance defines its own history, it finds this same list on the class.|
 |3|`a = Chat()`|Create the first chat.|
 |4|`b = Chat()`|Create the second chat.|
 |5|`a.history.append("A")`|Append through a shared reference.|
@@ -95,7 +95,7 @@ Assignment creates an instance attribute on a. The class list visible through b 
 |Line|Source|What happens|
 |---:|---|---|
 |1|`class Chat:`|Define the chat type.|
-|2|`history = []`|Allocate one class-level list.|
+|2|`history = []`|The class body creates one list. Until an instance defines its own history, it finds this same list on the class.|
 |3|`a = Chat()`|Create the first chat.|
 |4|`b = Chat()`|Create the second chat.|
 |5|`a.history = ["A"]`|Assignment creates an instance attribute on a. The class list visible through b stays empty.|
@@ -115,7 +115,7 @@ Assignment creates an instance attribute on a. The class list visible through b 
 
 ## Independent review
 
-Reproduce history leakage across sessions. Inspect the instance then the class. Compare append with rebinding.
+Inspect a.__dict__ and Chat.history before and after append. Then assign a new list to a.history. Which operation creates an instance attribute?
 
 [Workshop](../appendix/studio.md) · 005 Which history do the sessions share?
 

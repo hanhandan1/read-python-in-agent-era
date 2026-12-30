@@ -2,6 +2,8 @@
 
 # Library assistant
 
+Compare keyword extraction in chapter 126 with full-topic matching here. Follow “night return” through main, answer and propose. Verify that execution stops before search.
+
 A keyword search could silently discard the time constraint in night return. Accept a small controlled vocabulary and ask for clarification on unknown questions. No external model, key or account is involved.
 
 ## Run from en/projects/library

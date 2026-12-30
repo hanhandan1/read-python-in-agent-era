@@ -35,13 +35,13 @@ print(bool(buf))
 
 |Line|Source|What happens|
 |---:|---|---|
-|1|`import json`|Parse complete documents.|
+|1|`import json`|Import json. The call to loads waits until a complete line is available.|
 |2|`chunks = [b'{"n":', b'1}\n{"n":2}\n']`|Split one record and coalesce the rest.|
 |3|`buf = b""`|Keep incomplete bytes.|
 |4|`for piece in chunks:`|Read in arrival order.|
 |5|`buf += piece`|Append incoming bytes.|
-|6|`while b"\n" in buf:`|Drain every complete line.|
-|7|`line, _, buf = buf.partition(b"\n")`|Separate one line and keep the tail.|
+|6|`while b"\n" in buf:`|Keep splitting while a newline remains. One chunk can finish a previous message and contain another.|
+|7|`line, _, buf = buf.partition(b"\n")`|Split at the first newline. line gets the preceding bytes, _ gets the delimiter, and buf keeps the remaining bytes.|
 |8|`print(json.loads(line)["n"])`|Deliver the number after parsing.|
 |9|`print(bool(buf))`|Flag unfinished data.|
 
@@ -111,13 +111,13 @@ The framing rule requires a newline. The tail stays buffered. At connection clos
 
 |Line|Source|What happens|
 |---:|---|---|
-|1|`import json`|Parse complete documents.|
+|1|`import json`|Import json. The call to loads waits until a complete line is available.|
 |2|`chunks = [b'{"n":', b'1}\n{"n":2}']`|The framing rule requires a newline. The tail stays buffered. At connection close report truncation instead of discarding it.|
 |3|`buf = b""`|Keep incomplete bytes.|
 |4|`for piece in chunks:`|Read in arrival order.|
 |5|`buf += piece`|Append incoming bytes.|
-|6|`while b"\n" in buf:`|Drain every complete line.|
-|7|`line, _, buf = buf.partition(b"\n")`|Separate one line and keep the tail.|
+|6|`while b"\n" in buf:`|The first newline ends the first record. No delimiter remains, so the loop stops with the second record in buf.|
+|7|`line, _, buf = buf.partition(b"\n")`|Split at the first newline. line gets the preceding bytes, _ gets the delimiter, and buf keeps the remaining bytes.|
 |8|`print(json.loads(line)["n"])`|Deliver the number after parsing.|
 |9|`print(bool(buf))`|Flag unfinished data.|
 
@@ -130,7 +130,7 @@ The framing rule requires a newline. The tail stays buffered. At connection clos
 
 ## Independent review
 
-Split a message at arbitrary bytes. Commit only after its delimiter and report leftover bytes.
+After the second chunk arrives, write down the bytes left in buf after each partition. Remove only the last newline. Why must the second record wait even if its JSON is valid?
 
 [Workshop](../appendix/studio.md) · 014 Which bytes remain in the buffer?
 

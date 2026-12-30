@@ -2,7 +2,9 @@
 
 # A coding assistant for one comparison
 
-[Workshop · 1.1](../../appendix/studio.md) · [steps.py](../../../projects/assistant/steps.py)
+Chapter 158 isolates the upper bound. Here 0 must also fail. Reproduce the original error with 3, rule out the wider fix with 4, then check the lower bound with 0 and 1.
+
+[Workshop · 1.2](../../appendix/studio.md) · [steps.py](../../../projects/assistant/steps.py)
 
 From the repository root
 

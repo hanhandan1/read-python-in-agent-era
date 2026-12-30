@@ -39,7 +39,7 @@ for step in range(2):
 |2|`topic = "decorators"`|Select a topic.|
 |3|`observations = []`|Begin without evidence.|
 |4|`for step in range(2):`|Allow two turns.|
-|5|`action = "TOC" if not observations else "answer"`|Decide from current memory.|
+|5|`action = "TOC" if not observations else "answer"`|An empty list means no lookup yet. Even a single “unlisted” item makes the list nonempty and selects the answer branch.|
 |6|`if action == "answer":`|Recognize the final action.|
 |7|`print(observations[-1])`|Show the latest observation.|
 |8|`break`|Stop after answering.|
@@ -126,7 +126,7 @@ The lookup stores the fallback as an observation. The next turn reports it witho
 |2|`topic = "comprehensions"`|The lookup stores the fallback as an observation. The next turn reports it without inventing a page.|
 |3|`observations = []`|Begin without evidence.|
 |4|`for step in range(2):`|Allow two turns.|
-|5|`action = "TOC" if not observations else "answer"`|Decide from current memory.|
+|5|`action = "TOC" if not observations else "answer"`|An empty list means no lookup yet. Even a single “unlisted” item makes the list nonempty and selects the answer branch.|
 |6|`if action == "answer":`|Recognize the final action.|
 |7|`print(observations[-1])`|Show the latest observation.|
 |8|`break`|Stop after answering.|
@@ -159,7 +159,7 @@ The lookup stores the fallback as an observation. The next turn reports it witho
 
 ## Independent review
 
-Where should an unknown topic stop? Separate lookup, observation and final answer.
+For a missing topic, write down observations after the first turn. Will the second turn look up the topic again or print “unlisted”? Find the condition that decides.
 
 [Workshop](../appendix/studio.md) · 009 When does a proposal become an action?
 

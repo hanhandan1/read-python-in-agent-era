@@ -6,7 +6,7 @@ Part 25 · From an interface to a tested coding assistant · 158 / 158
 
 Before you start · [157 Reviewing an AI-generated change](157%20Reviewing%20an%20AI%20generated%20change.md) · [151 Binding approval to a specific edit](151%20Binding%20approval%20to%20a%20specific%20edit.md)
 
-Moving from CLI answers to code changes requires independent verification. Represent two candidate patches as functions and rehearse delivery in memory.
+Isolate the upper bound first. Both candidates check only whether a value exceeds the limit. Use 2, 3 and 4 to reject a faulty fix, then check the lower bound and approval in the coding assistant project.
 
 ## Predict the output
 
@@ -26,10 +26,10 @@ for index, rule in enumerate(options):
 |Line|Source|What happens|
 |---:|---|---|
 |1|`cases = [(2, True), (3, True), (4, False)]`|Freeze tests around the boundary.|
-|2|`options = [lambda n: n <= 4, lambda n: n <= 3]`|Start with an overly permissive fix.|
+|2|`options = [lambda n: n <= 4, lambda n: n <= 3]`|Both functions check only the upper bound. The first accepts 4 and the second rejects it. Both accept 0.|
 |3|`for index, rule in enumerate(options):`|Review in proposal order.|
-|4|`if all(rule(n) == want for n, want in cases):`|Check observed behavior against every expectation.|
-|5|`print(index, rule(4))`|Expose the outside behavior as a diagnostic.|
+|4|`if all(rule(n) == want for n, want in cases):`|all compares results with expectations and stops at the first mismatch. Input 4 rules out the first candidate.|
+|5|`print(index, rule(4))`|Print the selected index and the result for 4. Indexing starts at zero, so 1 identifies the second candidate.|
 |6|`break`|Stop at the first passing proposal.|
 
 **Output**
@@ -93,10 +93,10 @@ Allowing four passes both remaining checks and ends the search early. The outsid
 |Line|Source|What happens|
 |---:|---|---|
 |1|`cases = [(2, True), (3, True)]`|Allowing four passes both remaining checks and ends the search early. The outside counterexample rules it out.|
-|2|`options = [lambda n: n <= 4, lambda n: n <= 3]`|Start with an overly permissive fix.|
+|2|`options = [lambda n: n <= 4, lambda n: n <= 3]`|Both functions check only the upper bound. The first accepts 4 and the second rejects it. Both accept 0.|
 |3|`for index, rule in enumerate(options):`|Review in proposal order.|
-|4|`if all(rule(n) == want for n, want in cases):`|Check observed behavior against every expectation.|
-|5|`print(index, rule(4))`|Expose the outside behavior as a diagnostic.|
+|4|`if all(rule(n) == want for n, want in cases):`|Only 2 and 3 remain. Both return True for the first candidate, so all succeeds.|
+|5|`print(index, rule(4))`|Index 0 selects the first candidate. Only now does rule(4) run. Its True result reveals the missing test.|
 |6|`break`|Stop at the first passing proposal.|
 
 - `enumerate`　Yield counter and value pairs starting at zero unless overridden. [↗ 024](024%20Page%20numbers%20start%20at%20one%20indexes%20at%20zero.md)
@@ -118,7 +118,7 @@ Review the diff, protected tests, boundary cases and rollback plan.
 
 ## Independent review
 
-Keep five independent cases from 0 to 4. Checking only 3 makes an upper bound of 4 look correct.
+Remove input 4 and explain why the first candidate passes. Now add input 0 with expected False to the original. Neither candidate checks the lower bound. Will anything print? Compare the five cases for 1 <= n <= 3 in the coding assistant.
 
 [Workshop](../appendix/studio.md) · 016 Why test 4 after fixing 3?
 

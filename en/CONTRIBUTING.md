@@ -2,7 +2,7 @@
 
 # Editing a lesson
 
-[Studio 1.1 maintenance and offline build](../visualizations/studio/README.md) · Run `node tests/studio.cjs` to verify the interactive exercises.
+[Studio 1.2 maintenance and offline build](../visualizations/studio/README.md) · Run `node tests/studio.cjs` to verify the interactive exercises.
 
 Report chapter, interpreter, input, expected output and observation. Use synthetic data and remove paths or credentials. Keep both language editions aligned. Explain why each step exists and link prior concepts.
 

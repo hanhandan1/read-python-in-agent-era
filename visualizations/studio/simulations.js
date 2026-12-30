@@ -21,7 +21,7 @@ function memoryDiagram({history,copy,strategy,x,phase}){
  const originalChanged=changed&&(history?!shadow:strategy==='alias'||(copy&&!cloned))
  const list=want=>'['+[...base,...(want?[x]:[])].join(', ')+']'
  const node=(left,y,width,label,state='')=>`<g class="memnode ${state}" transform="translate(${left} ${y})"><rect x="0" y="-16" width="${width}" height="32" rx="7"/><text text-anchor="middle" x="${width/2}" y="5">${esc(label)}</text></g>`
- const line=(x,y,a,b)=>`<path d="M${x} ${y} C${(x+a)/2} ${y} ${(x+a)/2} ${b} ${a-5} ${b}" marker-end="url(#arr)" class="memline"/>`
+ const line=(x,y,a,b)=>`<path d="M${x} ${y} C${(x+a)/2} ${y} ${(x+a)/2} ${b} ${a-5} ${b}" marker-end="url(#arr)" pathLength="1" class="memline"/>`
  const y=two?38:73,ay=separate?38:73,by=separate?108:73
  const source=history?'a.history':'a',dest=history?'b.history':'b'
  const endX=copy?155:212
@@ -102,13 +102,17 @@ function simulate(kind,values){
   const left=history?'a.history':'a'
   const diagram=phase=>memoryDiagram({history,copy,strategy,x,phase})
   const same=strategy==='alias'||(copy&&strategy==='shallow')
-  const display=(id,changed)=>id+' · '+(copy?'[[1'+(changed?', '+x:'')+']]':'['+(history?'':'1')+(changed?(history?'':', ')+x:'')+']')
+  const visible=history?[]:[1]
+  if(same)visible.push(x)
+  const printed=(copy?'[[':'[')+visible.join(', ')+(copy?']]':']')
   add(initial,history?'class Chat: history = []':copy?'a = [[1]]':'a = [1]',diagram('start'),['字母是图中对象的代号。','Letters identify objects within this diagram.'])
   const graph=changed=>diagram(changed?'edit':'bind')
-  add(['建立引用','Bind names'],history?'a, b = Chat(), Chat()':({alias:'b = a',deep:'b = deepcopy(a)',shallow:'b = a.copy()'})[strategy],graph(false),copy?['浅拷贝只复制外层列表。检查内部元素是否还是同一个对象。','A shallow copy makes a new outer list. Check its nested object.']:['沿箭头找到两个名字实际访问的对象。','Follow both names to the objects they access.'])
+  add(['建立引用','Bind names'],history?'a, b = Chat(), Chat()':({alias:'b = a',deep:'b = deepcopy(a)',shallow:'b = a.copy()'})[strategy],graph(false),strategy==='alias'?['两个名字沿箭头找到同一个列表。','Both names point to the same list.']:
+   strategy==='deep'?['本例的深拷贝会复制列表及其中的嵌套列表。','Here a deep copy duplicates the list and any nested list.']:
+   strategy==='shallow'?['浅拷贝只复制外层列表。若有内层列表，两条路径仍指向它。','Only the outer list is copied. Any nested list remains shared.']:['沿箭头找到两个名字实际访问的对象。','Follow both names to the objects they access.'])
   add(['修改','Change'],history&&!same?'a.history = ['+x+']':(history?left:copy?'b[0]':'b')+'.append('+x+')',graph(true),same?['写入了共享列表，另一条路径也能读到。','Both paths reach the same modified list.']:['这次修改仅影响一条路径。','Only one path sees the change.'])
-  add(result,history?'print(b.history)':'print(a)',graph(true),['切换绑定方式后再次运行，对照末行。','Change the binding and replay to compare the last line.'],display('A',same).split(' · ')[1])
-  if(!history)add(['解除绑定','Unbind'],'del b',diagram('drop'),['删除名字不会删除仍被 a 引用的对象。','Deleting a name leaves objects reachable via a intact.'])
+  add(result,history?'print(b.history)':'print(a)',graph(true),['切换绑定方式后再次运行，对照末行。','Change the binding and replay to compare the last line.'],printed)
+  if(!history)add(['解除绑定','Unbind'],'del b',diagram('drop'),['删除名字不会删除仍被 a 引用的对象。','Deleting a name leaves objects reachable via a intact.'],printed)
  }else if(kind==='loop'){
   const limit=num('limit',['次数','Count'],6,2,10), div=num('div',['除数','Divisor'],2,2,4)
   const behavior=pick('branch',['遇到余数','On remainder'],[['skip','跳过 continue','Skip · continue'],['stop','结束 break','Stop · break']])
@@ -333,11 +337,11 @@ function simulateSystems(kind,{add,num,pick,two,faults,initial,result}){
   }
  }else if(kind==='patch'){
   const upper=num('upper',['候选上界','Upper bound'],4,2,5),ok=!two('approve',['审批','Approval'],['等待复核','Review'],['批准该候选','Approve this candidate'])
-  const tests=seq(5)
-  const draw=(f,i)=>'<div class="tape">'+tests.map(x=>chip(x+' '+(x>i?'·':f(x)===(x>=1&&x<=3)?'✓':'×'),x>i?'':f(x)===(x>=1&&x<=3)?'new':'bad')).join('')+'</div>'
+  const tests=seq(5),expected=x=>x>=1&&x<=3
+  const draw=(f,i)=>'<div class="tape">'+tests.map(x=>chip(x+' '+(x>i?'·':f(x)===expected(x)?'✓':'×'),x>i?'':f(x)===expected(x)?'new':'bad')).join('')+'</div>'
   add(initial,'1 <= n < 3',draw(x=>x>=1&&x<3,4),['需求允许 1 到 3，原实现漏掉 3。','The contract includes 1 through 3. The original misses 3.'])
   const check=x=>x>=1&&x<=upper
-  for(const i of tests)add(['测试','Test'],'1 <= '+i+' <= '+upper,draw(check,i),['要求固定，分别检查界内和界外。','Keep the contract fixed and test both sides.'],check(i)?'True':'False')
-  add(result,'review(diff)',draw(check,4),['测试通过和审批通过是两个独立条件。此处没有文件写入。','Tests and approval are separate gates. No file is written.'],upper!==3?'FAIL':ok?'APPROVED · demo':'REVIEW')
+  for(const i of tests)add(['测试','Test'],'1 <= '+i+' <= '+upper,draw(check,i),['输入 '+i+'，预期 '+(expected(i)?'True':'False')+'，实际 '+(check(i)?'True':'False')+'。'+(expected(i)===check(i)?'结果一致。':'此用例否决候选。'),'Input '+i+'. Expected '+(expected(i)?'True':'False')+', got '+(check(i)?'True':'False')+'. '+(expected(i)===check(i)?'Match.':'This case rules out the candidate.')],check(i)?'True':'False')
+  add(result,'review(diff)',draw(check,4),['测试通过和审批通过是两个独立条件。此处没有文件写入。','Tests and approval are separate gates. No file is written.'],!tests.every(x=>check(x)===expected(x))?'FAIL':ok?'APPROVED · demo':'REVIEW')
  }
 }

@@ -184,7 +184,7 @@ def desktop():
     import tkinter as tk
     from tkinter import ttk
     root = tk.Tk()
-    root.title("Py.Read · 1.1")
+    root.title("Py.Read · 1.2")
     prompt = tk.StringVar(value=QUESTION)
     ttk.Entry(root, textvariable=prompt, width=54).pack(fill="x", padx=14, pady=12)
     text = tk.Text(root, width=76, height=18, wrap="word")

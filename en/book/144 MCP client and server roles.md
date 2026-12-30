@@ -36,7 +36,7 @@ print(reply["result"]["content"][0]["text"] if reply["id"] == call["id"] else "m
 |6|`return {"jsonrpc": "2.0", "id": req["id"] + delta, "result": {"content": [block]}}`|Attach a correlation ID.|
 |7|`call = {"jsonrpc": "2.0", "id": 7, "method": "tools/call", "params": {"name": "entry", "arguments": {}}}`|Build the client request.|
 |8|`reply = server(call)`|Simulate a round trip.|
-|9|`print(reply["result"]["content"][0]["text"] if reply["id"] == call["id"] else "mismatch")`|Deliver only a matching reply.|
+|9|`print(reply["result"]["content"][0]["text"] if reply["id"] == call["id"] else "mismatch")`|Compare the reply ID with the request ID before reading the text. A mismatch prints mismatch after the server has already done the lookup.|
 
 **Output**
 
@@ -109,7 +109,7 @@ The server already computed the text. Rejecting a mismatched reply cannot undo a
 |6|`return {"jsonrpc": "2.0", "id": req["id"] + delta, "result": {"content": [block]}}`|Attach a correlation ID.|
 |7|`call = {"jsonrpc": "2.0", "id": 7, "method": "tools/call", "params": {"name": "entry", "arguments": {}}}`|Build the client request.|
 |8|`reply = server(call)`|Simulate a round trip.|
-|9|`print(reply["result"]["content"][0]["text"] if reply["id"] == call["id"] else "mismatch")`|Deliver only a matching reply.|
+|9|`print(reply["result"]["content"][0]["text"] if reply["id"] == call["id"] else "mismatch")`|Request 7 received reply 8. The lookup has already run. The client prints mismatch and discards the result.|
 
 - `jsonrpc`　Identify the JSON-RPC version. Separate fields specify tool name and request identity. [↗ 144](144%20MCP%20client%20and%20server%20roles.md)
 - `{}`　An empty mapping, a set or mapping display, or a formatting field depending on context. [↗ 019](019%20Missing%20fields%20in%20dictionaries.md)
@@ -120,7 +120,7 @@ The server already computed the text. Rejecting a mismatched reply cannot undo a
 
 ## Independent review
 
-Shift a response ID. A tool may have run even though the client must reject the reply.
+For request 7 and offset 1, predict the reply ID and printed output. How far has the server run when the client prints mismatch?
 
 [Workshop](../appendix/studio.md) · 015 Which request owns each reply?
 

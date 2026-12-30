@@ -2,7 +2,7 @@
 
 # 校订约定
 
-[1.1 实验室维护与离线打包](visualizations/studio/README.md) · 新交互可运行 `node tests/studio.cjs` 验收。
+[1.2 实验室维护与离线打包](visualizations/studio/README.md) · 新交互可运行 `node tests/studio.cjs` 验收。
 
 [目录](SUMMARY.md)　 /　 首先给出章号、运行版本、输入、预期与实际结果。示例使用虚构数据，提交前去除个人路径与凭据。
 

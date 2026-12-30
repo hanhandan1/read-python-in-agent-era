@@ -16,9 +16,9 @@
 连续分隔符可能表示空字段。先决定丢弃、保留还是拒绝，再清洗参数。|Repeated separators can encode an empty field. Decide whether to keep, reject or remove it.
 把列表当任务队列时，分别入队 A、B、C。检查第一项究竟是 A 还是 C。|Queue A, B and C. Verify whether A or C runs first.
 单个工具名传给批处理前，检查迭代得到的是完整名字还是一个个字符。|Pass one tool name to a batch. Does iteration yield the name or individual characters?
-让 AI 用 get 加默认值后再加 10。分别测试缺键、None 和 0。只有缺键会启用默认值，None 加整数会抛出 TypeError。|Ask for a default via get, then add 10. Test an absent key, None and zero. Only absence selects the default. None plus an integer raises TypeError.
+先预测缺键、值为 None、值为 0 时，in 和 get 分别返回什么。再给取出的值加 10。哪种输入会触发 TypeError？为什么把默认值改成 10 也无济于事？|Predict membership and get for a missing key, None and zero. Add 10 to each result. Which input raises TypeError, and why would changing the default to 10 fail to fix it?
 检查权限差集的方向。缺少的能力和意外多出的能力需要不同处置。|Check set subtraction in both directions. Missing permissions and unexpected grants require different actions.
-为助手保存一份工具清单再追加工具。验证外层字典和内层列表各自的身份。|Save a tool registry and append a tool. Check identity separately for the outer dictionary and nested list.
+先比较 shallow is active，再比较 shallow["tools"] is active["tools"]。把 append 换成给该键重新赋值，哪份备份的内容会变？|Compare shallow is active with shallow["tools"] is active["tools"]. Replace append with an assignment to that key. Which backup changes?
 构造同时命中两条规则的消息。第二个 if 会不会覆盖先前判定？|Create a message matching both rules. Can a second if overwrite the earlier decision?
 给标签输入空串和重复值。过滤空值不能保证唯一，还要决定是否保留顺序。|Feed empty and duplicate tags. Filtering blanks does not ensure uniqueness or define ordering.
 结果页展示从 10 开始的编号。回读原列表前检查展示编号与下标的换算。|Start displayed ranks at 10. Check their conversion back to list offsets.
@@ -42,7 +42,7 @@
 形状正确仍可能违反数量限制。用零和负数检查模式守卫。|Correct shape does not guarantee a valid quantity. Exercise the guard with zero and negative numbers.
 让两个任务拥有不同的名字。若修改一个任务影响另一个，先检查创建了几次实例。|Use two distinct task names. If one update leaks, count how many instances were constructed.
 传给未绑定方法的实例决定谁被修改。调用成功并不说明原仪表已累加。|The instance passed to the unbound method receives the update. A successful call can change another meter.
-用两个会话复现历史串线。检查实例字典再检查类属性，比较 append 与实例重新绑定。|Reproduce history leakage across sessions. Inspect the instance then the class. Compare append with rebinding.
+在追加消息前后分别检查 a.__dict__ 和 Chat.history。再试一次给 a.history 赋新列表。哪次操作在实例上创建了属性？|Inspect a.__dict__ and Chat.history before and after append. Then assign a new list to a.history. Which operation creates an instance attribute?
 子类改写结果时丢了公共前缀。追踪方法解析顺序，确认何处跳过了 super。|If a subclass loses a common prefix, trace the method resolution order and locate the skipped super call.
 替换报告器并保持输入不变。调用者是否依赖某个具体实现独有的格式？|Keep input fixed and swap the reporter. Does the caller rely on one implementation's formatting?
 用一个返回空结果的检索器替换正常检索器，观察助手能否明确表示没有证据。|Inject a retriever that returns no hits. Can the assistant report insufficient evidence?
@@ -96,7 +96,7 @@ HTTP 成功后仍要检查字段类型。数字文本不能直接用于整数运
 只调温度，观察概率分布与最大分数的排名是否同时改变。|Vary only temperature. Compare probability changes with the ranking of the largest score.
 向量只放大不旋转时，比较点积与余弦相似度。|Scale a vector without rotating it. Compare dot product with cosine similarity.
 用合法 JSON 的 true 测试天数，检查是否拒绝布尔值。|Send a valid JSON true as a duration. Check that booleans are rejected.
-检索不到主题时应停在哪里？区分查询、观察与最终答复。|Where should an unknown topic stop? Separate lookup, observation and final answer.
+对照两次循环。主题不存在时，第一次循环结束后 observations 里有什么？第二次会再次查表，还是输出“未收录”？指出决定分支的条件。|For a missing topic, write down observations after the first turn. Will the second turn look up the topic again or print “unlisted”? Find the condition that decides.
 替换假发送器，确认只有边界适配器需要了解外部协议。|Replace the fixture sender. Only the boundary adapter should know the wire format.
 工具新增必填参数后，旧客户端缺字段要在调用前报告。|Reject missing required fields before invoking an updated tool.
 让模型提出未注册的名字。找出阻止实际调用的那一行。|Propose an unregistered name and locate the guard preventing dispatch.
@@ -123,7 +123,7 @@ HTTP 成功后仍要检查字段类型。数字文本不能直接用于整数运
 两条规则都提到周末，检查讨论的动作是否相同。|Two rules mention weekends. Do they concern the same action?
 把查询换成编辑，检查只读助手能否在分派前拦下。|Substitute an edit for a search and verify rejection before dispatch.
 要求引用不存在的编号，检查助手是否拒绝编造原文。|Request an unknown source ID and check for invented text.
-让两条馆规共享关键词，重新跑整套验收，排查意外命中。|Introduce overlapping keywords and rerun the suite to catch unintended matches.
+把“夜间还书”分别交给本章的 search 和馆规项目的 propose。前者保留了哪一个关键词？后者为什么拒绝继续？|Compare search in this chapter with propose in the library project for “night return”. Which keyword survives extraction? Why does the project stop?
 截断字节后检查能否完整解码，区分丢失尾字符与截断多字节字符。|After truncation, distinguish a missing final character from an incomplete byte sequence.
 从项目根目录和测试目录各解析一次相对路径。|Resolve the same relative path from the project root and test directory.
 让子进程输出正常文本却返回非零状态，检查管道判定依据。|Return a nonzero status alongside normal text. Which signal controls the pipeline?
@@ -133,7 +133,7 @@ HTTP 成功后仍要检查字段类型。数字文本不能直接用于整数运
 拼错关键字时检查失败发生在绑定阶段还是函数内部。|Misspell a keyword. Does binding fail before the function body runs?
 把候选版本放在上界上，测试开区间与闭区间的区别。|Place a version exactly at the upper bound and test whether it is included.
 让供应商返回嵌套对象，只改适配器并核对下游文本。|Change the response shape, update only the adapter and assert downstream text.
-把同一消息从任意字节切开。仅在约定的分隔符到齐后提交，记录残留字节。|Split a message at arbitrary bytes. Commit only after its delimiter and report leftover bytes.
+第二个片段到达后，逐次写出 partition 留在 buf 中的字节。如果只删掉最后一个换行，第二条 JSON 即使能解析，为什么还不能提交？|After the second chunk arrives, write down the bytes left in buf after each partition. Remove only the last newline. Why must the second record wait even if its JSON is valid?
 相同编号携带不同内容时，检查冲突策略保留了哪一份。|Reuse a key with different data and identify which record survives.
 相同词元出现两次也要保留两个位置。查表不会自动去重。|Keep both positions for a repeated token. Lookup is not deduplication.
 改变隐藏向量后核对候选得分，词表与输出排名分开验证。|Change the hidden vector. Check the vocabulary independently of output ranking.
@@ -141,7 +141,7 @@ HTTP 成功后仍要检查字段类型。数字文本不能直接用于整数运
 观察事件已有结果却没有最终答复。测试轮次耗尽后的状态。|A tool observation is present without a final answer. Test turn exhaustion.
 提高输出预留量，记录哪份证据被移除及原因。|Reserve more output space and identify which evidence is displaced and why.
 在有效期前一刻、到期时刻及过期后各查一次，还要切换用户。|Query just before, at and after expiry, then switch users.
-把请求编号错开一位。工具可能执行过，客户端仍须拒绝错配响应。|Shift a response ID. A tool may have run even though the client must reject the reply.
+分别写出请求号 7、偏差 1 时的响应号和打印结果。客户端输出 mismatch 时，服务端已经执行到哪一行？|For request 7 and offset 1, predict the reply ID and printed output. How far has the server run when the client prints mismatch?
 必要权限不足时拒绝启动。删去多余能力后复测最小可用集合。|Deny startup when required grants are absent. Remove unnecessary requests and retest.
 固定排序再调高阈值。第一名也可能达不到证据门槛。|Raise the threshold with ranking fixed. Even the top hit may fail.
 复核所用版本与执行版本分开记录，避免旧结论放行新内容。|Record reviewed and executed revisions separately to prevent stale approval.
@@ -155,4 +155,4 @@ HTTP 成功后仍要检查字段类型。数字文本不能直接用于整数运
 排序后标出分位点对应的样本，再增加一个慢请求。|Mark the percentile observation in sorted order before adding another slow request.
 入口字符串冒号两侧分别指向模块和对象。修改右侧后追到新定义。|Split the entry point into module and object. Follow the changed right side to its definition.
 测试通过仍需审查文件范围。把一处无关修改加入候选试试看。|Inspect file scope after passing tests. Add an unrelated change as a counterexample.
-保留 0、1、2、3、4 五个独立用例。只验证 3 会让错误上界 4 伪装成修复。|Keep five independent cases from 0 to 4. Checking only 3 makes an upper bound of 4 look correct.
+先删掉输入 4，解释为什么第一份候选通过。再把输入 0 和预期 False 加回原例。两个候选都缺少下界，程序还会打印吗？对照编程助手中 1 <= n <= 3 的五个用例。|Remove input 4 and explain why the first candidate passes. Now add input 0 with expected False to the original. Neither candidate checks the lower bound. Will anything print? Compare the five cases for 1 <= n <= 3 in the coding assistant.

@@ -2,20 +2,20 @@
 
 # Reading Python in the Age of Agents
 
-[Workshop · 1.1](en/appendix/studio.md) · [Download v1.1](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.1.zip) · [All 115 labs](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en#studio)
+[Workshop · 1.2](en/appendix/studio.md) · [Download v1.2](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.2.zip) · [All 115 labs](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en#studio)
 
 > [!TIP]
-> **Release 1.1 → [Read in English](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en)**
+> **Release 1.2 → [Read in English](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en)**
 >
 > No installation needed. Step through a recorded run, watch variables change and compare the original example with a variant. Switch languages or themes in the top bar.
 >
-> [Try chapter 19](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en#19) · [Explore variables and memory](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en#lab1) · [Download the offline edition](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.1.zip)
+> [Try chapter 19](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en#19) · [Explore variables and memory](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en#lab1) · [Download the offline edition](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.2.zip)
 
 **158 chapters · 316 runnable examples and exercises · 115 interactive labs**
 
 [![Reading Python in the Age of Agents](assets/cover-en.svg)](en/SUMMARY.md)
 
-**Version 1.1** · Switch languages in any lesson, including code, traces and exercises. [Start the coding assistant](en/projects/assistant/README.md) or explore the [library guide](en/appendix/toolkit.md). To study offline, open [the local reader](visualizations/index.html).
+**Release 1.2** · Switch languages in any lesson, including code, traces and exercises. [Start the coding assistant](en/projects/assistant/README.md) or explore the [library guide](en/appendix/toolkit.md). To study offline, open [the local reader](visualizations/index.html).
 
 [Start at chapter 1](en/book/001%20Who%20reads%20the%20first%20line%20of%20code.md) · [Full contents](en/SUMMARY.md) · [Six study paths](en/ROADMAP.md) · [Offline guide](en/visualizations/README.md)
 
@@ -33,7 +33,7 @@ New to Python? See [Opening a Python file](en/appendix/start.md). Ready for clas
 
 ## Inside the reader
 
-[![Studio 1.1 shows two outer lists sharing the same inner list](assets/studio-11-en.png)](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en#lab4)
+[![Studio shows two outer lists sharing the same inner list](assets/studio-11-en.png)](https://hanhandan1.github.io/read-python-in-agent-era/?lang=en#lab4)
 
 Open lab 004. Choose Shallow copy and step to the third event. Follow both outer lists to C, then switch to Deep copy and compare the printed values.
 
@@ -73,7 +73,7 @@ Open lab 004. Choose Shallow copy and step to the third event. Follow both outer
 
 ## Read offline
 
-[Download the ZIP](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.1.zip), extract it and open [visualizations/index.html](visualizations/index.html) in a browser. Choose **English** in the top bar. You can search in either language and replay examples without a network connection. The reader displays recorded runs. Edited code uses a limited local simulator. No model is contacted.
+[Download the ZIP](https://github.com/hanhandan1/read-python-in-agent-era/archive/refs/tags/v1.2.zip), extract it and open [visualizations/index.html](visualizations/index.html) in a browser. Choose **English** in the top bar. You can search in either language and replay examples without a network connection. The reader displays recorded runs. Edited code uses a limited local simulator. No model is contacted.
 
 To run the examples yourself, use CPython 3.13. Open a terminal in the repository root and run any of these commands.
 

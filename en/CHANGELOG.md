@@ -2,6 +2,10 @@
 
 # Changes
 
+## 1.2
+
+Aligned both roadmaps with the reader, corrected retries and note merging, and clarified boundary tests and diagrams.
+
 ## 1.1
 
 Introduces 115 lab entries, 29 adjustable models, seven practice modes and parallel reading. Adds a review prompt to every lesson, six paths, deep dives, library readings and a staged coding assistant. Retains old walkthroughs and reading progress.

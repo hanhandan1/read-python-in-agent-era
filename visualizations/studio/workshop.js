@@ -4,8 +4,15 @@ function games(){
  return `<details class="challenge" id="practicePanel" ontoggle="if(this.open&&!$('game').dataset.key)challenge('step')"><summary>${t('动手练习 · 7 种方式','Practice · 7 activities')}</summary><div class="tabs" id="gameTabs">${Object.entries(challengeNames).map(([k,name])=>`<button data-task="${k}" onclick="challenge('${k}')">${mix(name)}</button>`).join('')}</div><div id="game"></div><div id="judge" role="status"></div></details>`
 }
 let roundTask={}
-function grade(ok,why){
- const view=$('judge'),key=$('game').dataset.key
+function questionKey(){
+ const task=$('game').dataset.key
+ if(task==='fault')return 'fault:'+((studioState.fault||0)+1)
+ if(task==='step')return 'step:'+mode+':'+index
+ if(task==='sort')return 'sort:'+mode
+ return task
+}
+function grade(ok,why,key=questionKey()){
+ const view=$('judge')
  view.dataset.key=key;view.className=ok?'ok':'wrong'
  view.textContent=(ok?t('正确。','Correct. '):t('再试一次。','Try again. '))+why
  trackAnswer(ok,key)
@@ -19,7 +26,7 @@ function quiz(title,answers,correct,reason,src=''){
 function answerQuiz(i){
  const ok=roundTask.correct===i
  if(ok&&$('game').dataset.key==='step'&&index<count-1){
-  const msg=roundTask.reason;move(index+1);grade(true,msg)
+  const msg=roundTask.reason,key=questionKey();move(index+1);grade(true,msg,key)
  }else grade(ok,roundTask.reason)
 }
 const faultBank=[
@@ -47,9 +54,11 @@ function challenge(key){
   const i=seq(Math.max(d.s.split('\n').length,d.v.split('\n').length)).find(j=>d.s.split('\n')[j]!==d.v.split('\n')[j])
   const code=d.v.split('\n')
   const rows=seq(Math.max(i+1,code.length))
-  quiz(t('要求复现原例输出。AI 给出的版本最早从哪一行偏离原例？','The contract is the original output. Where does this proposed version first diverge?'),rows.map(x=>'L'+(x+1)),i,d.a,rows.map(x=>(x+1)+'  '+(code[x]??'∅')).join('\n'))
+  quiz(t('要求复现原例输出。对照原例，改动版第一处文本差异在哪一行？','Compare the two listings. Which line first differs in the proposed version?'),rows.map(x=>'L'+(x+1)),i,d.a,rows.map(x=>(x+1)+'  '+(code[x]??'∅')).join('\n'))
  }else if(key==='wire'){
-  const alias=n%2===1
+  // Prefer the copy case in lessons about copying. Keep both drills elsewhere.
+  const copies=/\.copy\(\)|\b(?:deep)?copy\(|\[:\]/.test(d.s)
+  const alias=!copies&&(n%2===1||/\b\w+\s*=\s*\w+\s*$/m.test(d.s))
   view.innerHTML=`<h3>${t('把 b 拖到它引用的对象，或点击对象。','Drag b to its object or tap the target.')}</h3><pre>a = [1]\nb = ${alias?'a':'a.copy()'}\nb.append(2)</pre><div class="wrap"><button id="wireName" draggable="true" ondragstart="event.dataTransfer.setData('text/plain','b')">b</button>→ ${['A · a','B · copy'].map((x,i)=>`<button data-wire="${i}">${x}</button>`).join('')}</div><div id="wireResult"></div>`
   for(const el of view.querySelectorAll('[data-wire]')){
    el.ondragover=e=>e.preventDefault()
@@ -89,7 +98,7 @@ function showOrder(){
 function checkOrder(){
  const {flow,order,lines}=roundTask
  const bad=order.findIndex((x,j)=>lines[x]!==lines[j])
- grade(bad<0,bad<0?(flow?t('提议通过检查才进入工具。','The proposal reached the tool only after approval.'):d.why):t('检查位置 ','Check position ')+(bad+1)+' · '+lines[bad])
+ grade(bad<0,bad<0?(flow?t('提议通过检查才进入工具。','The proposal reached the tool only after approval.'):d.why):t('第 '+(bad+1)+' 项应为 ','Expected at position '+(bad+1)+' · ')+lines[bad])
  if(flow){
   const run=$('orderRun')
   run.className='board'
@@ -112,7 +121,7 @@ function editor(){
 }
 function fillEditor(s){$('editSource').value=s;$('editOut').textContent=''}
 function runEdit(){
- const s=$('editSource').value.trim(),matches=[d,book[18]].find(x=>x.s===s||x.v===s)
+ const s=$('editSource').value.trimEnd(),matches=[d,book[18]].find(x=>x.s===s||x.v===s)
  const result=$('editOut')
  if(matches){result.textContent=t('CPython 实录','CPython recording')+'\n'+(matches.s===s?matches.sout:matches.vout);return}
  try{result.textContent=t('子集模拟','Subset simulation')+'\n'+interpret(s)}
@@ -213,7 +222,7 @@ function renderCourse(id){
  const C=curriculum.course
  const titles={paths:['六条学习路线','Six study paths'],map:['知识地图','Concept map'],assistant:['编程助手 · 18 站','Coding assistant · 18 stages'],'library-guide':['核心库精读','Reading libraries'],'deep-dive':['原理拆解','Deep dives'],'review-lab':['审查训练','Review practice']}
  const courseText=(rows)=>rows.map(([label,title,refs,zhNote,enNote,source])=>`<details class="mini"><summary>${esc(t(label,title))}</summary><p>${txt(t(zhNote,enNote))}</p>${source?'<pre>'+esc(source)+'</pre>':''}<div class="map">${ids(refs)}</div></details>`).join('')
- const open=`<div class="ey">PY.READ · 1.1</div><h1>${mix(titles[id])}</h1>${headerTools()}
+ const open=`<div class="ey">PY.READ · 1.2</div><h1>${mix(titles[id])}</h1>${headerTools()}
  <div class="crumb"><a href="#deep-dive">${t('原理拆解','Deep dives')}</a><a href="#review-lab">${t('审查训练','Review practice')}</a><a href="#map">${t('知识地图','Map')}</a><a href="#study">${t('学习记录','Study log')}</a></div>`
  let body=''
  if(id==='paths')body=paths.map(([a,b,nums],i)=>`<details class="mini" ${i===studioState.track?'open':''}><summary>0${i+1} · ${t(a,b)}　${nums.filter(j=>level(j)===3).length} / ${nums.length}</summary><div class="map">${nums.map(j=>`<a href="#${j}">${fmt(j)} · ${esc(book[j-1].title)}　<small>${labels()[level(j)]}</small></a>`).join('')}</div></details>`).join('')
@@ -226,6 +235,9 @@ function renderCourse(id){
  }else if(id==='deep-dive')body=courseText(C.deep||[])
  else if(id==='review-lab')body=courseText(C.levels||[])+multiFile()
  $('paper').innerHTML=open+body
+ for(const link of $('paper').querySelectorAll('.tools a,.crumb a')){
+  if(link.hash==='#'+id)link.setAttribute('aria-current','page')
+ }
  if(id==='map')drawMap(studioState.map||last)
  if(id==='review-lab')openFile(studioState.file||0)
 }

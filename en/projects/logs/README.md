@@ -2,6 +2,8 @@
 
 # Counting failures
 
+Mark the two A records. They count as two failures but share one task ID. Find the two invalid records and distinguish the JSON error from the missing fields.
+
 Three failures can belong to two tasks. Keep invalid records in a separate count.
 
 [Program](main.py)

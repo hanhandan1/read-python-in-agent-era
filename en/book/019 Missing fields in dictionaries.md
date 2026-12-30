@@ -25,7 +25,7 @@ print(title, "score" in record, score)
 |---:|---|---|
 |1|`record = {"title": "API guide", "score": None}`|Store a title and an explicit empty score.|
 |2|`title = record["title"]`|Read a required key.|
-|3|`score = record.get("score", 0)`|Supply zero as the fallback.|
+|3|`score = record.get("score", 0)`|The score key exists, so get returns its stored None. The fallback 0 is unused.|
 |4|`print(title, "score" in record, score)`|Check membership independently of the result.|
 
 **Output**
@@ -93,7 +93,7 @@ The membership test becomes False and get returns zero. With the key present, No
 |---:|---|---|
 |1|`record = {"title": "API guide"}`|The membership test becomes False and get returns zero. With the key present, None was the stored value.|
 |2|`title = record["title"]`|Read a required key.|
-|3|`score = record.get("score", 0)`|Supply zero as the fallback.|
+|3|`score = record.get("score", 0)`|The score key is absent, so get returns the fallback 0.|
 |4|`print(title, "score" in record, score)`|Check membership independently of the result.|
 
 - `=`　Evaluate the right side and bind or assign the result. [↗ 003](003%20What%20happens%20to%20the%20old%20value%20when%20a%20name%20changes.md)
@@ -113,7 +113,7 @@ The membership test becomes False and get returns zero. With the key present, No
 
 ## Independent review
 
-Ask for a default via get, then add 10. Test an absent key, None and zero. Only absence selects the default. None plus an integer raises TypeError.
+Predict membership and get for a missing key, None and zero. Add 10 to each result. Which input raises TypeError, and why would changing the default to 10 fail to fix it?
 
 [Workshop](../appendix/studio.md) · 038 Missing score or explicit None?
 

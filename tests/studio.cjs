@@ -19,6 +19,13 @@ const home=pathToFileURL(path.resolve(__dirname,'../visualizations/index.html'))
    const go=async id=>{await page.goto(home+'#'+id);await page.waitForFunction(id=>location.hash==='#'+id&&document.querySelector('#paper h1')&&(
     id==='studio'?!!document.querySelector('#lablist'):id==='study'?!!document.querySelector('#importfile'):id.startsWith('lab')?studioState.id===+id.slice(3):n===+id&&studioState.id===0
    ),String(id))}
+   await page.goto(home+'#paths')
+   await page.waitForSelector('.map')
+   assert.equal(await page.getAttribute('.tools a[aria-current=page]','href'),'#paths')
+   assert.equal(await page.textContent('.tools a[href="#paths"]'),'学习路线')
+   assert.equal(await page.locator('.map').count(),6)
+   assert.deepEqual(await page.evaluate(()=>[...document.querySelectorAll('.map')].map(m=>[...m.querySelectorAll('a')].map(a=>+a.hash.slice(1)))),await page.evaluate(()=>paths.map(p=>p[2])))
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))
    await go('studio')
    assert.equal(await page.locator('#lablist a').count(),115)
    await page.fill('#labQuery','评分')
@@ -60,7 +67,16 @@ const home=pathToFileURL(path.resolve(__dirname,'../visualizations/index.html'))
     await page.evaluate(()=>answerQuiz(1))
     assert.match(await page.textContent('#judge'),/再试/)
    }
+   await page.evaluate(()=>answerQuiz(0))
+   assert.deepEqual(await page.evaluate(()=>study[19].mistakes),Array.from({length:6},(_,i)=>'fault:'+(i+1)))
    await page.evaluate(()=>{
+    load('v');move(1);challenge('step')
+    answerQuiz(roundTask.correct===0?1:0)
+    move(0);answerQuiz(roundTask.correct)
+   })
+   assert(await page.evaluate(()=>study[19].mistakes.includes('step:v:1')))
+   await page.evaluate(()=>{
+    load('s')
     for(const task of ['predict','debug','step']){challenge(task);answerQuiz(roundTask.correct)}
     fillEditor('a = [1]\nb = a\nb.append(2)\nprint(a)');runEdit()
    })
@@ -75,6 +91,19 @@ const home=pathToFileURL(path.resolve(__dirname,'../visualizations/index.html'))
    const file=await receive
    const data=await require('node:fs/promises').readFile(await file.path())
    assert.equal(JSON.parse(data).study[19].star,true)
+   assert.equal(JSON.parse(data).format,'pyread-1.2')
+   const merge=async row=>page.setInputFiles('#importfile',{
+    name:'old.json',mimeType:'application/json',
+    buffer:Buffer.from(JSON.stringify({format:'pyread-1.1',study:{19:row},done:[19],last:19}))
+   })
+   await merge({note:'N'.repeat(8000)})
+   await page.waitForFunction(()=>$('savewarn').textContent.includes('8000'))
+   assert.equal(await page.evaluate(()=>get(storeKey,{})[19].note),'<script>no()</script>')
+   await merge({mistakes:['fault:8']})
+   await page.waitForFunction(()=>$('savewarn').textContent.includes('无法'))
+   await merge({note:'old note',mistakes:['fault']})
+   await page.waitForFunction(()=>$('savewarn').textContent.includes('已合并'))
+   assert.equal(await page.evaluate(()=>study[19].note),'<script>no()</script>\n\nold note')
    await page.evaluate(()=>{study={};persist()})
    await page.setInputFiles('#importfile',{name:'study.json',mimeType:'application/json',buffer:data})
    await page.waitForSelector('#savewarn:not(:empty)')
@@ -85,6 +114,18 @@ const home=pathToFileURL(path.resolve(__dirname,'../visualizations/index.html'))
    await page.reload()
    await page.waitForSelector('#importfile',{state:'attached'})
    assert.match(await page.textContent('#paper'),/故障排查/)
+   await page.locator('a.cardlink').filter({hasText:'故障排查 · 3'}).click()
+   await page.waitForSelector('#game .tabs')
+   assert.equal(await page.textContent('#game .tabs .on'),'3')
+   await page.evaluate(()=>answerQuiz(0))
+   assert(await page.evaluate(()=>!study[19].mistakes.includes('fault:3')&&study[19].mistakes.includes('fault:2')))
+   await go('study')
+   await page.locator('a.cardlink').filter({hasText:'改动版 · 第 2 步'}).click()
+   await page.waitForSelector('#game h3')
+   assert.equal(await page.inputValue('#version'),'v')
+   assert.equal(await page.inputValue('#seek'),'1')
+   await page.evaluate(()=>answerQuiz(roundTask.correct))
+   assert(await page.evaluate(()=>!study[19].mistakes.includes('step:v:1')))
    const inspected=await page.evaluate(()=>{
     const failures=[]
     function check(where){
@@ -120,6 +161,11 @@ const home=pathToFileURL(path.resolve(__dirname,'../visualizations/index.html'))
    })
    console.log(width,inspected)
    assert.deepEqual(inspected.failures,[])
+   assert.deepEqual(await page.evaluate(()=>['alias','copy'].map(kind=>{
+    const steps=simulate(kind,{}).steps
+    return !!steps.at(-1).out&&steps.at(-1).out===steps.at(-2).out
+   })),[true,true])
+   assert.deepEqual(await page.evaluate(()=>[2,3,4,5].map(upper=>simulate('patch',{upper,approve:'b'}).steps.at(-1).out)),['FAIL','APPROVED · demo','FAIL','FAIL'])
    // Model behavior, independent of markup and language.
    const results=await page.evaluate(()=>{
     const output=(kind,options={})=>simulate(kind,options).steps.at(-1).out

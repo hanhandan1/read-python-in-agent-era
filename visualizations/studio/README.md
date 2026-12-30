@@ -1,4 +1,4 @@
-# Py.Read 1.1 · 实验室维护 / Studio maintenance
+# Py.Read 1.2 · 实验室维护 / Studio maintenance
 
 单文件阅读器位于 [index.html](../index.html)。打开 [studio.html](../studio.html) 直接进入实验目录。浏览器无需服务或网络。所有路径以仓库根目录为起点。
 
@@ -6,6 +6,7 @@ Open [Studio](../studio.html) beside the standalone reader. No service or networ
 
 | 文件 / Source | 内容 / Purpose |
 |---|---|
+| ROADMAP.md · en/ROADMAP.md | 六条路线的顺序和章号必须一致，打包时同步阅读器 / Keep chapter IDs in the same order in both files. The build updates both reader views. |
 | labs.txt | 12 类观察题、章节映射与可调模型 / prompts, chapter IDs and optional model names |
 | reviews.txt | 与章号一一对应的双语审查题 / one bilingual review per chapter |
 | course.txt | 审查、专题、库、项目文案 / review levels, deep dives, libraries and project notes |

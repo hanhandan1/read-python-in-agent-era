@@ -42,7 +42,7 @@ for question, expected in cases:
 |3|`def search(question):`|Define the retriever.|
 |4|`text = question.replace("Sunday", "weekend")`|Normalize Sunday.|
 |5|`words = [w for w in ("weekend", "return", "replacement", "roster") if w in text]`|Identify recognized terms.|
-|6|`return [k for k, t in public.items() if words and all(w in t for w in words)]`|Require all terms and a nonempty query.|
+|6|`return [k for k, t in public.items() if words and all(w in t for w in words)]`|Require at least one recognized word, then check that all recognized words occur in the same public record.|
 |7|`def answer(question):`|Define the answering layer.|
 |8|`hits = search(question)`|Retrieve candidate IDs.|
 |9|`if not hits:`|Handle no hits.|
@@ -157,7 +157,7 @@ The replacement quote now differs from its expected wording. The combined questi
 |3|`def search(question):`|Define the retriever.|
 |4|`text = question.replace("Sunday", "weekend")`|Normalize Sunday.|
 |5|`words = [w for w in ("weekend", "return", "replacement", "roster") if w in text]`|Identify recognized terms.|
-|6|`return [k for k, t in public.items() if words and all(w in t for w in words)]`|Require all terms and a nonempty query.|
+|6|`return [k for k, t in public.items() if words and all(w in t for w in words)]`|Require at least one recognized word, then check that all recognized words occur in the same public record.|
 |7|`def answer(question):`|Define the answering layer.|
 |8|`hits = search(question)`|Retrieve candidate IDs.|
 |9|`if not hits:`|Handle no hits.|
@@ -212,7 +212,7 @@ Trace the entry and data flow. Predict which test a minimal change breaks, then 
 
 ## Independent review
 
-Introduce overlapping keywords and rerun the suite to catch unintended matches.
+Compare search in this chapter with propose in the library project for “night return”. Which keyword survives extraction? Why does the project stop?
 
 [Workshop](../appendix/studio.md) · 011 Which modules take part?
 

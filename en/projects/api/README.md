@@ -2,6 +2,8 @@
 
 # An API round trip in memory
 
+Compare GET /books/a with GET /books/8. The first returns 400 before conversion. The second passes validation and returns 404 only after the catalog lookup.
+
 Separate path shape, method, numeric format and missing records. No socket or authentication layer is involved.
 
 [Program](main.py)

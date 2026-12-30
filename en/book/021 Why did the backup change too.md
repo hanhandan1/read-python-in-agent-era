@@ -29,7 +29,7 @@ print(shallow["tools"], deep["tools"])
 |2|`active = {"tools": ["find"]}`|Nest a list inside a mapping.|
 |3|`shallow = active.copy()`|Copy only the mapping.|
 |4|`deep = copy.deepcopy(active)`|Copy the nested structure.|
-|5|`active["tools"].append("summarize")`|Mutate the shared list.|
+|5|`active["tools"].append("summarize")`|Look up the original list and mutate it with append. shallow sees that same list, while deep has a separate one.|
 |6|`print(shallow["tools"], deep["tools"])`|Inspect each backup.|
 
 **Output**
@@ -131,7 +131,7 @@ The new outer container still refers to the inner list. Compare both identities.
 
 ## Independent review
 
-Save a tool registry and append a tool. Check identity separately for the outer dictionary and nested list.
+Compare shallow is active with shallow["tools"] is active["tools"]. Replace append with an assignment to that key. Which backup changes?
 
 [Workshop](../appendix/studio.md) · 004 Which nested object is shared?
 

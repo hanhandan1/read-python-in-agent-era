@@ -2,7 +2,9 @@
 
 # Offline replay and labs
 
-[Workshop · 1.1](../appendix/studio.md)
+[Workshop · 1.2](../appendix/studio.md)
+
+Version 1.2 accepts 1.1 backups. If any merged chapter note exceeds 8,000 characters, the entire import stops and existing records stay intact. Older mistakes identify the activity. New records can restore the specific fault or replay step.
 
 Open Studio and Paths. Select a token to inspect it, a line number to toggle a breakpoint or use arrow keys to step. Predict the outcome before switching examples. In My study, export notes, missed tasks and mastery. Import merges learning data and retains prior notes.
 

@@ -53,7 +53,7 @@ def main():
     english = json.loads(html.split('const en=', 1)[1].splitlines()[0])
     assets = {'groups': groups, 'records': records, 'course': course}
     guide_row = next(s for s in html.splitlines() if s.startswith('const guides='))
-    guides = sync_guides(json.loads(guide_row.split('=',1)[1]))
+    guides = sync_guides(json.loads(guide_row.split('=',1)[1]), [edition, english])
     html = html.replace(guide_row, 'const guides=' + pack(guides), 1)
     apply_docs([edition, english], records, course)
     html = slot(html, 'studio style', '</style>', read(HERE / 'studio.css'))

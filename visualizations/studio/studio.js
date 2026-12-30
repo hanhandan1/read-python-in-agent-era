@@ -33,10 +33,26 @@ function level(j){
 }
 const labels=()=>t(['未学习','已读','已练习','已掌握'],['New','Read','Practiced','Mastered'])
 function mark(){markRead();if($('localLevel'))$('localLevel').textContent=labels()[level(n)]}
+// Old backups identify only the activity. New entries also identify the question.
+function validMistake(key,j){
+ if(typeof key!=='string')return false
+ if(Object.hasOwn(challengeNames,key)||/^sort:[sv]$/.test(key))return true
+ if(/^fault:[1-9]\d*$/.test(key))return +key.slice(6)<=faultBank.length
+ const step=/^step:([sv]):(0|[1-9]\d*)$/.exec(key)
+ return !!step&&+step[2]<book[j-1][step[1]+'tr'].length-1
+}
+function mistakeLabel(key){
+ const [task,part,frame]=key.split(':')
+ const label=mix(challengeNames[task])
+ if(!part)return label
+ if(task==='fault')return label+' · '+part
+ const version=part==='s'?t('原例','Original'):t('改动版','Variant')
+ return label+' · '+version+(frame===undefined?'':' · '+t('第 '+(+frame+1)+' 步','Step '+(+frame+1)))
+}
 function trackAnswer(ok,question){
  logStudy('practiced',true)
  const errors=study[n].mistakes||[]
- logStudy('mistakes',ok?errors.filter(k=>k!==question):[...new Set([...errors,question])])
+ logStudy('mistakes',ok?errors.filter(k=>k!==question&&k!==question.split(':')[0]):[...new Set([...errors,question])])
  if($('localLevel'))$('localLevel').textContent=labels()[level(n)]
 }
 function predict(choice){
@@ -82,11 +98,11 @@ document.addEventListener('keydown',e=>{
  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(index+(e.key==='ArrowRight'?1:-1))}
 })
 function headerTools(){
- return `<div class="tools"><a href="#studio">${t('全部实验','All labs')}</a><a href="#paths">${t('知识地图','Map')}</a><a href="#assistant">${t('编程助手 · 18 站','Assistant · 18')}</a><a href="#library-guide">${t('库精读','Libraries')}</a></div>`
+ return `<div class="tools"><a href="#studio">${t('全部实验','All labs')}</a><a href="#paths">${t('学习路线','Paths')}</a><a href="#assistant">${t('编程助手 · 18 站','Assistant · 18')}</a><a href="#library-guide">${t('库精读','Libraries')}</a></div>`
 }
 function studioHome(){
  const state=studioState
- $('paper').innerHTML=`<div class="ey">PY.READ　/　STUDIO　1.1</div><h1>${t('代码实验室','Code studio')}</h1>
+ $('paper').innerHTML=`<div class="ey">PY.READ　/　STUDIO　1.2</div><h1>${t('代码实验室','Code studio')}</h1>
  <p>${t('115 个实验，12 个主题。先选一个问题，再观察代码、变量和输出。带「可调」标记的实验还可以改变条件。','115 labs in 12 topics. Choose a question and follow the code, state and output. Adjustable labs include an interactive model.')}</p>
  ${headerTools()}<div class="wrap"><input id="labQuery" type="search" value="${safe(state.q)}" placeholder="${t('查实验、章号或代码','Search labs, chapters or code')}" oninput="studioState.q=this.value;listLabs()"><small id="found"></small></div><div class="tabs" id="filters"></div><div class="catalogue" id="lablist"></div>`
  listLabs()
@@ -117,7 +133,7 @@ function downloadText(name,body,type='text/plain'){
  setTimeout(()=>URL.revokeObjectURL(href),1500)
 }
 function exportStudy(){
- downloadText('pyread-1.1.json',JSON.stringify({format:'pyread-1.1',study,done:[...done],last},null,2),'application/json')
+ downloadText('pyread-1.2.json',JSON.stringify({format:'pyread-1.2',study,done:[...done],last},null,2),'application/json')
 }
 async function importStudy(file){
  if(!file)return
@@ -125,36 +141,57 @@ async function importStudy(file){
  try{
   if(file.size>8e6)throw Error()
   const data=JSON.parse(await file.text())
-  if(data?.format!=='pyread-1.1'||!data.done?.every(isChapter)||!isChapter(data.last)||!data.study||Array.isArray(data.study)||typeof data.study!=='object')throw Error()
+  if(!['pyread-1.1','pyread-1.2'].includes(data?.format)||!Array.isArray(data.done)||!data.done.every(isChapter)||!isChapter(data.last)||!data.study||Array.isArray(data.study)||typeof data.study!=='object')throw Error()
   const merged=structuredClone(study)
   for(const [k,v] of Object.entries(data.study)){
-   if(!isChapter(+k)||String(+k)!==k||typeof v!=='object'||!v)throw Error()
+   if(!isChapter(+k)||String(+k)!==k||typeof v!=='object'||!v||Array.isArray(v))throw Error()
    const old=merged[k]||{}
    const row={...old}
    for(const prop of ['master','star','practiced'])if(v[prop]===true)row[prop]=true
    if(v.note!==undefined){
-    if(typeof v.note!=='string'||v.note.length>8000)throw Error()
-    if(v.note&&!(old.note||'').includes(v.note))row.note=[old.note,v.note].filter(Boolean).join('\n\n')
+    if(typeof v.note!=='string')throw Error()
+    const previous=old.note||''
+    const duplicate=('\n\n'+previous+'\n\n').includes('\n\n'+v.note+'\n\n')
+    if(v.note&&!duplicate)row.note=[previous,v.note].filter(Boolean).join('\n\n')
+    if(row.note?.length>8000){
+     status.textContent=t('第 '+k+' 章合并后超过 8000 字符。请先缩短笔记，本次未导入任何记录。','Chapter '+k+' would exceed 8,000 characters. Shorten the notes first. No records imported.')
+     return
+    }
    }
    if(v.mistakes!==undefined){
-    if(!Array.isArray(v.mistakes)||!v.mistakes.every(x=>Object.hasOwn(challengeNames,x)))throw Error()
+    if(!Array.isArray(v.mistakes)||!v.mistakes.every(x=>validMistake(x,+k)))throw Error()
     row.mistakes=[...new Set([...(old.mistakes||[]),...v.mistakes])]
    }
    merged[k]=row
   }
-  localStorage.setItem('pyread_'+storeKey,JSON.stringify(merged))
-  study=merged;done=new Set([...done,...data.done]);put('done',[...done]);last=data.last;put('last',last)
+  const combined=new Set([...done,...data.done])
+  const updates=[['last',data.last],['done',[...combined]],[storeKey,merged]]
+  const written=[]
+  try{
+   for(const [key,value] of updates){
+    const name='pyread_'+key,prior=localStorage.getItem(name)
+    localStorage.setItem(name,JSON.stringify(value))
+    written.push([name,prior])
+   }
+  }catch(error){
+   for(const [name,prior] of written.reverse()){
+    if(prior===null)localStorage.removeItem(name)
+    else localStorage.setItem(name,prior)
+   }
+   throw error
+  }
+  study=merged;done=combined;last=data.last
   nav();myStudy()
   $('savewarn').textContent=t('已合并，保留原笔记。','Merged. Original notes preserved.')
  }catch(e){status.textContent=t('无法导入。请检查文件格式、大小或浏览器存储空间。','Import failed. Check the file format, size and storage quota.')}
 }
 function myStudy(){
- const rows=book.filter(x=>level(x.n)||study[x.n]?.note||study[x.n]?.star)
- $('paper').innerHTML=`<div class="ey">PY.READ　/　1.1</div><h1>${t('我的学习','My study')}</h1>${headerTools()}
+ const rows=book.filter(x=>level(x.n)||study[x.n]?.note||study[x.n]?.star||study[x.n]?.mistakes?.length)
+ $('paper').innerHTML=`<div class="ey">PY.READ　/　1.2</div><h1>${t('我的学习','My study')}</h1>${headerTools()}
  <div class="wrap">${labels().map((l,i)=>`<span>${l} <strong>${book.filter(x=>level(x.n)===i).length}</strong>　</span>`).join('')}</div>
- <p>${t('标记读完与掌握度分开保存。做错的题进入错题本，答对同一题型后移出。导入会合并记录并切换续读章节。','Reading and mastery are separate. Retry a missed task to clear it. Import merges progress and restores the resume chapter.')}</p>
- <div class="tools"><button onclick="exportStudy()">${t('导出记录','Export')}</button><button onclick="$('importfile').click()">${t('合并导入','Import & merge')}</button><input type="file" hidden id="importfile" accept=".json" onchange="importStudy(this.files[0])"><small id="savewarn" role="status"></small></div>
- <h2>${t('错题本','Retry queue')}</h2>${rows.flatMap(x=>(study[x.n]?.mistakes||[]).map(key=>`<a class="cardlink" href="#${x.n}" onclick="queueRetry(${x.n},'${key}')">${fmt(x.n)}　${esc(x.title)} · ${mix(challengeNames[key])}</a>`)).join('')||'—'}
+ <p>${t('标记读完与掌握度分开保存。做错的题进入错题本，答对原题后移出。导入会合并记录并切换续读章节。','Reading and mastery are separate. Retry a missed task to clear it. Import merges progress and restores the resume chapter.')}</p>
+ <div class="tools"><button onclick="exportStudy()">${t('导出记录','Export')}</button><button onclick="$('importfile').click()">${t('合并导入','Import & merge')}</button><input type="file" hidden id="importfile" accept=".json" onchange="importStudy(this.files[0]);this.value=''"><small id="savewarn" role="status"></small></div>
+ <h2>${t('错题本','Retry queue')}</h2>${rows.flatMap(x=>(study[x.n]?.mistakes||[]).filter(key=>validMistake(key,x.n)).map(key=>`<a class="cardlink" href="#${x.n}" onclick="queueRetry(${x.n},'${key}')">${fmt(x.n)}　${esc(x.title)} · ${esc(mistakeLabel(key))}</a>`)).join('')||'—'}
  <h2>${t('收藏与学习记录','Bookmarks and history')}</h2>${rows.sort((a,b)=>(+!!study[b.n]?.star)-(+!!study[a.n]?.star)).map(x=>`<div class="mini"><a href="#${x.n}">${study[x.n]?.star?'★ ':''}${fmt(x.n)}　${esc(x.title)}</a> · ${labels()[level(x.n)]}${study[x.n]?.note?'<pre>'+esc(study[x.n].note)+'</pre>':''}</div>`).join('')||'—'}`
 }
 function queueRetry(j,key){studioState.retry={j,key}}
@@ -258,9 +295,9 @@ function syncRange(i,auto){
 function traceBoard(){
  const frames=d[mode+'tr'],[row,stack,vars,out,aliases]=frames[index],before=frames[index-1]
  const scene=$('scene')
- const previous=before?.[2]||{}
+ const previous=before&&before[1].join('/')===stack.join('/')?before[2]:{}
  const keyList=Object.keys(vars)
- const changed=keyList.filter(k=>previous[k]!==vars[k])
+ const changed=keyList.filter(k=>previous[k]!==vars[k]||before?.[5][k]!==frames[index][5][k])
  const labels=keyList.map((k,i)=>`<div class="mem"><button class="chip" onclick="inspectValue(${i})">${esc(k)} · ${actualType(k)}</button><span class="beam"></span><button class="obj ${changed.includes(k)?'new':''}" onclick="inspectValue(${i})">${esc(vars[k])}</button></div>`).join('')
  const route=frames.slice(Math.max(0,index-4),index+4).map(x=>x[0]?'L'+x[0]:'✓')
  const visible=stack.map(x=>'<span>'+esc(scopeName(x))+'</span>').join('')
@@ -339,7 +376,7 @@ function renderLab(saved){
  const model=s.tab==='model',at=saved?.index??0
  const brief=j<=16?(english?labEN[j-1].slice(1):labs[j-1].slice(2)):[]
  $('paper').classList.add('lab-live')
- $('paper').innerHTML=`<div class="ey"><a href="#studio">${t('实验室','Studio')} 1.1</a> / ${mix(groups[group])} / ${fmt(j)} · 115</div>
+ $('paper').innerHTML=`<div class="ey"><a href="#studio">${t('实验室','Studio')} 1.2</a> / ${mix(groups[group])} / ${fmt(j)} · 115</div>
  <div class="studio-title"><h1>${esc(promptAt(j))}</h1><button id="wide" onclick="focusMode()">${document.body.classList.contains('focus-mode')?t('退出全屏','Exit full screen'):t('全屏','Full screen')}</button></div>
  <div class="tools"><a href="#${n}">${fmt(n)} · ${esc(d.title)}</a>
  ${kind?`<button class="${model?'on':''}" onclick="setTab('model')">${t('可调模拟','Interactive model')}</button>`:''}
@@ -375,9 +412,15 @@ function chapterExtras(){
  const r=studioState.retry
  if(r&&r.j===n){
   studioState.retry=null
-  const target=r.key==='predict'?$('guess'):$('practicePanel')
+  const [task,part,frame]=r.key.split(':')
+  if(task==='fault')studioState.fault=part?+part-1:0
+  if(task==='step'||task==='sort'){
+   load(part||'s')
+   if(task==='step')move(Number(frame||0))
+  }
+  const target=task==='predict'?$('guess'):$('practicePanel')
   target.open=true
-  if(r.key!=='predict')challenge(r.key)
+  if(task!=='predict')challenge(task)
   requestAnimationFrame(()=>target.scrollIntoView({block:'center'}))
  }
 }
@@ -414,7 +457,7 @@ function render(saved){
   return
  }
  s.id=0
- const restore=!saved&&returnPoints.get(+id)
+ const restore=!saved&&!s.retry&&returnPoints.get(+id)
  renderBook(saved||restore)
  $('go').href='#studio';$('go').textContent=t('实验室 ↗','Labs ↗')
  if(!Object.hasOwn(pages,id)){

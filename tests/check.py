@@ -55,6 +55,27 @@ def read_edition(language):
     return json.loads(html.split(start, 1)[1].splitlines()[0])
 
 
+def check_paths():
+    html = read("visualizations/index.html")
+    def embedded(key):
+        return json.loads(html.split(f"const {key}=", 1)[1].splitlines()[0])
+
+    paths = embedded("curriculum")["course"]["paths"]
+    guides = embedded("guides")
+    for lang, prefix in enumerate(("", "en/")):
+        sections = read(prefix + "ROADMAP.md").split("\n## ")[1:-1]
+        pages = guides[lang]["read-ROADMAP-md"][1].split("<h2>")[1:-1]
+        if len(paths) != 6 or len(sections) != 6 or len(pages) != 6:
+            raise ValueError("Expected six learning paths")
+        for route, section, page in zip(paths, sections, pages, strict=True):
+            title = section.splitlines()[0]
+            ids = [int(i) for i in re.findall(r"\]\(book/(\d{3})", section)]
+            links = [int(i) for i in re.findall(r'href="#(\d+)"', page)]
+            if (route[lang] != title or unescape(page.split("</h2>")[0]) != title
+                    or not ids or ids != links or ids != route[2] or len(ids) != len(set(ids))):
+                raise ValueError(f"Learning path out of sync: {prefix}{title}")
+
+
 def check_edition(language, frameworks):
     root = ROOT / ("en" if language == "en" else "")
     edition = read_edition(language)
@@ -88,8 +109,14 @@ def check_edition(language, frameworks):
                     raise ValueError(f"Incomplete type data at {path}, event {step}")
             if not outputs[i] == record[key+"out"] == record[key+"tr"][-1][3]:
                 raise ValueError(f"Replay output mismatch in {path}")
-            if len(record["vn" if i else "notes"]) != len(expected.splitlines()):
+            notes = record["vn" if i else "notes"]
+            section = md.split("```python\n")[i+1]
+            prose = unescape(section).replace(r"\_", "_").replace(r"\|", "|")
+            if len(notes) != len(expected.splitlines()):
                 raise ValueError(f"Notes missing in {path}")
+            for number, note in enumerate(notes, 1):
+                if not note.strip() or note not in prose:
+                    raise ValueError(f"Note out of sync: {path}, line {number}")
             for term in record[key+"k"]:
                 if term not in edition["lex"]:
                     raise ValueError(f"Unknown term {term} in {path}")
@@ -121,6 +148,7 @@ def main():
     parser.add_argument("--frameworks", action="store_true")
     args = parser.parse_args()
     print("Links checked:", local_links(), flush=True)
+    check_paths()
     cases = check_edition("zh", args.frameworks) + check_edition("en", args.frameworks)
     first, second = [read_edition(language)["book"] for language in ("zh", "en")]
     for zh, en in zip(first, second, strict=True):

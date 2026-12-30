@@ -2,6 +2,8 @@
 
 # Planning a file move
 
+Inspect occupied before the loop. Both text files collide. If the set started empty, could the second file still be scheduled after the first target was added?
+
 Plan targets in memory before touching a filesystem. Two inputs already collide with an occupied name.
 
 [Program](main.py)
